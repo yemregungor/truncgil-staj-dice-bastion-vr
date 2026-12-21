@@ -1,0 +1,97 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0daf21c8f1a3209439bc04f1e396832c, type: 3}
+  m_Name: Level_05
+  m_EditorClassIdentifier: DiceSiege.Runtime::DiceSiege.Data.LevelConfig
+  id: home_moon_05
+  kind: 0
+  featureName: Ricochet
+  featureText: Bounce blocks narrow the lane. Bank your throws off them.
+  introEnemy: {fileID: 0}
+  difficulty: 1.05
+  enemyHpScale: 1.21
+  enemySpeedScale: 1.2
+  rules: []
+  sections:
+  - roster:
+    - enemy: {fileID: 11400000, guid: e257ada3e95289646adeccc45ccfb2bb, type: 2}
+      weight: 6
+    - enemy: {fileID: 11400000, guid: e140823137f893446990cb06befdfa63, type: 2}
+      weight: 2
+    - enemy: {fileID: 11400000, guid: 423a58f7726454d409b7673df01015f3, type: 2}
+      weight: 1
+    waves:
+    - kind: 0
+      budget: 49
+      enemies: []
+      elites: []
+      groupScale: 1
+      speedScale: 0.9
+    - kind: 1
+      budget: 70
+      enemies: []
+      elites:
+      - {fileID: 11400000, guid: 4f147e5b8f006bf43bcfc7ff48188c84, type: 2}
+      groupScale: 1.5
+      speedScale: 0.9
+  - roster:
+    - enemy: {fileID: 11400000, guid: e257ada3e95289646adeccc45ccfb2bb, type: 2}
+      weight: 6
+    - enemy: {fileID: 11400000, guid: e140823137f893446990cb06befdfa63, type: 2}
+      weight: 2
+    - enemy: {fileID: 11400000, guid: 423a58f7726454d409b7673df01015f3, type: 2}
+      weight: 1
+    waves:
+    - kind: 0
+      budget: 116
+      enemies: []
+      elites: []
+      groupScale: 1.25
+      speedScale: 1
+    - kind: 1
+      budget: 150
+      enemies: []
+      elites:
+      - {fileID: 11400000, guid: 4f147e5b8f006bf43bcfc7ff48188c84, type: 2}
+      groupScale: 1.875
+      speedScale: 1
+  - roster:
+    - enemy: {fileID: 11400000, guid: e257ada3e95289646adeccc45ccfb2bb, type: 2}
+      weight: 6
+    - enemy: {fileID: 11400000, guid: e140823137f893446990cb06befdfa63, type: 2}
+      weight: 2
+    - enemy: {fileID: 11400000, guid: 423a58f7726454d409b7673df01015f3, type: 2}
+      weight: 1
+    waves:
+    - kind: 0
+      budget: 234
+      enemies: []
+      elites: []
+      groupScale: 1.6
+      speedScale: 1.1
+    - kind: 2
+      budget: 254
+      enemies: []
+      elites:
+      - {fileID: 11400000, guid: 4f147e5b8f006bf43bcfc7ff48188c84, type: 2}
+      groupScale: 2.5600002
+      speedScale: 1.1
+  layoutPrefab: {fileID: 6077246447152000399, guid: fbbddd554e1a06a4ab9ae18f34978e93, type: 3}
+  enemyLaneHalfWidth: 3.3
+  unlockFaces: []
+  unlockItems:
+  - {fileID: 11400000, guid: e8001590b930d2f4586b9f5cb8485fed, type: 2}
+  unlocksShop: 0
+  firstClearCrystals: 50
+  crystalWaves: 9
+  star3HpFraction: 0.8
+  star2HpFraction: 0.4

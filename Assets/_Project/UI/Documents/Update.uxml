@@ -1,0 +1,16 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <!-- 69 (K7): güncelleme kartı (UpdateScreen). Başlık, metin ve düğme yazıları koddan (yeni sürüm / indi / zorunlu).
+         Stiller: Menu.uss ("notify" sınıfları, bildirim penceresiyle aynı kart) -->
+    <ui:VisualElement name="update" class="screen menu">
+        <ui:VisualElement name="update-safe" class="safe menu__center">
+            <ui:VisualElement class="menu__panel notify__panel">
+                <ui:Label name="update-title" class="menu__title notify__title" text="NEW VERSION" />
+                <ui:Label name="update-text" class="notify__text" text="A new version of Dice Bastion is ready." />
+                <ui:VisualElement class="menu__buttons">
+                    <ui:Button name="update-yes" class="button button--primary menu__button" text="UPDATE" />
+                    <ui:Button name="update-no" class="button menu__button" text="LATER" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

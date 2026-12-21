@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9cceeccc58cb2a64cbac57afa9c9e8da, type: 3}
+  m_Name: BossAction_VentStomp_CinderColossus
+  m_EditorClassIdentifier: DiceSiege.Runtime::DiceSiege.Data.Bosses.VentStompAction
+  windup: 0.8
+  telegraphRadius: 1.6
+  color: {r: 1, g: 0.55, b: 0.12, a: 1}
+  cue: {fileID: 11400000, guid: ad296c8e679d51b4ca958466d1c4474e, type: 2}
+  followBoss: 1
+  ventRadius: 1.6
+  ahead: 2
+  idleTime: 2
+  warningTime: 1
+  eruptTime: 1.2
+  lifetime: 10
+  burnPerSecond: 8
+  ventMaterial: {fileID: 2100000, guid: 987603011e018c64cb746748d5ac8def, type: 2}
+  eruptCue: {fileID: 11400000, guid: d587797cc07141b4db6cd0e5a29c6652, type: 2}

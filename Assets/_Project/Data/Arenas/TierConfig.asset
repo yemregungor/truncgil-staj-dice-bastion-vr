@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 656a5ea47f202b244aca079d1dbf491d, type: 3}
+  m_Name: TierConfig
+  m_EditorClassIdentifier: DiceSiege.Runtime::DiceSiege.Data.TierConfig
+  budgetPerTier: 1.25
+  hpPerTier: 1.1
+  steps:
+  - rule: {fileID: 11400000, guid: f1b6d66b07e31d54684e16df2f07735c, type: 2}
+  - rule: {fileID: 11400000, guid: 17bd2cd0f34ed06438b3f253baefdc2d, type: 2}
+  - rule: {fileID: 11400000, guid: ecb7a0dc10eda6c45b6b4df5bece4412, type: 2}
+  - rule: {fileID: 11400000, guid: c9b3ce115c941044a8883819614a9ba2, type: 2}
+  - rule: {fileID: 11400000, guid: 004bdd25a8a828c49bfa0fa93710c533, type: 2}
+  - rule: {fileID: 11400000, guid: eb42deb2c22e649489ee4f847669abbb, type: 2}
+  - rule: {fileID: 11400000, guid: dbee8cab3dbcced4d944dda20ed3ae44, type: 2}
+  - rule: {fileID: 11400000, guid: 3d8d18f012e61084aab57432230d5df4, type: 2}
+  - rule: {fileID: 11400000, guid: 631c0dc2c99f34e48920fbb39dcf68c2, type: 2}
+  maxTier: 3

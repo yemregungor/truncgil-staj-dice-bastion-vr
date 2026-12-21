@@ -1,0 +1,17 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <!-- 60 (Design Session #60, K4): bildirim izni için kendi kısa penceremiz (NotifyScreen). EVET → Android'in izin penceresi.
+         64 (geliştirici, 23.10.2026: "alttaki günde birkaç kez falan yazısını kaldır. Sadece bildirim izni al."): alt not kalktı.
+         Stiller: Menu.uss ("notify") -->
+    <ui:VisualElement name="notify" class="screen menu">
+        <ui:VisualElement name="notify-safe" class="safe menu__center">
+            <ui:VisualElement class="menu__panel notify__panel">
+                <ui:Label class="menu__title notify__title" text="NOTIFICATIONS" />
+                <ui:Label class="notify__text" text="Shall we let you know when your daily rewards are ready?" />
+                <ui:VisualElement class="menu__buttons">
+                    <ui:Button name="notify-yes" class="button button--primary menu__button" text="YES" />
+                    <ui:Button name="notify-no" class="button menu__button" text="NOT NOW" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

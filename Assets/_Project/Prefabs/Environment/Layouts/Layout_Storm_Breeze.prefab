@@ -1,0 +1,102 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &663710693569774165
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1109361317669093625}
+  - component: {fileID: 387321543002531959}
+  m_Layer: 0
+  m_Name: Wind_1
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1109361317669093625
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 663710693569774165}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0.7071068, z: 0, w: 0.7071068}
+  m_LocalPosition: {x: 0, y: 0, z: 11}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 562510955775866663}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &387321543002531959
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 663710693569774165}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d4caa86d06a0c1c47a3130ecf38e92d6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DiceSiege.Runtime::DiceSiege.Combat.WindLane
+  size: {x: 4, y: 10}
+  strength: 8
+  groundFactor: 0.3
+  knockDrift: 1.2
+  enemyPush: 0
+  gusting: 0
+  calmSeconds: 3
+  warnSeconds: 1
+  gustSeconds: 2
+  phaseOffset: 0
+  calmFactor: 0.3
+  gustFactor: 1.6
+  ramp: 0.25
+  material: {fileID: 2100000, guid: 987603011e018c64cb746748d5ac8def, type: 2}
+  streakColor: {r: 0.84, g: 0.95, b: 1, a: 0.34}
+  edgeColor: {r: 0.84, g: 0.95, b: 1, a: 0.14}
+  arrowColor: {r: 0.84, g: 0.95, b: 1, a: 0.22}
+  streakDensity: 0.55
+  streakWidth: 0.05
+  streakSpeedPerAccel: 0.4
+  arrowSpacing: 3
+  lift: 0.02
+  lifetime: 0
+  fadeSeconds: 0.4
+--- !u!1 &5423735381346836239
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 562510955775866663}
+  m_Layer: 0
+  m_Name: Layout_Storm_Breeze
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &562510955775866663
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5423735381346836239}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1109361317669093625}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}

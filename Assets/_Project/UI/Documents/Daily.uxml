@@ -1,0 +1,41 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <!-- Daily (28, Design Session #28, K10): giriş takvimi (7 gün), bugünün 3 görevi + bonus, Günlük Sandık. Ana ekranın üst
+         çubuğundaki DAILY düğmesiyle açılır (pencere). Takvim kareleri ve görev satırları koddan (DailyScreen). Stiller: Menu.uss (.daily…) -->
+    <ui:VisualElement name="daily" class="screen menu">
+        <ui:VisualElement name="daily-safe" class="safe menu__center">
+            <ui:VisualElement class="menu__panel daily__panel">
+                <ui:VisualElement class="daily__head" picking-mode="Ignore">
+                    <ui:Label class="daily__title" text="DAILY" picking-mode="Ignore" />
+                    <ui:Label name="daily-reset" class="daily__reset" text="" picking-mode="Ignore" />
+                </ui:VisualElement>
+                <ui:Label class="label-caps daily__section" text="LOGIN CALENDAR" picking-mode="Ignore" />
+                <ui:VisualElement name="daily-calendar" class="daily__calendar" />
+                <ui:Label class="label-caps daily__section" text="TODAY'S TASKS" picking-mode="Ignore" />
+                <ui:VisualElement name="daily-tasks" class="daily__tasks" />
+                <ui:VisualElement name="daily-chest" class="daily__chest">
+                    <ui:VisualElement class="daily__chest-tile" picking-mode="Ignore">
+                        <ui:VisualElement name="daily-chest-icon" class="icon icon--chest daily__chest-icon" picking-mode="Ignore" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="daily__chest-text" picking-mode="Ignore">
+                        <ui:Label name="daily-chest-title" class="daily__chest-title" text="DAILY CHEST" picking-mode="Ignore" />
+                        <ui:Label name="daily-chest-desc" class="daily__chest-desc" text="" picking-mode="Ignore" />
+                    </ui:VisualElement>
+                    <ui:Button name="daily-chest-open" class="button button--primary daily__button" text="OPEN" />
+                </ui:VisualElement>
+                <!-- 59 (Design Session #59): Günlük Meydan Okuma (GoalSystem). Home Moon'un boss'u geçilince açılır -->
+                <ui:VisualElement name="daily-challenge" class="daily__chest" style="margin-top: 16px;">
+                    <ui:VisualElement class="daily__chest-tile" picking-mode="Ignore">
+                        <ui:VisualElement name="daily-challenge-icon" class="icon icon--crown daily__chest-icon" picking-mode="Ignore" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="daily__chest-text" picking-mode="Ignore">
+                        <ui:Label name="daily-challenge-title" class="daily__chest-title" text="DAILY CHALLENGE" picking-mode="Ignore" />
+                        <ui:Label name="daily-challenge-desc" class="daily__chest-desc no-loc" text="" picking-mode="Ignore" />
+                    </ui:VisualElement>
+                    <ui:Button name="daily-challenge-play" class="button button--primary daily__button no-loc" text="PLAY" />
+                </ui:VisualElement>
+                <ui:Label name="daily-hint" class="daily__hint" text="" picking-mode="Ignore" />
+                <ui:Button name="daily-close" class="button menu__button daily__close" text="CLOSE" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

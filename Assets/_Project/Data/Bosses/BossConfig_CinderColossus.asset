@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 64d25f5a44ca54d459276a5e0c48f261, type: 3}
+  m_Name: BossConfig_CinderColossus
+  m_EditorClassIdentifier: DiceSiege.Runtime::DiceSiege.Data.Bosses.BossConfig
+  thresholds:
+  - 0.75
+  - 0.5
+  - 0.25
+  staggerTime: 1.5
+  pushback: 3
+  pushbackDuration: 0.6
+  thresholdActions:
+  - {fileID: 11400000, guid: e2e316ddb1fd6634f947230f0af18506, type: 2}
+  phaseCue: {fileID: 11400000, guid: ef761d59637067e41a25cb0ced40dbd8, type: 2}
+  periodicAction: {fileID: 11400000, guid: 7aab8d44499bec04fbe5060114ea9845, type: 2}
+  periodicInterval: 8
+  periodicFirstDelay: 4
+  strikes: 3
+  strikeFraction: 0.34
+  strikeWindup: 1.2
+  strikeKnockZ: 12
+  strikeKnockDuration: 0.9
+  strikeCue: {fileID: 11400000, guid: 7558d48d632bab84b8c64b9f7648601d, type: 2}
+  telegraphColor: {r: 1, g: 0.32, b: 0.18, a: 1}

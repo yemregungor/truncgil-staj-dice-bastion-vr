@@ -1,0 +1,79 @@
+{
+ "out": "v2_boss_en.mp4",
+ "work": "/home/claude/video/work_v2_en",
+ "segments": [
+  {
+   "src": "v2_b_boss_02.mp4",
+   "a": 0.92,
+   "b": 5.0,
+   "slow": [
+    1.9,
+    2.7,
+    0.5
+   ],
+   "flash": [
+    2.05
+   ],
+   "zoom": [
+    2.05,
+    1.22,
+    [
+     450,
+     830
+    ]
+   ],
+   "captions": [
+    {
+     "text": "THIS BOSS",
+     "style": "white",
+     "size": 92,
+     "y": 1290,
+     "t0": 0.0
+    },
+    {
+     "text": "HAD NO CHANCE.",
+     "style": "big",
+     "size": 104,
+     "y": 1400,
+     "t0": 0.0
+    }
+   ]
+  },
+  {
+   "src": "v2_a_crowd_02.mp4",
+   "a": 0.98,
+   "b": 4.2,
+   "slow": [
+    1.25,
+    1.75,
+    0.5
+   ],
+   "flash": [
+    1.3
+   ],
+   "captions": [
+    {
+     "text": "NEXT.",
+     "style": "big",
+     "size": 120,
+     "y": 1330,
+     "t0": 0.1,
+     "t1": 1.6
+    },
+    {
+     "text": "Dice Bastion · Google Play",
+     "style": "white",
+     "size": 50,
+     "y": 1440,
+     "t0": 1.4
+    }
+   ]
+  }
+ ],
+ "transitions": [
+  {
+   "type": "fadewhite",
+   "dur": 0.25
+  }
+ ]
+}

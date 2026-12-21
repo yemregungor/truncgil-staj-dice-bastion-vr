@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 79661c6306581d946aac6f49c0327b6d, type: 3}
+  m_Name: VAT_Infantry
+  m_EditorClassIdentifier: DiceSiege.Runtime::DiceSiege.Data.VatAnimation
+  mesh: {fileID: 4300000, guid: fe4a819b0bfee32479dbf66762e72110, type: 2}
+  material: {fileID: 2100000, guid: 4110b2925c6d42c419660d74425832d0, type: 2}
+  positions: {fileID: 2800000, guid: 98476b91cbd6d2f48ba07774c9a6a53b, type: 2}
+  normals: {fileID: 2800000, guid: 7f50c777ed3e9d44cbd248f6789544c2, type: 2}
+  clips:
+  - name: Walk
+    startRow: 0
+    frames: 24
+    fps: 30
+    loop: 1
+  - name: Attack
+    startRow: 24
+    frames: 30
+    fps: 30
+    loop: 1
+  - name: Hit
+    startRow: 54
+    frames: 13
+    fps: 30
+    loop: 0
+  - name: Death
+    startRow: 67
+    frames: 37
+    fps: 30
+    loop: 0

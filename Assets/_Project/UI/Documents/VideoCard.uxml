@@ -1,0 +1,14 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <!-- 69 (Design Session #1, K1–K2): videolu kart (VideoCardScreen). Oyunun kendi görüntüsünden döngü video; başlık, alt satır ve
+         düğme yazıları koddan. Stiller: Menu.uss ("vcard") -->
+    <ui:VisualElement name="vcard" class="screen menu">
+        <ui:VisualElement name="vcard-safe" class="safe menu__center">
+            <ui:VisualElement class="menu__panel vcard__panel">
+                <ui:Label name="vcard-title" class="menu__title vcard__title no-loc" text="" />
+                <ui:VisualElement name="vcard-video" class="vcard__video" picking-mode="Ignore" />
+                <ui:Label name="vcard-caption" class="vcard__caption no-loc" text="" picking-mode="Ignore" />
+                <ui:Button name="vcard-go" class="button button--primary menu__button vcard__go no-loc" text="PLAY" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

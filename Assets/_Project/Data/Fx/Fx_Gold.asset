@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eede59aba6ea91d4f8408021c4ac6d9e, type: 3}
+  m_Name: Fx_Gold
+  m_EditorClassIdentifier: DiceSiege.Runtime::DiceSiege.Data.FxCue
+  particles: {fileID: 7953694415502159820, guid: ea7543eeac01606439493fd172802075, type: 3}
+  scaleMode: 1
+  scale: 1
+  tint: 1
+  height: 0.05
+  ring: 1
+  ringScale: 1
+  sound: 156
+  gain: 1
+  pitch: {x: 1, y: 1}
+  shake: 0
+  shakeDuration: 0.18
+  screenStrength: 0
+  screenColor: {r: 1, g: 1, b: 1, a: 1}
+  screenTime: 0.3
+  delay: 0

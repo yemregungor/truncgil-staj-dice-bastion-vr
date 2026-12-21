@@ -1,0 +1,230 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5e42c4443e90b834cb1943af1c89eac7, type: 3}
+  m_Name: StyleConfig
+  m_EditorClassIdentifier: DiceSiege.Runtime::DiceSiege.Data.StyleConfig
+  enabled: 1
+  trailMaterial: {fileID: 2100000, guid: 987603011e018c64cb746748d5ac8def, type: 2}
+  trailTime: 0.28
+  trailWidth: 0.42
+  trailMinSpeed: 2.5
+  masteryUses: 32000000c8000000f4010000
+  masteryCrystals: c8000000f4010000e8030000
+  items:
+  - id: skin_ember
+    displayName: Ember
+    kind: 0
+    source: 0
+    price: 150
+    sourceKey: 
+    color: {r: 1.25, g: 0.62, b: 0.45, a: 1}
+    color2: {r: 1, g: 0.42, b: 0.2, a: 1}
+  - id: skin_frost
+    displayName: Frost
+    kind: 0
+    source: 0
+    price: 150
+    sourceKey: 
+    color: {r: 0.62, g: 0.9, b: 1.3, a: 1}
+    color2: {r: 0.45, g: 0.85, b: 1, a: 1}
+  - id: skin_toxic
+    displayName: Toxic
+    kind: 0
+    source: 0
+    price: 150
+    sourceKey: 
+    color: {r: 0.7, g: 1.25, b: 0.5, a: 1}
+    color2: {r: 0.5, g: 1, b: 0.35, a: 1}
+  - id: skin_void
+    displayName: Void
+    kind: 0
+    source: 0
+    price: 150
+    sourceKey: 
+    color: {r: 0.85, g: 0.6, b: 1.3, a: 1}
+    color2: {r: 0.7, g: 0.4, b: 1, a: 1}
+  - id: skin_gold
+    displayName: Gold
+    kind: 0
+    source: 0
+    price: 200
+    sourceKey: 
+    color: {r: 1.35, g: 1.15, b: 0.55, a: 1}
+    color2: {r: 1, g: 0.85, b: 0.35, a: 1}
+  - id: skin_obsidian
+    displayName: Obsidian
+    kind: 0
+    source: 0
+    price: 200
+    sourceKey: 
+    color: {r: 0.45, g: 0.47, b: 0.55, a: 1}
+    color2: {r: 0.85, g: 0.9, b: 1, a: 1}
+  - id: skin_moonstone
+    displayName: Moonstone
+    kind: 0
+    source: 1
+    price: 0
+    sourceKey: 0
+    color: {r: 1.1, g: 1.1, b: 1.2, a: 1}
+    color2: {r: 0.9, g: 0.95, b: 1, a: 1}
+  - id: skin_glacier
+    displayName: Glacier
+    kind: 0
+    source: 1
+    price: 0
+    sourceKey: 1
+    color: {r: 0.55, g: 1.05, b: 1.35, a: 1}
+    color2: {r: 0.6, g: 1, b: 1, a: 1}
+  - id: skin_magma
+    displayName: Magma
+    kind: 0
+    source: 1
+    price: 0
+    sourceKey: 2
+    color: {r: 1.4, g: 0.45, b: 0.3, a: 1}
+    color2: {r: 1, g: 0.3, b: 0.1, a: 1}
+  - id: skin_prism
+    displayName: Prism
+    kind: 0
+    source: 1
+    price: 0
+    sourceKey: 3
+    color: {r: 1.2, g: 0.75, b: 1.3, a: 1}
+    color2: {r: 0.4, g: 1, b: 0.95, a: 1}
+  - id: skin_tempest
+    displayName: Tempest
+    kind: 0
+    source: 1
+    price: 0
+    sourceKey: 4
+    color: {r: 0.7, g: 0.8, b: 1.4, a: 1}
+    color2: {r: 0.75, g: 0.7, b: 1, a: 1}
+  - id: skin_challenger
+    displayName: Challenger
+    kind: 0
+    source: 2
+    price: 0
+    sourceKey: 7
+    color: {r: 1.3, g: 0.95, b: 0.75, a: 1}
+    color2: {r: 1, g: 0.6, b: 0.3, a: 1}
+  - id: skin_champion
+    displayName: Champion
+    kind: 0
+    source: 2
+    price: 0
+    sourceKey: 30
+    color: {r: 1.45, g: 1.3, b: 0.85, a: 1}
+    color2: {r: 1, g: 0.95, b: 0.6, a: 1}
+  - id: trail_spark
+    displayName: Spark
+    kind: 1
+    source: 0
+    price: 100
+    sourceKey: 
+    color: {r: 1, g: 0.75, b: 0.25, a: 0.9}
+    color2: {r: 1, g: 0.4, b: 0.1, a: 0}
+  - id: trail_ion
+    displayName: Ion
+    kind: 1
+    source: 0
+    price: 100
+    sourceKey: 
+    color: {r: 0.4, g: 0.95, b: 1, a: 0.9}
+    color2: {r: 0.2, g: 0.4, b: 1, a: 0}
+  - id: trail_plasma
+    displayName: Plasma
+    kind: 1
+    source: 0
+    price: 100
+    sourceKey: 
+    color: {r: 1, g: 0.45, b: 1, a: 0.9}
+    color2: {r: 0.5, g: 0.2, b: 1, a: 0}
+  - id: trail_ghost
+    displayName: Ghost
+    kind: 1
+    source: 0
+    price: 100
+    sourceKey: 
+    color: {r: 1, g: 1, b: 1, a: 0.6}
+    color2: {r: 0.7, g: 0.8, b: 1, a: 0}
+  - id: trail_comet
+    displayName: Comet
+    kind: 1
+    source: 3
+    price: 0
+    sourceKey: kills_10000
+    color: {r: 1, g: 1, b: 0.85, a: 1}
+    color2: {r: 0.5, g: 0.8, b: 1, a: 0}
+  - id: aim_cyan
+    displayName: Cyan
+    kind: 2
+    source: 0
+    price: 60
+    sourceKey: 
+    color: {r: 0.3, g: 0.85, b: 1, a: 0.8}
+    color2: {r: 0.55, g: 0.95, b: 1, a: 0.96}
+  - id: aim_lime
+    displayName: Lime
+    kind: 2
+    source: 0
+    price: 60
+    sourceKey: 
+    color: {r: 0.55, g: 1, b: 0.3, a: 0.8}
+    color2: {r: 0.75, g: 1, b: 0.5, a: 0.96}
+  - id: aim_rose
+    displayName: Rose
+    kind: 2
+    source: 0
+    price: 60
+    sourceKey: 
+    color: {r: 1, g: 0.4, b: 0.65, a: 0.8}
+    color2: {r: 1, g: 0.6, b: 0.8, a: 0.96}
+  - id: aim_gold
+    displayName: Gold
+    kind: 2
+    source: 3
+    price: 0
+    sourceKey: bosses_all
+    color: {r: 1, g: 0.85, b: 0.3, a: 0.85}
+    color2: {r: 1, g: 0.95, b: 0.6, a: 1}
+  - id: skin_aurora
+    displayName: Aurora
+    kind: 0
+    source: 4
+    price: 0
+    sourceKey: 13
+    color: {r: 0.7, g: 1.2, b: 1.05, a: 1}
+    color2: {r: 0.4, g: 1, b: 0.8, a: 1}
+  - id: skin_cinder
+    displayName: Cinder
+    kind: 0
+    source: 4
+    price: 0
+    sourceKey: 19
+    color: {r: 0.9, g: 0.45, b: 0.42, a: 1}
+    color2: {r: 1, g: 0.25, b: 0.15, a: 1}
+  - id: skin_quartz
+    displayName: Quartz
+    kind: 0
+    source: 4
+    price: 0
+    sourceKey: 27
+    color: {r: 1.25, g: 1, b: 1.3, a: 1}
+    color2: {r: 1, g: 0.7, b: 1, a: 1}
+  - id: skin_thunder
+    displayName: Thunder
+    kind: 0
+    source: 4
+    price: 0
+    sourceKey: 33
+    color: {r: 1.1, g: 1.1, b: 0.85, a: 1}
+    color2: {r: 1, g: 0.95, b: 0.4, a: 1}

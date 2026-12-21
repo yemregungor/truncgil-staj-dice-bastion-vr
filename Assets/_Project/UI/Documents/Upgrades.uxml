@@ -1,0 +1,28 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <!-- Market (21; eski Upgrades, 14 / Design Session #12): kristalle kalıcı geliştirmeler. Dal sekmeleri ve satır kartlar koddan
+         (UpgradesScreen). Ana ekranda "upgrades-body" ana ekranın içeriğine taşınır; özetten açılınca bu görünüm tam ekran
+         (başlık, kristal, BACK). Stiller: Upgrades.uss -->
+    <ui:VisualElement name="upgrades" class="screen market">
+        <ui:VisualElement class="market__bg" picking-mode="Ignore" />
+        <ui:VisualElement name="upgrades-safe" class="safe">
+            <ui:VisualElement class="market__top" picking-mode="Ignore">
+                <ui:Label class="market__title" text="MARKET" picking-mode="Ignore" />
+                <ui:VisualElement name="upgrades-crystals" class="chip market__crystals" picking-mode="Ignore">
+                    <ui:VisualElement class="icon icon--crystal chip__icon" picking-mode="Ignore" />
+                    <ui:Label name="upgrades-crystal-text" class="chip__text" text="0" picking-mode="Ignore" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="upgrades-host" class="market__host">
+                <ui:VisualElement name="upgrades-body" class="market__body">
+                    <ui:Label class="label-caps market__heading" text="PERMANENT UPGRADES" />
+                    <ui:VisualElement name="upgrades-tabs" class="market__tabs" />
+                    <ui:ScrollView class="market__scroll" mode="Vertical" horizontal-scroller-visibility="Hidden" vertical-scroller-visibility="Hidden">
+                        <ui:VisualElement name="upgrades-columns" class="market__list" />
+                    </ui:ScrollView>
+                    <ui:Label name="upgrades-hint" class="market__hint" text="" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:Button name="upgrades-back" class="button market__back" text="BACK" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

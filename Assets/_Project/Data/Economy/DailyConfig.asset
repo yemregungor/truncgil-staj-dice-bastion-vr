@@ -1,0 +1,112 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 10be7a8c31594b142907485436f460d4, type: 3}
+  m_Name: DailyConfig
+  m_EditorClassIdentifier: DiceSiege.Runtime::DiceSiege.Data.DailyConfig
+  calendar:
+  - crystals: 50
+    flux: 0
+  - crystals: 75
+    flux: 0
+  - crystals: 0
+    flux: 10
+  - crystals: 100
+    flux: 0
+  - crystals: 0
+    flux: 15
+  - crystals: 125
+    flux: 0
+  - crystals: 150
+    flux: 40
+  tasksPerDay: 3
+  tasks:
+  - id: play_levels
+    kind: 0
+    gate: 0
+    target: 3
+    crystals: 40
+    text: Play {0} levels
+  - id: win_levels
+    kind: 1
+    gate: 0
+    target: 2
+    crystals: 50
+    text: Win {0} levels
+  - id: kill_enemies
+    kind: 2
+    gate: 0
+    target: 150
+    crystals: 50
+    text: Defeat {0} enemies
+  - id: earn_stars
+    kind: 3
+    gate: 0
+    target: 6
+    crystals: 50
+    text: Earn {0} stars
+  - id: three_star
+    kind: 4
+    gate: 0
+    target: 1
+    crystals: 60
+    text: Win a level with 3 stars
+  - id: clear_waves
+    kind: 5
+    gate: 0
+    target: 14
+    crystals: 40
+    text: Clear {0} waves
+  - id: buy_upgrade
+    kind: 6
+    gate: 3
+    target: 1
+    crystals: 40
+    text: Buy {0} Market upgrade
+  - id: defeat_boss
+    kind: 8
+    gate: 1
+    target: 1
+    crystals: 60
+    text: Defeat a boss
+  - id: trigger_faces
+    kind: 9
+    gate: 0
+    target: 40
+    crystals: 40
+    text: Trigger faces {0} times
+  - id: permanent_win
+    kind: 10
+    gate: 2
+    target: 1
+    crystals: 50
+    text: Win with a permanent face
+  - id: earn_crystals
+    kind: 11
+    gate: 0
+    target: 250
+    crystals: 40
+    text: Earn {0} crystals
+  rerollsPerDay: 1
+  allTasksFlux: 10
+  chest:
+    crystals: 40
+    flux: 5
+  chestTaster: 1
+  tasterFallbackCrystals: 25
+  weeklySteps: 030000000600000009000000
+  weeklyRewards:
+  - crystals: 0
+    flux: 10
+  - crystals: 100
+    flux: 0
+  - crystals: 150
+    flux: 25

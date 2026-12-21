@@ -1,0 +1,2595 @@
+/* Menü ekranları: ana ekran (21: Planets yıldız haritası + alt çubuk), koşu sonu özeti, duraklatma; ortak ikon ve yıldız
+   stilleri. 21 (A · Engine Console): paneller 9-dilim (Common.uss: .panel), ikonlar beyaz + koyu dış çizgi, renk tint ile. */
+
+/* ---------------------------------------------------------------- ikonlar */
+
+.icon {
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.icon--star {
+    background-image: url("../Icons/Hud/T_Icon_Star.png");
+}
+
+.icon--lock {
+    background-image: url("../Icons/Hud/T_Icon_Lock.png");
+}
+
+.icon--crown {
+    background-image: url("../Icons/Hud/T_Icon_Crown.png");
+}
+
+.icon--flag {
+    background-image: url("../Icons/Hud/T_Icon_Flag.png");
+}
+
+.icon--pause {
+    background-image: url("../Icons/Hud/T_Icon_Pause.png");
+}
+
+.icon--castle {
+    background-image: url("../Icons/Hud/T_Icon_Castle.png");
+}
+
+.icon--coin {
+    background-image: url("../Icons/Hud/T_Icon_Coin.png");
+    -unity-background-image-tint-color: var(--scrap);
+}
+
+.icon--crystal {
+    background-image: url("../Icons/Hud/T_Icon_Crystal.png");
+    -unity-background-image-tint-color: var(--crystal);
+}
+
+.icon--planet {
+    background-image: url("../Icons/Hud/T_Icon_Planet.png");
+}
+
+.icon--market {
+    background-image: url("../Icons/Hud/T_Icon_Market.png");
+}
+
+/* 28 (Design Session #28, K7–K8): premium para ve Hangar */
+.icon--flux {
+    background-image: url("../Icons/Hud/T_Icon_Flux.png");
+    -unity-background-image-tint-color: var(--violet);
+}
+
+.icon--hangar {
+    background-image: url("../Icons/Hud/T_Icon_Hangar.png");
+}
+
+/* 28 (K10): günlük döngü */
+.icon--daily {
+    background-image: url("../Icons/Hud/T_Icon_Daily.png");
+}
+
+/* 61: görevi değiştir (Daily) */
+.icon--swap {
+    background-image: url("../Icons/Hud/T_Icon_Swap.png");
+}
+
+.icon--chest {
+    background-image: url("../Icons/Hud/T_Icon_Chest.png");
+}
+
+/* 49: sonsuz mod */
+.icon--endless {
+    background-image: url("../Icons/Hud/T_Icon_Endless.png");
+}
+
+/* 33: Ayarlar */
+.icon--gear {
+    background-image: url("../Icons/Hud/T_Icon_Settings.png");
+}
+
+.stars {
+    flex-direction: row;
+    align-items: center;
+}
+
+.star {
+    width: 56px;
+    height: 56px;
+    margin: 0 3px;
+}
+
+.stars--big .star {
+    width: 132px;
+    height: 132px;
+    margin: 0 10px;
+}
+
+.stars--small .star {
+    width: 48px;
+    height: 48px;
+    margin: 0 1px;
+}
+
+.star--on {
+    -unity-background-image-tint-color: var(--color-gold);
+}
+
+.star--off {
+    -unity-background-image-tint-color: rgba(255, 255, 255, 0.18);
+}
+
+/* ---------------------------------------------------------------- ortak panel (özet, duraklatma) */
+
+.menu {
+    background-color: var(--color-dim);
+}
+
+.menu__center {
+    justify-content: center;
+    align-items: center;
+}
+
+.menu__panel {
+    width: 900px;
+    padding: 56px 48px 40px 48px;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0);
+    background-image: url("../Sprites/T_UI_Panel.png");
+    -unity-slice-left: 40;
+    -unity-slice-top: 40;
+    -unity-slice-right: 40;
+    -unity-slice-bottom: 40;
+}
+
+.menu__title {
+    font-size: 96px;
+    -unity-font-style: bold;
+    letter-spacing: 6px;
+    -unity-text-align: middle-center;
+    color: var(--color-text);
+}
+
+.menu__subtitle {
+    margin-top: 2px;
+    font-size: 40px;
+    letter-spacing: 3px;
+    -unity-text-align: middle-center;
+    white-space: normal;   /* 71 (1.2): uzun dillerde (ör. Endonezce özet satırı) panelden taşmasın, alt satıra geçsin */
+    color: var(--amber);
+}
+
+.menu__buttons {
+    align-self: stretch;
+    margin-top: 36px;
+}
+
+.menu__button {
+    height: 132px;
+    margin: 10px 0;
+}
+
+.button--heroic,
+.button--heroic:hover {
+    color: var(--color-text);
+    background-image: url("../Sprites/T_UI_BtnDanger.png");
+}
+
+/* ---------------------------------------------------------------- özet */
+
+.summary__title {
+    color: var(--color-ok);
+}
+
+.summary__title--bad {
+    color: var(--color-bad);
+}
+
+/* 28 (K14): uzun başlık ("HAZARD III CLEARED") panele sığsın */
+.summary__title--long {
+    font-size: 76px;
+}
+
+/* 46 (Adım 5 sonrası): özet en kalabalık hâlde (boss ilk geçişi, 4 not satırı, ×2) 1 920 px'e sığsın: rozet 150 → 124 */
+.summary__badge {
+    height: 124px;
+    margin-top: 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+.summary__badge .stars--big .star {
+    width: 116px;
+    height: 116px;
+}
+
+.summary__crown {
+    width: 124px;
+    height: 124px;
+    -unity-background-image-tint-color: var(--color-gold);
+}
+
+.summary__note {
+    margin-top: 12px;
+    font-size: 38px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    color: var(--amber);
+}
+
+/* 46 (Adım 5 sonrası): istatistikler: "Ulaşılan" tam satır, diğer üçü yan yana (anahtar üstte, değer altta): 340 → ~170 px */
+.summary__stats {
+    align-self: stretch;
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin-top: 22px;
+    padding: 6px 20px;
+    border-width: 2px;
+    border-color: rgba(255, 255, 255, 0.08);
+    background-color: rgba(0, 0, 0, 0.3);
+}
+
+.summary__row {
+    width: 33.33%;
+    flex-direction: column;
+    align-items: center;
+    padding: 4px 0;
+}
+
+.summary__row--wide {
+    width: 100%;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2px;
+    padding: 4px 12px 6px 12px;
+    border-bottom-width: 1px;
+    border-color: rgba(255, 255, 255, 0.08);
+}
+
+.summary__row--wide .summary__key {
+    font-size: 36px;
+}
+
+.summary__key {
+    font-size: 30px;
+    color: var(--color-text-dim);
+}
+
+.summary__value {
+    font-size: 40px;
+    -unity-font-style: bold;
+    color: var(--color-text);
+}
+
+/* 14: kristal kırılımı */
+.summary__crystals {
+    align-self: stretch;
+    margin-top: 20px;
+    padding: 12px 32px 16px 32px;
+    border-width: 2px;
+    border-color: rgba(95, 211, 234, 0.35);
+    background-color: rgba(95, 211, 234, 0.08);
+}
+
+.summary__crystal-head {
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 4px;
+}
+
+.summary__crystal-icon {
+    width: 64px;
+    height: 64px;
+    margin-right: 10px;
+    -unity-background-image-tint-color: var(--crystal);
+}
+
+.summary__crystal-gain {
+    font-size: 58px;
+    -unity-font-style: bold;
+    color: var(--crystal);
+}
+
+.summary__crystal-row {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 1px 0;   /* 46 (Adım 5 sonrası): 3 → 1, 32 → 30 px (en kalabalık hâlde 6 satır) */
+}
+
+.summary__crystal-key {
+    font-size: 30px;
+    color: var(--color-text-dim);
+}
+
+.summary__crystal-value {
+    font-size: 30px;
+    -unity-font-style: bold;
+    color: var(--color-text);
+}
+
+.summary__crystal-foot {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 8px;
+}
+
+.summary__crystal-total {
+    font-size: 34px;
+    -unity-font-style: bold;
+    color: var(--crystal);
+}
+
+.summary__upgrades {
+    height: 100px;
+    min-width: 0;
+    margin: 0;
+    padding: 0 30px;
+    font-size: 36px;
+}
+
+/* 46 (Adım 5 sonrası): TEKRAR + GEZEGENLER yan yana (SummaryScreen düğme satırını kurar): 456 → ~304 px */
+.summary__buttons {
+    margin-top: 26px;
+}
+
+.summary__button-row {
+    flex-direction: row;
+}
+
+.summary__half {
+    flex-grow: 1;
+    flex-basis: 0;
+    min-width: 0;
+    padding: 0 12px;
+}
+
+.summary__half--l {
+    margin-right: 8px;
+}
+
+.summary__half--r {
+    margin-left: 8px;
+}
+
+/* 69 (K5): ana satır [NEXT LEVEL | MARKET]: NEXT LEVEL geniş; MARKET'te alınabilir yükseltme noktası */
+.summary__wide {
+    flex-grow: 1.7;
+}
+
+.summary__market {
+    margin-left: 8px;
+    overflow: visible;
+}
+
+.summary__market-dot {
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    width: 38px;
+    height: 38px;
+    border-radius: 19px;
+    border-width: 5px;
+    border-color: rgb(11, 14, 21);
+    background-color: rgb(232, 76, 66);
+}
+
+.summary__hint {
+    margin-top: 18px;
+    font-size: 32px;
+    -unity-text-align: middle-center;
+    white-space: normal;
+    color: var(--color-text-dim);
+}
+
+/* 50 (K1, K4): Komuta'nın satırı (yenilgide öğüt, zaferde övgü) */
+.summary__hint--command {
+    font-size: 34px;
+    -unity-font-style: bold;
+    color: var(--teal);
+}
+
+/* ---------------------------------------------------------------- ana ekran (21) */
+
+.home {
+    background-color: rgb(8, 10, 18);
+}
+
+.home__bg {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url("../Sprites/T_UI_SpaceBg.png");
+    -unity-background-scale-mode: scale-and-crop;
+}
+
+.home__safe {
+    flex-direction: column;
+}
+
+.home__top {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    flex-shrink: 0;   /* 48: içerik uzunken (Hangar) üst çubuk 150 → 111 px'e küçülüyordu */
+    height: 150px;
+    padding: 28px 40px 0 40px;
+}
+
+/* 33: dişli + başlık */
+.home__lead {
+    flex-direction: row;
+    align-items: center;
+    flex-shrink: 1;
+}
+
+.home__title {
+    font-size: 64px;
+    -unity-font-style: bold;
+    letter-spacing: 6px;
+    color: var(--color-text);
+}
+
+.home__content {
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-height: 0;      /* 48: sekme içeriği çubukları itmesin; taşan kendi kaydırmasında */
+    overflow: hidden;
+}
+
+/* 28: üstte Flux + kristal çipleri (Flux ilk kazanılınca görünür) */
+.home__chips {
+    flex-direction: row;
+    align-items: center;
+    flex-shrink: 0;   /* 71: çipler başlığa göre daralmasın; başlığı FitTitle küçültür (yoksa başlık ↔ çip yerleşimi birbirini tetikleyip döngüye giriyordu) */
+}
+
+.home__flux {
+    margin-right: 16px;
+}
+
+/* 28 (K10): DAILY düğmesi + rozet (alınacak ödül sayısı). 32: dokunma alanı 126 px (≈ 48 dp), görünen kare 100 px (yüz);
+   eksi kenar boşluğu yerleşimi eskisi gibi tutar (100 × 100 + sağda 16) */
+.home__daily,
+.home__gear {
+    width: 126px;
+    min-width: 0;
+    height: 126px;
+    margin: -13px 3px -13px -13px;
+    padding: 0;
+    border-width: 0;
+    border-radius: 0;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0);
+    background-image: none;
+}
+
+.home__daily-face,
+.home__gear-face {
+    width: 100px;
+    height: 100px;
+    justify-content: center;
+    align-items: center;
+    background-image: url("../Sprites/T_UI_Chip.png");
+    -unity-slice-left: 30;
+    -unity-slice-top: 30;
+    -unity-slice-right: 30;
+    -unity-slice-bottom: 30;
+}
+
+/* 32: FTUE "NEW" rozeti düğmenin (126) değil görünen karenin (100) altına */
+.home__daily > .ftue-new--low {
+    right: 7px;
+    bottom: 1px;
+}
+
+.home__daily:hover,
+.home__gear:hover {
+    background-color: rgba(0, 0, 0, 0);
+}
+
+/* 33: dişli başlığın solunda; görünen kare 100 px, aralık 16 px (dokunma alanı 126 px) */
+.home__gear {
+    margin: -13px 3px -13px -13px;
+}
+
+.home__gear:active {
+    scale: 0.94 0.94;
+}
+
+.home__daily:active {
+    scale: 0.94 0.94;
+}
+
+.home__daily-icon,
+.home__gear-icon {
+    width: 64px;
+    height: 64px;
+    -unity-background-image-tint-color: var(--amber);
+}
+
+.home__badge {
+    position: absolute;
+    top: -12px;
+    right: -12px;
+    min-width: 46px;
+    height: 46px;
+    padding: 0 8px;
+    border-radius: 23px;
+    font-size: 32px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    color: rgb(255, 255, 255);
+    background-color: rgb(232, 76, 66);
+}
+
+/* ---------------------------------------------------------------- Planets: yıldız haritası */
+
+.planets {
+    flex-grow: 1;
+}
+
+.planets__map {
+    flex-grow: 1;
+    flex-basis: 0;   /* 52: içerik haritayı büyütüp paneli sıkıştırmasın */
+    min-height: 0;
+    margin: 0;          /* 52: komşu gezegenler ekranın kenarında kesilsin (önce 0 20px) */
+    overflow: hidden;   /* 52: yana kayan gezegenler haritanın kenarında kesilir */
+}
+
+/* 52: yatay harita: yana kayan içerik (genişliği koddan, gezegen sayısı), altta noktalar */
+.planets__track {
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+}
+
+.planets__dots {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 22px;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.planet-dot {
+    width: 16px;
+    height: 16px;
+    margin: 0 9px;
+    border-radius: 8px;
+    background-color: rgba(255, 255, 255, 0.22);
+}
+
+.planet-dot--done {
+    background-color: var(--amber);
+}
+
+.planet-dot--current {
+    background-color: var(--teal);
+}
+
+.planet-dot--on {
+    width: 26px;
+    height: 26px;
+    border-radius: 13px;
+    border-width: 4px;
+    border-color: rgb(255, 255, 255);
+}
+
+.route {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+}
+
+.planet-node {
+    position: absolute;
+    align-items: center;
+    width: 380px;
+    translate: -50% -50%;
+}
+
+.planet-node__ring {
+    position: absolute;
+    background-image: url("../Sprites/T_UI_Ring.png");
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.planet-node__img {
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.planet-node--locked .planet-node__img {
+    opacity: 0.35;
+}
+
+.planet-node--soon .planet-node__img {
+    opacity: 0.22;
+}
+
+.planet-node__name {
+    margin-top: 6px;
+    font-size: 36px;
+    -unity-font-style: bold;
+    letter-spacing: 4px;
+    -unity-text-align: middle-center;
+    color: var(--color-text);
+    text-shadow: 2px 2px 0 rgba(0, 0, 0, 0.9);
+}
+
+.planet-node--locked .planet-node__name,
+.planet-node--soon .planet-node__name {
+    font-size: 32px;
+    letter-spacing: 2px;
+    color: rgb(190, 198, 214);
+}
+
+.planet-node--selected .planet-node__name {
+    color: var(--amber);
+}
+
+.planet-node__lock {
+    width: 40px;
+    height: 40px;
+    margin-right: 8px;
+    -unity-background-image-tint-color: rgb(190, 198, 214);
+}
+
+.planet-node__label {
+    flex-direction: row;
+    align-items: center;
+}
+
+/* 52: yatay haritada adı yalnız ortadaki (seçili) gezegen gösterir; komşunun adı ekranın kenarında yarım kalıyordu */
+.planet-node .planet-node__label {
+    opacity: 0;
+    transition-property: opacity;
+    transition-duration: 0.15s;
+}
+
+.planet-node--selected .planet-node__label {
+    opacity: 1;
+}
+
+/* gezegen görselleri (UI/Planets; 29: Blender'da Tools/ArtPipeline/ui_planets.py, 420 px, şeffaf; Swarm World hâlâ ui_sprites.py) */
+.planet--arena_01, .planet--home_moon { background-image: url("../Planets/T_Planet_HomeMoon.png"); }
+.planet--arena_02, .planet--frost_moon { background-image: url("../Planets/T_Planet_FrostMoon.png"); }
+.planet--volcanic, .planet--volcanic_world { background-image: url("../Planets/T_Planet_VolcanicWorld.png"); }
+.planet--crystal, .planet--crystal_rock { background-image: url("../Planets/T_Planet_CrystalRock.png"); }
+.planet--storm, .planet--storm_giant { background-image: url("../Planets/T_Planet_StormGiant.png"); }
+.planet--swarm { background-image: url("../Planets/T_Planet_SwarmWorld.png"); }
+
+/* seçili gezegenin paneli */
+/* sabit yükseklik: seçim değişince harita kaymasın; düğmeler alta sabit */
+.planets__sheet {
+    flex-shrink: 0;   /* 52: harita ne kadar uzun olursa olsun panel sabit */
+    height: 790px;   /* 31: 820 → 870 (Hazard kuralları) · 75 (4.7, B): 870 → 790; Hazard yok, "GEZEGEN n" ve sandık satırı kalktı, açıklama "i" ile */
+    margin: 0 32px 24px 32px;
+    padding: 34px 40px 36px 40px;
+}
+
+.sheet__head {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 4px;
+}
+
+.sheet__name {
+    flex-shrink: 1;
+    font-size: 64px;
+    -unity-font-style: bold;
+    letter-spacing: 4px;
+    color: var(--color-text);
+}
+
+.sheet__info {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    margin-top: 14px;
+}
+
+.sheet__rule {
+    flex-shrink: 1;
+    margin-right: 18px;
+    padding: 6px 18px;
+    white-space: normal;   /* 31: uzun kural (Volcanic World) panelden taşıyordu; çerçevenin içinde alt satıra geçer */
+    font-size: 30px;   /* 75 (4.7): 34 → 30, tek çip */
+    border-radius: 12px;
+    background-color: rgba(46, 196, 196, 0.10);
+    -unity-font-style: bold;
+    letter-spacing: 2px;
+    color: var(--teal);
+    border-width: 2px;
+    border-color: var(--teal);
+}
+
+.sheet__rule--none {
+    color: var(--color-text-dim);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+
+.sheet__best {
+    font-size: 36px;
+    color: var(--color-text-dim);
+}
+
+/* 31 (panel çakışması): üst satır PLANET n + sandık bilgisi; başlığın sağında yıldız sayacı ya da sandık düğmesi */
+.sheet__kicker-row {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.sheet__kicker-row .sheet__best {
+    flex-shrink: 1;
+    margin-left: 24px;
+    font-size: 32px;
+    white-space: normal;
+    -unity-text-align: middle-right;
+}
+
+.sheet__head-right {
+    flex-shrink: 0;
+    margin-left: 16px;
+    align-items: flex-end;
+}
+
+.sheet__hazard {
+    margin-top: 14px;
+    font-size: 32px;
+    white-space: normal;
+    color: var(--violet);
+}
+
+.sheet__hazard--locked {
+    color: var(--color-text-dim);
+}
+
+.sheet__buttons {
+    position: absolute;
+    left: 40px;
+    right: 40px;
+    bottom: 36px;
+    flex-direction: row;
+}
+
+.sheet__tier {
+    flex-direction: row;
+    align-items: center;
+    margin-right: 20px;
+}
+
+.sheet__arrow {
+    width: 126px;
+    min-width: 0;
+    height: 130px;
+    margin: 0;
+    padding: 0;
+    font-size: 64px;
+}
+
+.sheet__tier-name {
+    width: 190px;
+    font-size: 36px;
+    -unity-font-style: bold;
+    letter-spacing: 2px;
+    -unity-text-align: middle-center;
+    white-space: normal;
+    color: var(--amber);
+}
+
+.sheet__tier-name--hazard {
+    color: var(--violet);
+}
+
+.sheet__launch {
+    flex-grow: 1;
+    height: 130px;
+    min-width: 0;
+    margin: 0;
+    font-size: 56px;
+    letter-spacing: 8px;
+}
+
+/* ---------------------------------------------------------------- alt çubuk (21, K3: Market · Planets) */
+
+.nav {
+    flex-direction: row;
+    flex-shrink: 0;   /* 48: Hangar'da alt çubuk 190 → 140 px'e küçülüyordu */
+    height: 190px;
+    border-top-width: 2px;
+    border-color: var(--line);
+    background-color: rgba(7, 9, 14, 0.96);
+}
+
+.nav__tab {
+    flex-grow: 1;
+    flex-basis: 0;
+    margin: 0;
+    padding: 18px 0 0 0;
+    border-width: 0;
+    border-radius: 0;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0);
+}
+
+.nav__tab:hover {
+    background-color: rgba(0, 0, 0, 0);
+}
+
+.nav__tab--on {
+    background-image: url("../Sprites/T_UI_NavOn.png");
+    -unity-background-scale-mode: stretch-to-fill;
+}
+
+.nav__icon {
+    width: 76px;
+    height: 76px;
+    -unity-background-image-tint-color: var(--color-text-dim);
+}
+
+.nav__tab--on .nav__icon {
+    -unity-background-image-tint-color: var(--amber);
+}
+
+.nav__label {
+    margin-top: 6px;
+    font-size: 36px;
+    -unity-font-style: bold;
+    letter-spacing: 5px;
+    color: var(--color-text-dim);
+}
+
+.nav__tab--on .nav__label {
+    color: var(--amber);
+}
+
+/* 49: dört sekme (MARKET · GEZEGENLER · SONSUZ · HANGAR): sekme 270 px, "GEZEGENLER" 36 px'te sığmıyor */
+.nav--four .nav__label {
+    font-size: 30px;
+    letter-spacing: 2px;
+}
+
+/* ---------------------------------------------------------------- 49: sonsuz sekmesi (arena listesi) */
+
+.endless {
+    flex-grow: 1;
+    padding: 20px 32px 8px 32px;
+}
+
+.endless__intro {
+    margin: 0 8px 18px 8px;
+    font-size: 34px;
+    white-space: normal;
+    -unity-text-align: middle-center;
+    color: var(--color-text-dim);
+}
+
+.endless__list {
+    flex-grow: 1;
+    flex-shrink: 1;
+}
+
+.endless-card {
+    flex-direction: row;
+    align-items: center;
+    min-height: 236px;
+    margin-bottom: 16px;
+    padding: 18px 26px 18px 18px;
+}
+
+.endless-card--locked {
+    opacity: 0.55;
+}
+
+.endless-card__planet {
+    flex-shrink: 0;
+    width: 176px;
+    height: 176px;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.endless-card__info {
+    flex-grow: 1;
+    flex-shrink: 1;
+    margin: 0 18px 0 20px;
+}
+
+.endless-card__name {
+    font-size: 48px;
+    -unity-font-style: bold;
+    letter-spacing: 3px;
+    color: var(--color-text);
+}
+
+.endless-card__rule {
+    margin-top: 2px;
+    font-size: 30px;   /* 53: 28 → 30 (30 px sınırı) */
+    -unity-font-style: bold;
+    letter-spacing: 1px;
+    white-space: normal;
+    color: var(--teal);
+}
+
+.endless-card__best {
+    margin-top: 10px;
+    font-size: 32px;
+    -unity-font-style: bold;
+    white-space: normal;
+    color: var(--amber);
+}
+
+.endless-card__sub {
+    margin-top: 6px;
+    font-size: 30px;
+    white-space: normal;
+    color: var(--color-text-dim);
+}
+
+.endless-card__lock-row {
+    flex-direction: row;
+    align-items: center;
+    margin-top: 8px;
+}
+
+.endless-card__lock {
+    flex-shrink: 0;
+    width: 44px;
+    height: 44px;
+    margin-right: 10px;
+    -unity-background-image-tint-color: rgb(190, 198, 214);
+}
+
+.endless-card__play {
+    flex-shrink: 0;
+    width: 200px;
+    min-width: 0;
+    height: 126px;
+    margin: 0;
+    padding: 0;
+    font-size: 40px;
+}
+
+/* 49: duraklatmada sonsuz notu */
+.pause__note {
+    margin-top: 10px;
+    font-size: 32px;
+    white-space: normal;
+    -unity-text-align: middle-center;
+    color: var(--color-text-dim);
+}
+
+/* ---------------------------------------------------------------- seviye şeridi (24) */
+
+.sheet__stars {
+    flex-direction: row;
+    align-items: center;
+}
+
+.sheet__star-icon {
+    width: 46px;
+    height: 46px;
+    margin-right: 8px;
+}
+
+.sheet__star-text {
+    font-size: 42px;
+    -unity-font-style: bold;
+    color: var(--color-gold);
+}
+
+.sheet__claim {
+    height: 126px;                 /* 32 (hata turu): 74 → 126 px dokunma (≈ 48 dp) */
+    min-width: 0;
+    margin: 0;
+    padding: 0 28px;
+    font-size: 32px;
+}
+
+.lvl-strip {
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 28px;
+}
+
+.lvl {
+    width: 104px;
+    height: 112px;   /* 75 (4.7, B): zar yüzü: yuvarlak köşe + altta kalın kenar (kabartma) */
+    align-items: center;
+    justify-content: center;
+    border-width: 3px;
+    border-bottom-width: 9px;
+    border-radius: 22px;
+    border-color: rgba(255, 255, 255, 0.22);
+    border-bottom-color: rgba(0, 0, 0, 0.55);
+    background-color: rgb(26, 30, 46);
+}
+
+/* 75 (4.7, B): kazanılan yıldızlar zarın noktaları */
+.lvl__pips {
+    flex-direction: row;
+    margin-top: 6px;
+}
+
+.lvl__pip {
+    width: 16px;
+    height: 16px;
+    margin: 0 4px;
+    border-radius: 8px;
+    background-color: rgba(255, 255, 255, 0.16);
+}
+
+.lvl__pip--on {
+    background-color: var(--color-gold);
+}
+
+/* 75 (4.7, B): sandık ipucu ([sandık] 8 [yıldız]) */
+.sheet__chest-hint {
+    flex-direction: row;
+    align-items: center;
+    margin-top: 6px;
+}
+
+.sheet__chest-icon {
+    width: 34px;
+    height: 34px;
+    margin-right: 6px;
+    -unity-background-image-tint-color: var(--color-text-dim);
+}
+
+.sheet__chest-text {
+    font-size: 28px;
+    -unity-font-style: bold;
+    color: var(--color-text-dim);
+}
+
+.sheet__chest-star {
+    width: 24px;
+    height: 24px;
+    margin-left: 4px;
+}
+
+/* 75 (4.7, B): seviye adı + "i" (açıklamayı aç / kapat) */
+.sheet__feature-row {
+    flex-direction: row;
+    align-items: center;
+    margin-top: 16px;
+}
+
+.sheet__feature-row .sheet__feature {
+    margin-top: 0;
+    flex-shrink: 1;
+}
+
+.sheet__info-btn {
+    flex-shrink: 0;
+    width: 46px;
+    height: 46px;
+    margin-left: 16px;
+    border-width: 3px;
+    border-radius: 23px;
+    border-color: rgba(255, 255, 255, 0.35);
+    font-size: 30px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    color: var(--color-text-dim);
+}
+
+.sheet__info-btn--on {
+    border-color: var(--amber);
+    color: var(--amber);
+}
+
+.lvl--boss {
+    border-color: rgb(232, 76, 66);
+    border-bottom-color: rgb(120, 30, 26);
+}
+
+.lvl--selected,
+.lvl--boss.lvl--selected {
+    border-color: var(--amber);
+    border-bottom-color: rgb(150, 92, 10);
+    background-color: rgb(70, 52, 24);
+}
+
+.lvl--locked {
+    opacity: 0.45;
+}
+
+.lvl__num {
+    font-size: 42px;
+    -unity-font-style: bold;
+    color: var(--color-text);
+    -unity-text-align: middle-center;
+}
+
+.lvl__stars {
+    flex-direction: row;
+    margin-top: 2px;
+}
+
+.lvl__star {
+    width: 28px;
+    height: 28px;
+}
+
+.lvl__lock {
+    width: 34px;
+    height: 34px;
+    margin-top: 4px;
+    -unity-background-image-tint-color: rgb(190, 198, 214);
+}
+
+.lvl__crown {
+    width: 40px;
+    height: 40px;
+    margin-top: 2px;
+}
+
+.lvl__crown--on {
+    -unity-background-image-tint-color: var(--color-gold);
+}
+
+.lvl__crown--off {
+    -unity-background-image-tint-color: rgba(255, 255, 255, 0.25);
+}
+
+.lvl__tag {
+    position: absolute;
+    top: -28px;
+    padding: 0 8px;
+    font-size: 30px;   /* 32: 22 → 28 (dar kutu: 104 px); kutunun üstüne 7 px daha çıkar, şerit 8 px aşağı · 53: 28 → 30 (30 px sınırı) */
+    -unity-font-style: bold;
+    letter-spacing: 1px;
+    color: var(--amber);
+    background-color: rgb(14, 16, 26);
+}
+
+.lvl--boss .lvl__tag {
+    color: rgb(232, 76, 66);
+}
+
+.sheet__feature {
+    margin-top: 16px;
+    font-size: 38px;
+    -unity-font-style: bold;
+    letter-spacing: 2px;
+    color: var(--amber);
+}
+
+.sheet__feature--reward {
+    color: var(--violet);
+}
+
+.sheet__feature-text {
+    margin-top: 4px;
+    font-size: 32px;
+    white-space: normal;
+    color: var(--color-text-dim);
+}
+
+/* ---------------------------------------------------------------- Devam Et (28, K11) */
+
+.continue__info {
+    margin-top: 22px;
+    font-size: 34px;
+    white-space: normal;
+    -unity-text-align: middle-center;
+    color: var(--color-text-dim);
+}
+
+.continue__flux {
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.continue__flux-text {
+    font-size: 46px;
+    -unity-font-style: bold;
+    letter-spacing: 3px;
+    color: var(--ink);
+}
+
+.continue__flux-icon {
+    width: 58px;
+    height: 58px;
+    margin: 0 8px 0 22px;
+    -unity-background-image-tint-color: rgb(58, 18, 96);
+}
+
+.continue__balance {
+    margin-top: 10px;
+    font-size: 32px;
+    -unity-text-align: middle-center;
+    color: var(--violet);
+}
+
+/* ---------------------------------------------------------------- Daily (28, K10) */
+
+/* 32 (hata turu): Daily ana ekranın (yazılı gezegen haritası) üstünde açılır; ortak karartma (0.84) doğrusal renk uzayında
+   karıştığı için zayıf kalıyor, panelin (%92 opak) arkasından gezegen adları okunuyordu. Yalnız bu pencerede koyu karartma. */
+#daily {
+    background-color: rgba(5, 7, 12, 0.96);
+}
+
+.daily__panel {
+    width: 960px;
+    padding: 44px 40px 32px 40px;
+    align-items: stretch;
+}
+
+.daily__head {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.daily__title {
+    font-size: 80px;
+    -unity-font-style: bold;
+    letter-spacing: 6px;
+    color: var(--color-text);
+}
+
+.daily__reset {
+    font-size: 32px;
+    color: var(--color-text-dim);
+}
+
+.daily__section {
+    margin-top: 22px;
+    margin-bottom: 10px;
+}
+
+/* takvim: 7 kare */
+.daily__calendar {
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+/* sıradaki günler gri, bugünkü (alınabilir) kehribar, alınmışlar soluk */
+.dcal {
+    width: 118px;
+    height: 196px;
+    align-items: center;
+    padding: 10px 2px;
+    background-image: url("../Sprites/T_UI_TileOff.png");
+    -unity-slice-left: 24;
+    -unity-slice-top: 24;
+    -unity-slice-right: 24;
+    -unity-slice-bottom: 24;
+    transition-property: scale, opacity;
+    transition-duration: 0.12s;
+}
+
+.dcal--big {
+    border-width: 3px;
+    border-color: var(--violet);
+}
+
+.dcal--claimed {
+    opacity: 0.4;
+    background-image: url("../Sprites/T_UI_TileOff.png");
+}
+
+.dcal--today {
+    opacity: 1;
+    border-width: 4px;
+    border-color: var(--amber);
+}
+
+.dcal--ready {
+    border-width: 0;
+    background-image: url("../Sprites/T_UI_Tile.png");
+}
+
+.dcal--pop {
+    scale: 1.1 1.1;
+}
+
+.dcal__head {
+    font-size: 32px;
+    -unity-font-style: bold;
+    letter-spacing: 1px;
+    color: var(--color-text-dim);
+}
+
+.dcal--today .dcal__head {
+    color: var(--amber);
+}
+
+.dcal--ready .dcal__head,
+.dcal--ready .dcal__amount,
+.dcal--ready .dcal__foot {
+    color: var(--ink);
+}
+
+.dcal__rewards {
+    flex-grow: 1;
+    justify-content: center;
+}
+
+.dcal__reward {
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.dcal__icon {
+    width: 36px;
+    height: 36px;
+    margin-right: 4px;
+}
+
+.dcal__amount {
+    font-size: 32px;
+    -unity-font-style: bold;
+    color: var(--color-text);
+}
+
+.dcal__foot {
+    height: 40px;
+    font-size: 32px;
+    -unity-font-style: bold;
+    letter-spacing: 1px;
+    color: var(--amber);
+}
+
+/* görevler */
+.dtask {
+    flex-direction: row;
+    align-items: center;
+    min-height: 128px;   /* 61: 138 → 128, ara 10 → 6 (haftalık satırı eklenince pencere 1 920 px'e dayandı) */
+    margin-bottom: 6px;
+    padding: 1px 18px;
+    background-image: url("../Sprites/T_UI_PanelDim.png");
+    -unity-slice-left: 40;
+    -unity-slice-top: 40;
+    -unity-slice-right: 40;
+    -unity-slice-bottom: 40;
+    transition-property: scale;
+    transition-duration: 0.12s;
+}
+
+.dtask--ready {
+    background-image: url("../Sprites/T_UI_PanelSel.png");
+}
+
+.dtask--done {
+    opacity: 0.5;
+}
+
+.dtask--bonus {
+    border-width: 0;
+}
+
+.dtask--pop {
+    scale: 1.03 1.03;
+}
+
+.dtask__text {
+    flex-grow: 1;
+    flex-shrink: 1;
+}
+
+.dtask__name {
+    font-size: 30px;   /* 61: 34 → 30 (değiştir düğmesiyle metne kalan yer 396 px; en uzun görev 419 px'ti) */
+    -unity-font-style: bold;
+    white-space: normal;
+    color: var(--color-text);
+}
+
+.dtask__bar-row {
+    flex-direction: row;
+    align-items: center;
+    margin-top: 8px;
+}
+
+.dtask__bar {
+    flex-grow: 1;
+    height: 14px;
+    background-color: rgba(255, 255, 255, 0.12);
+}
+
+.dtask__fill {
+    height: 100%;
+    width: 0;
+    background-color: var(--amber);
+}
+
+.dtask__count {
+    width: 130px;
+    margin-left: 12px;
+    font-size: 32px;
+    color: var(--color-text-dim);
+}
+
+.dtask__reward {
+    flex-direction: row;
+    align-items: center;
+    flex-shrink: 0;   /* 71 (1.2): uzun görev adı (iki satır) ödülü ve simgesini ezmesin */
+    width: 120px;   /* 61: 140 → 120 */
+    margin: 0 8px;
+}
+
+.dtask__reward-icon {
+    flex-shrink: 0;
+    width: 44px;
+    height: 44px;
+    margin-right: 6px;
+}
+
+.dtask__reward-text {
+    font-size: 36px;
+    -unity-font-style: bold;
+    color: var(--color-text);
+}
+
+.daily__button {
+    flex-shrink: 0;
+    width: 200px;
+    min-width: 0;
+    height: 126px;   /* 32: dokunma 126 px (≈ 48 dp) */
+    margin: 0;
+    padding: 0;
+    font-size: 34px;
+}
+
+/* sandık */
+.daily__chest {
+    flex-direction: row;
+    align-items: center;
+    margin-top: 20px;   /* 53 (G): bölüm başlığı (DAILY CHEST) kalktı, kartın kendi başlığı var; 61: 28 → 20 */
+    padding: 14px 18px;
+    background-image: url("../Sprites/T_UI_PanelSel.png");
+    -unity-slice-left: 40;
+    -unity-slice-top: 40;
+    -unity-slice-right: 40;
+    -unity-slice-bottom: 40;
+    transition-property: scale;
+    transition-duration: 0.12s;
+}
+
+.daily__chest--opened {
+    background-image: url("../Sprites/T_UI_PanelDim.png");
+}
+
+.daily__chest--pop {
+    scale: 1.04 1.04;
+}
+
+.daily__chest-tile {
+    width: 120px;
+    height: 120px;
+    padding: 16px;
+    background-image: url("../Sprites/T_UI_Tile.png");
+    -unity-slice-left: 24;
+    -unity-slice-top: 24;
+    -unity-slice-right: 24;
+    -unity-slice-bottom: 24;
+}
+
+.daily__chest-icon {
+    flex-grow: 1;
+}
+
+.daily__chest--opened .daily__chest-icon {
+    opacity: 0.4;
+}
+
+.daily__chest-text {
+    flex-grow: 1;
+    flex-shrink: 1;
+    margin: 0 16px 0 22px;
+}
+
+.daily__chest-title {
+    font-size: 36px;
+    -unity-font-style: bold;
+    letter-spacing: 2px;
+    color: var(--color-text);
+}
+
+.daily__chest-desc {
+    margin-top: 4px;
+    font-size: 30px;   /* 61: 32 → 30 (Meydan Okuma satırı İngilizcede 3 satıra iniyordu) */
+    white-space: normal;
+    color: var(--color-text-dim);
+}
+
+.daily__hint {
+    min-height: 44px;
+    margin-top: 14px;
+    font-size: 32px;
+    -unity-text-align: middle-center;
+    color: var(--violet);
+}
+
+.daily__close {
+    margin: 6px 0 0 0;
+}
+
+/* ---------------------------------------------------------------- 32: çıkış onayı (Android geri tuşu, Planets'te) */
+
+.quit {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(5, 7, 12, 0.96);   /* Daily gibi: arkadaki yazılı harita panelden okunmasın */
+}
+
+.quit__panel {
+    width: 820px;
+    padding: 56px 48px 40px 48px;
+    align-items: stretch;
+}
+
+.quit__title {
+    font-size: 72px;
+    -unity-font-style: bold;
+    letter-spacing: 6px;
+    -unity-text-align: middle-center;
+    color: var(--color-text);
+}
+
+.quit__note {
+    margin: 8px 0 28px 0;
+    font-size: 36px;
+    -unity-text-align: middle-center;
+    color: var(--color-text-dim);
+}
+
+.quit__button {
+    height: 132px;
+    margin: 10px 0;
+}
+
+/* ---------------------------------------------------------------- 33: Ayarlar (SettingsScreen, Design Session #33) */
+
+/* koşu içinde duraklatma panelinin üstünde açılıyor: dolgu opak (PanelSolid), alttaki düğmeler görünmesin */
+.settings__panel {
+    padding: 48px 56px 36px 56px;
+    align-items: stretch;
+    background-image: url("../Sprites/T_UI_PanelSolid.png");
+}
+
+.settings__title {
+    margin-bottom: 16px;
+}
+
+.settings__head,
+.settings__row {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.settings__head {
+    margin-top: 16px;
+}
+
+.settings__row {
+    margin-top: 28px;
+}
+
+.settings__label {
+    font-size: 40px;
+    -unity-font-style: bold;
+    letter-spacing: 4px;
+    color: var(--text);
+}
+
+.settings__label--block {
+    margin-top: 32px;
+}
+
+.settings__value {
+    font-size: 40px;
+    -unity-font-style: bold;
+    color: var(--amber);
+}
+
+.settings__toggle {
+    width: 250px;
+    margin: 0;
+}
+
+.settings__langs {
+    flex-direction: row;
+    margin: 12px -8px 0 -8px;
+}
+
+.settings__lang {
+    flex-grow: 1;
+    flex-basis: 0;
+    min-width: 0;
+    margin: 0 8px;
+    padding: 0 12px;
+}
+
+/* 71 (1.2): yedi dil: Ayarlar'da tek düğme (o anki dil), dokununca liste sayfası */
+.settings__lang-pick {
+    height: 96px;
+    margin: 12px 0 0 0;
+    font-size: 42px;
+}
+
+.langs__panel {
+    display: none;
+    width: 940px;
+}
+
+.langs__list {
+    margin-top: 8px;
+}
+
+.langs__item {
+    height: 104px;
+    margin: 14px 0 0 0;
+    font-size: 42px;
+}
+
+.settings__tips {
+    height: 96px;   /* 60: 108 → 96 (bildirim sütunu eklenince panel 1 920 px'e dayandı) */
+    margin: 16px 0 0 0;
+    font-size: 42px;
+}
+
+.settings__note {
+    margin-top: 10px;
+    font-size: 32px;
+    -unity-text-align: middle-center;
+    color: var(--dim);
+}
+
+.settings__close {
+    margin: 28px 0 0 0;
+}
+
+.settings__about {
+    margin-top: 20px;
+    font-size: 32px;
+    -unity-text-align: middle-center;
+    white-space: normal;
+    color: var(--dim);
+}
+
+/* 57: LICENSES bağlantısı (sürüm satırının altında; kutusuz) */
+.settings__link {
+    align-self: center;
+    height: 80px;
+    margin: 0;
+    padding: 0 32px;
+    border-width: 0;
+    border-radius: 0;
+    background-color: rgba(0, 0, 0, 0);
+    font-size: 34px;
+    -unity-font-style: bold;
+    letter-spacing: 3px;
+    color: var(--amber);
+}
+
+.settings__link:hover,
+.settings__link:active {
+    background-color: rgba(255, 255, 255, 0.06);
+}
+
+/* 57: Lisanslar sayfası (SettingsScreen; Ayarlar panelinin yerine) */
+.licenses__panel {
+    display: none;
+    width: 940px;
+}
+
+.licenses__scroll {
+    height: 1100px;
+    margin-top: 8px;
+}
+
+.licenses__body {
+    padding-right: 12px;
+}
+
+.licenses__head {
+    margin-top: 36px;
+    font-size: 38px;
+    -unity-font-style: bold;
+    letter-spacing: 3px;
+    white-space: normal;
+    color: var(--amber);
+}
+
+.licenses__sub {
+    margin-top: 24px;
+    font-size: 30px;
+    -unity-font-style: bold;
+    white-space: normal;
+    color: var(--text);
+}
+
+.licenses__text {
+    margin-top: 12px;
+    font-size: 28px;
+    white-space: normal;
+    color: var(--dim);
+}
+
+/* kaydırıcı: izleyici 20 px, tutamaç 72 px; dokunma alanı satırın tamamı (126 px) */
+.settings__slider {
+    height: 126px;
+    margin: 0;
+    padding: 0;
+}
+
+.settings__slider .unity-base-slider__input {
+    height: 126px;
+}
+
+.settings__slider .unity-base-slider__drag-container {
+    height: 126px;
+    margin: 0 36px;
+}
+
+.settings__slider .unity-base-slider__tracker {
+    top: 53px;
+    height: 20px;
+    margin-top: 0;
+    border-width: 0;
+    border-radius: 10px;
+    background-color: rgba(255, 255, 255, 0.14);
+}
+
+.settings__slider .unity-base-slider__fill {
+    border-radius: 10px;
+    background-color: var(--amber);
+}
+
+.settings__slider .unity-base-slider__dragger,
+.settings__slider .unity-base-slider__dragger:hover,
+.settings__slider .unity-base-slider__dragger:active {
+    top: 27px;
+    width: 72px;
+    height: 72px;
+    margin: 0 0 0 0;
+    border-width: 6px;
+    border-radius: 36px;
+    border-color: var(--ink);
+    background-color: var(--amber-hi);
+}
+
+.settings__slider .unity-base-slider__dragger-border {
+    display: none;
+}
+
+/* ---------------------------------------------------------------- 50: brifing (BriefingScreen, Design Session #50 K1) */
+
+.brief {
+    background-color: rgba(5, 7, 12, 0.5);
+}
+
+.brief__safe {
+    justify-content: flex-start;
+    align-items: center;
+}
+
+/* güvenli alanın iç boşluğu koddan (UiSafeArea); panel HUD şeridinin yerinden aşağıda, kapı ve Çekirdek görünür */
+.brief__panel {
+    margin-top: 200px;
+    width: 940px;
+    padding: 44px 52px 40px 52px;
+    align-items: center;
+}
+
+.brief__kicker {
+    color: var(--teal);
+    letter-spacing: 8px;
+}
+
+.brief__title {
+    margin-top: 8px;
+    font-size: 84px;
+    -unity-font-style: bold;
+    letter-spacing: 6px;
+    color: var(--text);
+    -unity-text-align: middle-center;
+}
+
+.brief__text {
+    margin-top: 12px;
+    font-size: 48px;
+    -unity-text-align: middle-center;
+    white-space: normal;
+    color: var(--text);
+}
+
+.brief__pips {
+    flex-direction: row;
+    margin-top: 30px;
+}
+
+.brief__pip {
+    width: 22px;
+    height: 22px;
+    margin: 0 10px;
+    background-color: rgba(154, 164, 184, 0.35);
+    rotate: 45deg;
+}
+
+.brief__pip--on {
+    background-color: var(--amber);
+}
+
+.brief__buttons {
+    flex-direction: row;
+    align-self: stretch;
+    margin-top: 34px;
+}
+
+.brief__skip {
+    min-width: 270px;
+    margin: 0 24px 0 0;
+}
+
+.brief__next {
+    flex-grow: 1;
+    margin: 0;
+}
+
+/* ---------------------------------------------------------------- 50: "Nasıl oynanır" (HowToScreen, K7) */
+
+.icon--hand {
+    background-image: url("../Icons/Hud/T_Icon_Hand.png");
+}
+
+.icon--face-fireball {
+    background-image: url("../Icons/Faces/T_Face_Fireball.png");
+}
+
+.icon--face-blank {
+    background-image: url("../Icons/Faces/T_Face_Blank.png");
+}
+
+.icon--face-shockwave {
+    background-image: url("../Icons/Faces/T_Face_Shockwave.png");
+}
+
+/* 75 (2.0): Nasıl Oynanır'daki OVERDRIVE kartı (Overcharge yüzü) */
+.icon--face-blessing {
+    background-image: url("../Icons/Faces/T_Face_Blessing.png");
+}
+
+.icon--buff-double {
+    background-image: url("../Icons/Buffs/T_Buff_Double.png");
+}
+
+.icon--buff-sticky {
+    background-image: url("../Icons/Buffs/T_Buff_Sticky.png");
+}
+
+.icon--buff-echo {
+    background-image: url("../Icons/Buffs/T_Buff_Echo.png");
+}
+
+.howto__panel {
+    width: 940px;
+}
+
+.howto__title {
+    font-size: 80px;
+}
+
+.howto__card {
+    align-self: stretch;
+    height: 660px;
+    margin-top: 28px;
+    padding: 36px 40px;
+    align-items: center;
+    justify-content: center;
+}
+
+.howto__icons {
+    flex-direction: row;
+    justify-content: center;
+    height: 190px;
+}
+
+.howto__icon {
+    width: 170px;
+    height: 170px;
+    margin: 0 14px;
+}
+
+.howto__head {
+    margin-top: 24px;
+    font-size: 56px;
+    -unity-font-style: bold;
+    letter-spacing: 4px;
+    color: var(--amber);
+    -unity-text-align: middle-center;
+    white-space: normal;
+}
+
+.howto__text {
+    margin-top: 16px;
+    font-size: 42px;
+    color: var(--text);
+    -unity-text-align: middle-center;
+    white-space: normal;
+}
+
+.howto__nav {
+    flex-direction: row;
+    align-self: stretch;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 26px;
+}
+
+.howto__mid {
+    flex-grow: 1;
+    align-items: center;
+}
+
+.howto__pips {
+    margin-top: 0;
+}
+
+.howto__pip {
+    width: 30px;
+    height: 30px;
+    margin: 0 12px;
+}
+
+.howto__count {
+    margin-top: 14px;
+    font-size: 32px;
+    color: var(--dim);
+}
+
+.howto__close {
+    align-self: stretch;
+    margin-top: 30px;
+}
+
+/* ---------------------------------------------------------------- 46 (Adım 4): yaş ve rıza (PrivacyScreen) */
+
+/* oyunun üstünde koyu örtü; panel opak (yazı arkadaki ekranla karışmasın) */
+.privacy {
+    background-color: rgba(5, 7, 12, 0.92);
+}
+
+.privacy__safe {
+    justify-content: center;
+    align-items: center;
+}
+
+.privacy__panel {
+    width: 940px;
+    max-height: 100%;   /* 65: kısa ekranda panel ekranı aşmaz, metin kayar */
+    padding: 44px 52px 40px 52px;
+    align-items: stretch;
+    background-image: url("../Sprites/T_UI_PanelSolid.png");
+}
+
+.privacy__title {
+    font-size: 72px;
+    -unity-font-style: bold;
+    letter-spacing: 5px;
+    white-space: normal;
+    -unity-text-align: middle-center;
+    color: var(--text);
+}
+
+.privacy__text {
+    margin-top: 16px;
+    font-size: 42px;
+    white-space: normal;
+    -unity-text-align: middle-center;
+    color: var(--text);
+}
+
+.privacy__scroll {
+    margin-top: 20px;
+    max-height: 980px;
+    flex-shrink: 1;
+    min-height: 0;
+}
+
+/* 65: kısa rıza / yaş metninin kabı; yer yetmezse küçülür ve kayar, yetiyorsa metin kadar yer kaplar */
+.privacy__text-scroll {
+    flex-shrink: 1;
+    min-height: 0;
+}
+
+.privacy__long {
+    font-size: 36px;
+    white-space: normal;
+    color: var(--text);
+}
+
+/* doğum yılı: 4 hane, ortada büyük yazı; sayı klavyesi koddan */
+.privacy__year-field {
+    align-self: center;
+    width: 440px;
+    height: 150px;
+    margin: 32px 0 0 0;
+    padding: 0;
+}
+
+.privacy__year-field > .unity-text-field__input,
+.privacy__year-field .unity-base-text-field__input {
+    height: 150px;
+    padding: 0;
+    border-width: 4px;
+    border-radius: 0;
+    border-color: var(--amber);
+    background-color: rgba(255, 255, 255, 0.06);
+    font-size: 84px;
+    -unity-font-style: bold;
+    letter-spacing: 12px;
+    -unity-text-align: middle-center;
+    color: var(--text);
+}
+
+.privacy__year-field .unity-text-element {
+    font-size: 84px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    color: var(--text);
+}
+
+.privacy__error {
+    margin-top: 14px;
+    min-height: 44px;
+    font-size: 36px;
+    -unity-text-align: middle-center;
+    color: rgb(255, 120, 96);
+}
+
+.privacy__wait {
+    margin-top: 28px;
+    font-size: 40px;
+    -unity-text-align: middle-center;
+    color: var(--dim);
+}
+
+.privacy__link {
+    margin: 0 0 0 0;
+    flex-grow: 1;
+    flex-basis: 0;
+    min-width: 0;
+    height: 104px;
+    padding: 0 16px;
+    font-size: 36px;
+    flex-shrink: 0;   /* 65: kısa ekranda yalnız metin küçülür */
+}
+
+/* 71: tam metnin altında GİZLİLİK POLİTİKASI */
+.privacy__links {
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 24px;
+    flex-shrink: 0;
+}
+
+/* 71: açık rıza kartları (her amaç ayrı beyan) */
+.privacy__cards {
+    margin-top: 12px;
+    flex-shrink: 1;
+    min-height: 0;
+}
+
+.privacy__card {
+    margin-top: 14px;
+    padding: 16px 22px 20px 22px;
+    background-color: rgba(255, 255, 255, 0.05);
+    border-width: 2px;
+    border-color: rgba(255, 255, 255, 0.14);
+}
+
+.privacy__card-text {
+    margin-top: 4px;
+    font-size: 34px;
+    white-space: normal;
+    -unity-text-align: middle-center;
+    color: var(--text);
+}
+
+.privacy__footer {
+    margin-top: 18px;
+    font-size: 30px;
+    white-space: normal;
+    -unity-text-align: middle-center;
+    color: var(--dim);
+}
+
+/* KABUL / RED: aynı görünüm, aynı boy (KVKK: eşit seçenek); 54: ikisi de button--primary (sarı), biri tek başına öne çıkarılmaz.
+   71: kart içinde yan yana; seçilen beyaz çerçeveli, diğeri soluk (seçimden önce ikisi tamamen aynı) */
+.privacy__choice {
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 14px;
+    flex-shrink: 0;   /* 65 */
+}
+
+.privacy__opt {
+    margin: 0;
+    flex-grow: 1;
+    flex-basis: 0;
+    min-width: 0;
+    height: 100px;
+    padding: 0 12px;
+    font-size: 33px;
+    border-color: rgb(255, 255, 255);
+}
+
+.privacy__opt--on {
+    border-width: 5px;
+}
+
+.privacy__opt--off {
+    opacity: 0.4;
+}
+
+/* 71: ilk açılış kartının altı: kısa aydınlatma (gri, küçük) + "Aydınlatma metni ›" */
+.privacy__note-box {
+    margin-top: 34px;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.privacy__note {
+    font-size: 29px;
+    white-space: normal;
+    -unity-text-align: middle-center;
+    color: var(--dim);
+}
+
+/* 71: yazı gibi görünen bağlantı (Aydınlatma metni ›, Ayrıntılar ›) */
+.privacy__textlink {
+    align-self: center;
+    height: 72px;
+    min-width: 0;
+    margin: 6px 0 0 0;
+    padding: 0 18px;
+    border-width: 0;
+    background-image: none;
+    background-color: rgba(0, 0, 0, 0);
+    font-size: 31px;
+    -unity-font-style: bold;
+    color: var(--amber);
+}
+
+.privacy__textlink:hover,
+.privacy__textlink:active {
+    background-color: rgba(255, 255, 255, 0.06);
+}
+
+/* 71: yan yana iki düğmenin arası (USS'te :first-child yok) */
+.privacy__gap {
+    margin-right: 20px;
+}
+
+.privacy__ok {
+    margin: 28px 0 0 0;
+    flex-shrink: 0;   /* 65 */
+}
+
+/* 73 (1.3): rıza özet katmanı: amaçlar kartta sola dayalı madde listesi, altında not, eşit iki düğme, "Tek tek seç ›" */
+.privacy__summary {
+    margin-top: 14px;
+}
+
+.privacy__summary-lead {
+    font-size: 36px;
+    -unity-font-style: bold;
+    white-space: normal;
+    -unity-text-align: middle-left;
+    color: var(--text);
+}
+
+.privacy__summary-list {
+    margin-top: 12px;
+    padding: 18px 22px 20px 22px;
+    font-size: 34px;
+    white-space: normal;
+    -unity-text-align: upper-left;
+    color: var(--text);
+    background-color: rgba(255, 255, 255, 0.05);
+    border-width: 2px;
+    border-color: rgba(255, 255, 255, 0.14);
+}
+
+.privacy__summary-note {
+    margin-top: 16px;
+    font-size: 30px;
+    white-space: normal;
+    -unity-text-align: middle-center;
+    color: var(--dim);
+}
+
+.privacy__choice--all {
+    margin-top: 26px;
+}
+
+.privacy__choice--all > .privacy__opt {
+    height: 110px;
+}
+
+/* ---------------------------------------------------------------- 46 (Adım 5): ödüllü reklam düğmesi (AdButton) */
+
+.icon--ad {
+    background-image: url("../Icons/Hud/T_Icon_Ad.png");
+}
+
+.adbtn {
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.adbtn__icon {
+    flex-shrink: 0;
+    width: 56px;
+    height: 56px;
+    margin-right: 16px;
+    -unity-background-image-tint-color: var(--amber);
+}
+
+.button--primary .adbtn__icon {
+    -unity-background-image-tint-color: var(--ink);
+}
+
+.adbtn__text {
+    margin: 0;
+    padding: 0;
+    -unity-text-align: middle-center;
+}
+
+/* hazır değil (İnternet gerekli / Reklam yükleniyor): gri düğme (button--off gibi), yazı okunur kalsın; yazı küçük, gerekirse iki satır */
+.adbtn--wait,
+.adbtn--wait:hover,
+.adbtn--wait:active {
+    color: rgb(160, 168, 186);
+    background-image: url("../Sprites/T_UI_BtnOff.png");
+}
+
+.adbtn--wait:disabled {
+    opacity: 0.9;
+}
+
+.adbtn--wait .adbtn__text {
+    font-size: 34px;
+    letter-spacing: 2px;
+    white-space: normal;
+}
+
+.summary__double.adbtn--wait .adbtn__text,
+.daily__button.adbtn--wait .adbtn__text,
+.market__flux-btn.adbtn--wait .adbtn__text {
+    font-size: 26px;
+    letter-spacing: 1px;
+}
+
+/* Ganimet ×2: kristal kutusunun başlığında, sağda */
+.summary__double {
+    flex-shrink: 0;
+    height: 96px;
+    min-width: 0;
+    max-width: 470px;
+    margin: 0 0 0 16px;
+    padding: 0 22px;
+    font-size: 34px;
+}
+
+.summary__double .adbtn__icon {
+    width: 44px;
+    height: 44px;
+    margin-right: 12px;
+}
+
+/* Günlük Sandık düğmesi (200 px): küçük simge */
+.daily__button .adbtn__icon {
+    width: 42px;
+    height: 42px;
+    margin-right: 10px;
+}
+
+/* ---------------------------------------------------------------- 60: bildirim izni penceresi (NotifyScreen) */
+
+.notify__panel {
+    background-image: url("../Sprites/T_UI_PanelSolid.png");   /* alttaki ana ekran yazıları görünmesin */
+}
+
+.notify__title {
+    font-size: 72px;
+}
+
+.notify__text {
+    margin-top: 24px;
+    font-size: 44px;
+    white-space: normal;
+    -unity-text-align: middle-center;
+    color: var(--color-text);
+}
+
+.notify__note {
+    margin-top: 16px;
+    font-size: 32px;
+    white-space: normal;
+    -unity-text-align: middle-center;
+    color: var(--color-text-dim);
+}
+
+/* 60: Ayarlar'da titreşim + bildirimler yan yana (iki eşit sütun: üstte ad, altta düğme) */
+.settings__pair {
+    flex-direction: row;
+    margin: 24px -8px 0 -8px;
+}
+
+.settings__cell {
+    flex-grow: 1;
+    flex-basis: 0;
+    min-width: 0;
+    margin: 0 8px;
+    align-items: stretch;
+}
+
+.settings__label--small {
+    font-size: 34px;
+    letter-spacing: 3px;
+    -unity-text-align: middle-center;
+}
+
+.settings__cell .settings__toggle {
+    width: auto;
+    margin-top: 8px;
+}
+
+/* 71 (1.2): üç sütun (titreşim, bildirimler, ekran efekti); uzun dillerde ad iki satıra iner, düğmeler hizalı kalsın diye ad yüksekliği sabit */
+.settings__cell .settings__label--small {
+    height: 68px;
+    padding-top: 0;
+    padding-bottom: 0;
+    font-size: 28px;
+    letter-spacing: 2px;
+    white-space: normal;
+    -unity-text-align: lower-center;
+}
+
+/* ---------------------------------------------------------------- 61: Daily — görev değiştirme ve haftalık sandık */
+
+.dtask__swap {
+    flex-shrink: 0;
+    width: 96px;
+    min-width: 0;
+    height: 126px;   /* dokunma 126 px (≈ 48 dp), Daily düğmeleriyle aynı */
+    margin: 0 10px 0 0;
+    padding: 0;
+    align-items: center;
+    justify-content: center;
+}
+
+.dtask__swap-icon {
+    width: 54px;
+    height: 54px;
+}
+
+.dtask--weekly {
+    border-width: 3px;
+    border-color: var(--violet);
+}
+
+.dtask__tick {
+    position: absolute;
+    top: -6px;
+    width: 4px;
+    height: 26px;
+    margin-left: -2px;
+    background-color: var(--color-text-dim);
+}
+
+/* 61: haftalık satırda sıradaki basamağın ödülü (kristal ve / veya Flux) */
+.dtask__reward--wide {
+    width: auto;
+    min-width: 120px;
+}
+
+.dtask__reward-icon--second {
+    margin-left: 12px;
+}
+
+/* ---------------------------------------------------------------- 69 (K1–K2, K4): videolu kart + Nasıl Oynanır videosu */
+
+.vcard__panel {
+    width: 860px;
+    padding: 40px 40px 32px 40px;
+}
+
+.vcard__title {
+    font-size: 64px;
+    margin-bottom: 20px;
+    white-space: normal;
+    -unity-text-align: middle-center;
+}
+
+.vcard__video {
+    align-self: stretch;
+    height: 940px;   /* kod genişliğe göre klibin oranına çeker */
+    background-color: rgb(13, 15, 23);
+    -unity-background-scale-mode: scale-to-fit;
+    border-width: 3px;
+    border-color: rgba(240, 162, 28, 0.55);
+}
+
+.vcard__caption {
+    margin-top: 22px;
+    font-size: 38px;
+    -unity-font-style: bold;
+    white-space: normal;
+    -unity-text-align: middle-center;
+    color: var(--color-primary);
+}
+
+.vcard__caption--wild {
+    color: var(--crystal);
+}
+
+.vcard__go {
+    align-self: stretch;
+    margin-top: 26px;
+}
+
+.howto__video {
+    height: 380px;
+    width: 300px;
+    margin-bottom: 8px;
+    background-color: rgb(13, 15, 23);
+    -unity-background-scale-mode: scale-to-fit;
+    border-width: 2px;
+    border-color: rgba(240, 162, 28, 0.55);
+}
+
+/* 75 (4.1): "SIRADAKİ" bloğu (özet + gezegen paneli) ve yarının ödülü */
+.next-goal {
+    flex-shrink: 0;
+    align-self: stretch;
+    margin-top: 10px;
+    padding: 6px 14px 10px 14px;
+    border-width: 2px;
+    border-color: rgba(240, 162, 28, 0.35);
+    background-color: rgba(240, 162, 28, 0.06);
+}
+
+.next-goal__caption {
+    font-size: 22px;
+    letter-spacing: 2px;
+    -unity-text-align: middle-center;
+    color: var(--color-text-dim);
+}
+
+.next-goal__reward {
+    font-size: 28px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    white-space: normal;
+    color: var(--amber);
+}
+
+.next-goal__track {
+    margin-top: 6px;
+    height: 10px;
+    background-color: rgba(255, 255, 255, 0.10);
+    overflow: hidden;
+}
+
+.next-goal__fill {
+    height: 100%;
+    width: 0;
+    background-color: var(--amber);
+}
+
+.next-goal__fill--anim {
+    transition-property: width;
+    transition-duration: 0.6s;
+    transition-timing-function: ease-out;
+}
+
+.next-goal--sheet {
+    margin-top: 4px;
+}
+
+/* gezegen paneli: tek satır (ödül + kısa çubuk); panelin düğmeleri alta sabit, yer az */
+.next-goal--compact {
+    flex-direction: row;
+    align-items: center;
+    padding: 2px 12px 2px 12px;
+}
+
+.next-goal--compact .next-goal__reward {
+    flex-grow: 1;
+    flex-shrink: 1;
+    margin: 0;
+    padding: 0;
+    font-size: 22px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    -unity-text-align: middle-left;
+}
+
+.next-goal--compact .next-goal__track {
+    flex-shrink: 0;
+    width: 140px;
+    margin-top: 0;
+    margin-left: 12px;
+    height: 8px;
+}
+
+/* Günlük düğmesinin altında, haritanın üstünde */
+.next-goal__tomorrow {
+    position: absolute;
+    top: 100%;
+    left: -120px;
+    right: -120px;
+    margin-top: 6px;
+    font-size: 24px;
+    -unity-text-align: upper-center;
+    white-space: nowrap;
+    color: var(--teal);
+}
+
+/* 75 (4.5): Ayarlar üç başlıkta (SES VE HİS · OYUN · GİZLİLİK) */
+.settings__section {
+    margin-top: 26px;
+    padding-bottom: 4px;
+    border-bottom-width: 2px;
+    border-color: rgba(240, 162, 28, 0.35);
+    font-size: 26px;
+    -unity-font-style: bold;
+    letter-spacing: 4px;
+    color: var(--amber);
+}
+
+.settings__row--tight {
+    margin-top: 14px;
+}
+
+.settings__label--row {
+    font-size: 34px;
+    letter-spacing: 3px;
+}
+
+.settings__lang-pick--row {
+    width: 420px;
+    height: 84px;
+    margin: 0;
+    font-size: 36px;
+}
+
+.settings__pair--buttons {
+    margin-top: 16px;
+}
+
+.settings__half {
+    flex-grow: 1;
+    flex-basis: 0;
+    min-width: 0;
+    height: 96px;
+    margin: 0 8px;
+    padding: 0 12px;
+    font-size: 30px;
+    white-space: normal;
+}

@@ -1,0 +1,38 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <!-- Oyun içi HUD (12, 3b): üst şerit (kale, altın (14), duraklat, bayraklı ilerleme) + orta yazılar + uçan altın pulları (14). Sadece duraklat düğmesi dokunuş yakalar. Stiller: Hud.uss -->
+    <ui:VisualElement name="hud" class="screen hud" picking-mode="Ignore">
+        <ui:VisualElement name="hud-safe" class="safe" picking-mode="Ignore">
+            <ui:VisualElement name="hud-strip" class="hud__strip" picking-mode="Ignore">
+                <ui:VisualElement class="hud__row" picking-mode="Ignore">
+                    <ui:VisualElement class="hud__castle" picking-mode="Ignore">
+                        <ui:VisualElement class="icon icon--castle hud__castle-icon" picking-mode="Ignore" />
+                        <ui:VisualElement name="hud-hp" class="hud__meter" picking-mode="Ignore">
+                            <ui:VisualElement name="hud-hp-fill" class="hud__meter-fill" picking-mode="Ignore" />
+                            <ui:VisualElement name="hud-shield-fill" class="hud__shield-fill" picking-mode="Ignore" />
+                            <ui:Label name="hud-hp-text" class="hud__meter-text" text="100/100" picking-mode="Ignore" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="hud-gold" class="hud__gold" picking-mode="Ignore">
+                        <ui:VisualElement name="hud-gold-icon" class="icon icon--coin hud__gold-icon" picking-mode="Ignore" />
+                        <ui:Label name="hud-gold-text" class="hud__gold-text" text="0" picking-mode="Ignore" />
+                    </ui:VisualElement>
+                    <ui:Button name="hud-pause" class="hud__pause">
+                        <ui:VisualElement class="icon icon--pause hud__pause-icon" picking-mode="Ignore" />
+                    </ui:Button>
+                </ui:VisualElement>
+                <ui:VisualElement name="hud-progress" class="hud__progress" picking-mode="Ignore">
+                    <ui:VisualElement class="hud__progress-track" picking-mode="Ignore">
+                        <ui:VisualElement name="hud-progress-fill" class="hud__progress-fill" picking-mode="Ignore" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="hud-flags" class="hud__flags" picking-mode="Ignore" />
+                </ui:VisualElement>
+                <ui:Label name="hud-wave" class="hud__wave" text="Sector 1" picking-mode="Ignore" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="hud-center" class="hud__center panel" picking-mode="Ignore">
+            <ui:Label name="hud-title" class="hud__title" text="GET READY" picking-mode="Ignore" />
+            <ui:Label name="hud-sub" class="hud__sub" text="Wave 1 in 3" picking-mode="Ignore" />
+        </ui:VisualElement>
+        <ui:VisualElement name="hud-coins" class="hud__coins" picking-mode="Ignore" />
+    </ui:VisualElement>
+</ui:UXML>

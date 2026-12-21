@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9f77010cdd8c64845bed5b517d6588d4, type: 3}
+  m_Name: ImpactConfig
+  m_EditorClassIdentifier: DiceSiege.Runtime::DiceSiege.Data.ImpactConfig
+  damage: 10
+  minSpeed: 1
+  dieContactRadius: 0.6
+  dieHalfHeight: 0.55
+  knockbackDistance: 1.6
+  knockbackDuration: 0.3
+  knockbackHop: 0.6
+  knockbackAlongVelocity: 0.5
+  hitFlashDuration: 0.1
+  punchStrength: 0.3
+  punchDuration: 0.15
+  heavyPunchMultiplier: 1.6
+  impactRingRadius: 0.45
+  shakeOnKill: 0.05
+  shakeOnHeavy: 0.1
+  shakeDuration: 0.15
+  physicalCollision: 0
+  physicalContactMargin: 0.3

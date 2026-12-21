@@ -1,0 +1,25 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <!-- Dükkan — Supply Drop (14, Design Session #12; 21: başlık): draft'tan sonra, süre durmuşken. Kartlar ShopScreen'de koddan kurulur.
+         Stiller: Shop.uss (kart gövdesi Draft.uss: .card) -->
+    <ui:VisualElement name="shop" class="screen shop">
+        <ui:VisualElement name="shop-safe" class="safe">
+            <ui:VisualElement class="shop__content">
+                <ui:VisualElement class="shop__header">
+                    <ui:Label name="shop-wave" class="shop__wave" text="WAVE 1 CLEARED" />
+                    <ui:Label class="shop__title" text="SUPPLY DROP" />
+                    <ui:VisualElement name="shop-gold-chip" class="chip shop__gold">
+                        <ui:VisualElement class="icon icon--coin shop__gold-icon" />
+                        <ui:Label name="shop-gold" class="shop__gold-text" text="0" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement class="shop__middle">
+                    <ui:VisualElement name="shop-cards" class="shop__cards" />
+                    <ui:Label name="shop-hint" class="shop__hint" text="" />
+                </ui:VisualElement>
+                <ui:VisualElement class="shop__buttons">
+                    <ui:Button name="shop-continue" class="button button--primary shop__continue" text="CONTINUE" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

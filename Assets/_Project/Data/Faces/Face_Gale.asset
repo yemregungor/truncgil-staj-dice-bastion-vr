@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 46902df7bd2b69044b0fff67dd617041, type: 3}
+  m_Name: Face_Gale
+  m_EditorClassIdentifier: DiceSiege.Runtime::DiceSiege.Data.Faces.GaleFace
+  id: gale
+  displayName: Gale
+  blurb: A wind lane that blows enemies back.
+  color: {r: 0.58, g: 0.47, b: 0.18, a: 1}
+  faceMaterial: {fileID: 2100000, guid: 31d4f1b85896aa74f9197f1ed8effe4e, type: 2}
+  icon: {fileID: 2800000, guid: cac027b9446bf4d45a6a50cb165baeb8, type: 3}
+  cue: {fileID: 11400000, guid: 82f4542a64f37d4468f5dcd0597b7a90, type: 2}
+  basePower: 8
+  levelMultipliers:
+  - 0.75
+  - 1
+  - 1.3
+  - 1.65
+  - 2
+  draftWeight: 1
+  width: 3
+  length: 6
+  duration: 5
+  enemyPush: 1.2
+  diceAccel: 10
+  radius: 1.5
+  hitsFlying: 1
+  laneMaterial: {fileID: 2100000, guid: 987603011e018c64cb746748d5ac8def, type: 2}
+  loopCue: {fileID: 11400000, guid: 4e04733d7740dfb4b9e3d1b3b241c8ed, type: 2}

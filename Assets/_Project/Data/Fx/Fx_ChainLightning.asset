@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eede59aba6ea91d4f8408021c4ac6d9e, type: 3}
+  m_Name: Fx_ChainLightning
+  m_EditorClassIdentifier: DiceSiege.Runtime::DiceSiege.Data.FxCue
+  particles: {fileID: 4689111677879228522, guid: 1dd83c2b1df64014fa7bdf61aedc0144, type: 3}
+  scaleMode: 0
+  scale: 1.4
+  tint: 1
+  height: 0.5
+  ring: 1
+  ringScale: 1
+  sound: 141
+  gain: 1
+  pitch: {x: 1, y: 1}
+  shake: 0.04
+  shakeDuration: 0.18
+  screenStrength: 0.3
+  screenColor: {r: 0.8, g: 0.9, b: 1, a: 1}
+  screenTime: 0.22
+  screenCooldown: 4
+  delay: 0

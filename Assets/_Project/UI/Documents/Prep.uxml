@@ -1,0 +1,11 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <!-- Dalga arası hazırlık (07; 32: panel). Kök ve kart dokunuşu geçirir, sadece düğme yakalar. Stiller: Prep.uss -->
+    <ui:VisualElement name="prep" class="screen prep" picking-mode="Ignore">
+        <ui:VisualElement name="prep-card" class="panel prep__card" picking-mode="Ignore">
+            <ui:Label name="prep-kicker" class="prep__kicker" text="WAVE 1 CLEARED" picking-mode="Ignore" />
+            <ui:Label name="prep-next" class="prep__next" text="WAVE 2" picking-mode="Ignore" />
+            <ui:Label name="prep-count" class="prep__count" text="3" picking-mode="Ignore" />
+            <ui:Button name="prep-start" class="button button--primary prep__start" text="START" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

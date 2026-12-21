@@ -1,0 +1,1001 @@
+# DiceSiege — Endonezce tablo (71, 1.2 madde 4). Satır: İngilizce<TAB>ID; \n = satır sonu.
+# Bu dosya Tools/Localization/tr_id.txt'den üretilir (build_lang.py); elle düzenlenirse kaynak da güncellenmeli.
+# Tabloda olmayan anahtar İngilizce görünür.
+
+# Ayarlar (33)
+SETTINGS	PENGATURAN
+MUSIC	MUSIK
+EFFECTS	EFEK
+VIBRATION	GETARAN
+LANGUAGE	BAHASA
+SHOW TIPS AGAIN	TAMPILKAN TIPS LAGI
+PRIVACY POLICY	KEBIJAKAN PRIVASI
+CLOSE	TUTUP
+ON	NYALA
+OFF	MATI
+Tips will show again.	Tips akan muncul lagi.
+Version {0}	Versi {0}
+Sounds: Kenney (CC0) · Font: Chakra Petch (OFL)	Suara: Kenney (CC0) · Font: Chakra Petch (OFL)
+{0}%	{0}%
+
+# Duraklatma
+PAUSED	JEDA
+RESUME	LANJUT
+RESTART	ULANGI
+LEVEL {0}	LEVEL {0}
+
+# Yüz ve eşya açıklamaları
+No effect\nImpact damage only	Tanpa efek\nHanya damage benturan
+Next thrown dice ×{0}\nImpact and face, stacks	Dadu berikutnya ×{0}\nBenturan dan sisi, bertumpuk
+{0} damage after {1} s\n{2} m, hits flyers	{0} damage setelah {1} dtk\n{2} m, kena musuh terbang
+Hits {0} times, {1} each\nJumps to nearest, hits flyers	Kena {0} kali, masing-masing {1}\nLompat ke yang terdekat, kena musuh terbang
+Vent erupts after {0} s, {1} m\n{2} damage + burn, pushes back\nLaunches nearby dice	Kawah meletus setelah {0} dtk, {1} m\n{2} damage + bakar, mendorong mundur\nMelempar dadu di dekatnya
+{0} damage, {1} m\n+{2}% vs frozen	{0} damage, {1} m\n+{2}% ke yang beku
+Freeze {0} s, {1} m\n{2} damage	Bekukan {0} dtk, {1} m\n{2} damage
+Freeze {0} s, {1} m\n{2} damage, not flyers	Bekukan {0} dtk, {1} m\n{2} damage, tidak ke musuh terbang
+Gale lane for {0} s, {1} x {2} m\nEnemies in it are blown back\n{3} damage	Jalur angin {0} dtk, {1} x {2} m\nMusuh di dalamnya terdorong mundur\n{3} damage
+Ice patch for {0} s, {1} m\nEnemies on it {2}% slower\n{3} damage	Area es {0} dtk, {1} m\nMusuh di atasnya {2}% lebih lambat\n{3} damage
++{0} scrap per enemy hit\n{1} damage, {2} m	+{0} rongsokan per musuh terkena\n{1} damage, {2} m
+Lifts enemies for {0} s, {1} m\nThey can't move\n{2} damage on landing	Mengangkat musuh {0} dtk, {1} m\nMereka tak bisa bergerak\n{2} damage saat mendarat
+{0} damage/s for {1} s\n{2} m cloud	{0} damage/dtk selama {1} dtk\nAwan {2} m
+{0} damage/s for {1} s\n{2} m cloud, not flyers	{0} damage/dtk selama {1} dtk\nAwan {2} m, tidak ke musuh terbang
++{0} core shield\nBlocks damage, fades in a few seconds	+{0} perisai inti\nMenahan damage, hilang dalam beberapa detik
+{0} damage, {1} m\nPushes back {2} m	{0} damage, {1} m\nMendorong mundur {2} m
+{0} shots × {1} in {2} s\nDie stays, hits flyers	{0} tembakan × {1} dalam {2} dtk\nDadu tetap di tempat, kena musuh terbang
+Splits into {0} mini dice\nEach: random face of this dice, {1}% power	Pecah jadi {0} dadu mini\nMasing-masing: sisi acak dadu ini, {1}% kekuatan
+Pulls enemies in\n{0} m, {1} s, dice stays	Menarik musuh\n{0} m, {1} dtk, dadu tetap
+Pulls ground enemies in\n{0} m, {1} s, dice stays	Menarik musuh darat\n{0} m, {1} dtk, dadu tetap
+Blank result:\n{0} damage, {1} m	Jika kosong:\n{0} damage, {1} m
+{0}% chance:\nresult triggers twice	Peluang {0}%:\nhasil aktif dua kali
+Picks up buffs\nfrom +{0} m further	Mengambil buff\ndari +{0} m lebih jauh
+Steady throws\n+{0}% reach	Lemparan Stabil\n+{0}% jangkauan
+Impact damage x{0}\nKnockback +{1}%	Damage benturan x{0}\nDorongan +{1}%
+
+# Draft
+Upgrade	Upgrade
+Repair	Perbaikan
+NEW DICE	DADU BARU
+SHOP	TOKO
+HUGE WAVE CLEARED  ·  BIG REWARD	GELOMBANG RAKSASA SELESAI  ·  HADIAH BESAR
+WAVE {0} CLEARED	GELOMBANG {0} SELESAI
+Pick a face for dice {0}	Pilih sisi untuk dadu {0}
+Place your card	Pasang kartumu
+Pick a card	Pilih kartu
+FACE	SISI
+UPGRADE	UPGRADE
+ITEM	ITEM
+REPAIR	PERBAIKAN
++{0} level to a face\nUp to level III	+{0} level untuk satu sisi\nMaksimal level III
++{0} core HP	+{0} HP inti
+Tap a card first	Ketuk kartu dulu
+Upgrade goes on a face	Upgrade dipasang di sisi
+Faces go on a dice face	Sisi dipasang di sisi dadu
+{0} is already max level	{0} sudah level maksimal
+Blank can't be upgraded	Sisi kosong tak bisa di-upgrade
+Dice {0} already has {1}	Dadu {0} sudah punya {1}
+Both item slots are full. Drop on an item to replace it.	Kedua slot item penuh. Lepas di atas item untuk menggantinya.
+PLACED	TERPASANG
+ON DICE x{0}	DI DADU x{0}
+NEW	BARU
+CORE {0:0}/{1:0}	INTI {0:0}/{1:0}
+Drop Upgrade on a face. Amber = can level up.	Lepas Upgrade di satu sisi. Oranye = bisa naik level.
+Tap a face to upgrade. Amber = can level up.	Ketuk sisi untuk upgrade. Oranye = bisa naik level.
+Drop {0} on a dice. Both slots full? Pick an item to replace.	Lepas {0} di dadu. Kedua slot penuh? Pilih item yang diganti.
+Tap a dice for {0}. Both slots full? Pick an item to replace.	Ketuk dadu untuk {0}. Kedua slot penuh? Pilih item yang diganti.
+Drop {0} on a face. Amber = level up.	Lepas {0} di satu sisi. Oranye = naik level.
+Tap a face for {0}. Amber = level up.	Ketuk sisi untuk {0}. Oranye = naik level.
+{0} levels up to {1} on dice {2}.	{0} naik ke level {1} di dadu {2}.
+empty	kosong
+{0} replaces {1} on dice {2}.	{0} menggantikan {1} di dadu {2}.
+{0} goes on dice {1}.	{0} dipasang di dadu {1}.
+Core heals {0:0} HP, to {1:0}/{2:0}.	Inti pulih {0:0} HP, jadi {1:0}/{2:0}.
+Drag a card onto dice {0}, or tap a card, then a face.	Seret kartu ke dadu {0}, atau ketuk kartu lalu satu sisi.
+Drag the card onto a dice, or tap it, then a face.	Seret kartu ke dadu, atau ketuk lalu pilih sisi.
+Drag a card onto a dice, or tap a card, then a target.	Seret kartu ke dadu, atau ketuk kartu lalu target.
+
+# Koşu sonu, devam, hazırlık
+Crystals: {0}	Kristal: {0}
+CORE LOST	INTI JATUH
+{0} CLEARED	{0} SELESAI
+LEVEL {0} CLEARED	LEVEL {0} SELESAI
+VICTORY	MENANG
+{0} CLEARED!	{0} SELESAI!
+NEW BEST!	REKOR BARU!
++{0} DICE! {1} DICE IN HAND	+{0} DADU! {1} DADU DI TANGAN
+NEW FACE: {0}	SISI BARU: {0}
+NEW ITEM: {0}	ITEM BARU: {0}
+SUPPLY DROP UNLOCKED	PASOKAN TERBUKA
+{0} MASTERED!	{0} DIKUASAI!
++{0} FLUX  ·  HANGAR UNLOCKED	+{0} FLUX  ·  HANGAR TERBUKA
+HANGAR UNLOCKED	HANGAR TERBUKA
+DAILY UNLOCKED	HARIAN TERBUKA
+{0} UNLOCKED!	{0} TERBUKA!
+LEVEL {0} UNLOCKED	LEVEL {0} TERBUKA
+{0} UNLOCKED	{0} TERBUKA
+All {0} waves	Semua {0} gelombang
+Wave {0}/{1}	Gelombang {0}/{1}
+3 stars: finish with {0}%+ core health	3 bintang: selesaikan dengan HP inti {0}%+
+MARKET	MARKET
+NEXT LEVEL	LEVEL BERIKUTNYA
+Waves reached ({0})	Gelombang dicapai ({0})
+Victory	Menang
+First clear	Selesai pertama
+New star	Bintang baru
+New stars ({0})	Bintang baru ({0})
+Hazard first clear	Selesai pertama Bahaya
+{0} first clear	Selesai pertama {0}
+Upgrades +{0}%	Upgrade +{0}%
+LEVEL {0}  ·  WAVE {1}/{2}	LEVEL {0}  ·  GELOMBANG {1}/{2}
+LEVEL {0}  ·  WAVE {1}	LEVEL {0}  ·  GELOMBANG {1}
+You have {0} Flux	Kamu punya {0} Flux
+BOSS INCOMING	BOS DATANG
+FINAL ASSAULT	SERANGAN TERAKHIR
+HUGE WAVE	GELOMBANG RAKSASA
+WAVE {0}	GELOMBANG {0}
+HUGE WAVE CLEARED	GELOMBANG RAKSASA SELESAI
++{0} FLUX	+{0} FLUX
+
+# Ana ekran, Hangar, Market düğümleri
+QUIT GAME?	KELUAR GAME?
+Your progress is saved.	Progresmu tersimpan.
+KEEP PLAYING	LANJUT MAIN
+QUIT	KELUAR
+OPEN CHEST	BUKA PETI
+PLANET {0}	PLANET {0}
+COMING SOON	SEGERA HADIR
+SOON	SEGERA
+PLANET {0}  ·  MASTERED	PLANET {0}  ·  DIKUASAI
+NO PLANET RULE	TANPA ATURAN PLANET
+Defeat the {0} boss to unlock	Kalahkan bos {0} untuk membuka
+Defeat the previous planet boss to unlock	Kalahkan bos planet sebelumnya untuk membuka
+LOCKED	TERKUNCI
+OPEN CHEST  +{0}  +{1} FLUX	BUKA PETI  +{0}  +{1} FLUX
+OPEN CHEST  +{0}	BUKA PETI  +{0}
+Next chest at {0} stars	Peti berikutnya di {0} bintang
+All chests opened	Semua peti sudah dibuka
+<b>New: {0}</b>	<b>Baru: {0}</b>
+FIRST CLEAR  +{0} FLUX  ·  BOSS +{1}	SELESAI PERTAMA  +{0} FLUX  ·  BOS +{1}
+NORMAL	NORMAL
+ELITE	ELIT
+BOSS	BOS
+HANGAR	HANGAR
+PLANETS	PLANET
+Defeat {0}'s boss to get dice {1}	Kalahkan bos {0} untuk dapat dadu {1}
+Dice {0} is not in your hand yet	Dadu {0} belum ada di tanganmu
+Clear LEVEL {0} to unlock {1}	Selesaikan LEVEL {0} untuk membuka {1}
+{0} is locked	{0} terkunci
+Not enough Flux	Flux tidak cukup
+EMPTY	KOSONG
+DICE {0}  ·  {1}	DADU {0}  ·  {1}
+DICE {0}  ·  EMPTY SLOT	DADU {0}  ·  SLOT KOSONG
+Starts on the dice at level 1.	Mulai di dadu pada level 1.
+Pick a face below. It replaces a Blank on dice {0} at the start of every level.	Pilih sisi di bawah. Sisi ini menggantikan sisi Kosong di dadu {0} di awal setiap level.
+You have {0} Flux. A face is bought once and fits one dice at a time.	Kamu punya {0} Flux. Sisi dibeli sekali dan hanya di satu dadu pada satu waktu.
+ON {0}	DADU {0}
+LV {0}	LV {0}
+EQUIPPED	TERPASANG
+EQUIP	PASANG
+Enemies +{0}%	Musuh +{0}%
+Enemy HP +{0}%	HP musuh +{0}%
++{0} HP after each wave	+{0} HP setelah tiap gelombang
+Start with {0} shield	Mulai dengan {0} perisai
+Dice return {0}% faster	Dadu kembali {0}% lebih cepat
++{0} impact damage	+{0} damage benturan
++{0} dice in hand	+{0} dadu di tangan
++{0}% scrap	+{0}% rongsokan
++{0} draft card	+{0} kartu pilihan
+{0} free shop face card per run	{0} kartu sisi Pasokan gratis per putaran
++{0}% crystals	+{0}% kristal
+Steady throws +{0}% reach	Lemparan Stabil +{0}% jangkauan
+Returns {0}% faster	Kembali {0}% lebih cepat
++{0}% face power	+{0}% kekuatan sisi
+Steady reach +{0} m	Jangkauan Stabil +{0} m
+Start runs with {0} scrap	Mulai putaran dengan {0} rongsokan
+
+# Market, Daily, Supply Drop
+DICE	DADU
+CORE	INTI
+BACK	KEMBALI
+Defeat {0}'s boss	Kalahkan bos {0}
+Not enough crystals	Kristal tidak cukup
+{0} to unlock tier {1}	{0} untuk membuka tingkat {1}
+Highest tier reached	Tingkat tertinggi tercapai
+Needs {0} first	Butuh {0} dulu
+another upgrade	upgrade lain
+TIER {0} / {1}	TINGKAT {0} / {1}
+Next tier: {0}	Tingkat berikutnya: {0}
+All tiers open	Semua tingkat terbuka
+DIE	DADU
+Each dice has its own upgrades. Pick a dice above.	Tiap dadu punya upgrade sendiri. Pilih dadu di atas.
+Upgrades are permanent. Each boss opens a new tier.	Upgrade bersifat permanen. Tiap bos membuka tingkat baru.
+{0}\nNext: {1}	{0}\nBerikutnya: {1}
+MAX	MAKS
+TIER {0}	TINGKAT {0}
+DAY {0}	HARI {0}
+Day {0}: {1}	Hari {0}: {1}
+All tasks done: {0}	Semua tugas selesai: {0}
+Daily Chest: {0}	Peti Harian: {0}
++{0} crystals, +{1} Flux	+{0} kristal, +{1} Flux
++{0} crystals	+{0} kristal
++{0} Flux	+{0} Flux
+CLAIM	AMBIL
+DONE	SELESAI
+GO	PERGI
+Complete all {0} tasks	Selesaikan semua {0} tugas
+DAILY CHEST	PETI HARIAN
+CHEST OPENED	PETI DIBUKA
+{0} and a face to try on your next level	{0} dan satu sisi untuk dicoba di level berikutnya
+{0} was on your first level today. Come back tomorrow.	{0} ada di level pertamamu hari ini. Kembali lagi besok.
+Try {0} on your next level!	Coba {0} di level berikutnya!
+Come back tomorrow.	Kembali lagi besok.
+WATCH AD	TONTON IKLAN
+OPEN	BUKA
+New day in {0}h {1}m	Hari baru dalam {0} j {1} m
+New day in {0}m	Hari baru dalam {0} m
+Play {0} levels	Mainkan {0} level
+Win {0} levels	Menangkan {0} level
+Defeat {0} enemies	Kalahkan {0} musuh
+Earn {0} stars	Dapatkan {0} bintang
+Win a level with 3 stars	Menangkan level dengan 3 bintang
+Clear {0} waves	Selesaikan {0} gelombang
+Buy {0} Market upgrade	Beli {0} upgrade Market
+Not enough scrap	Rongsokan tidak cukup
+Core is at full health	HP inti sudah penuh
+Tap a price to buy. Prices rise with each purchase.	Ketuk harga untuk membeli. Harga naik tiap kali membeli.
+FULL	PENUH
+FREE	GRATIS
+Face	Sisi
++{0}%	+{0}%
+Dice power	Kekuatan dadu
+NOW +{0}%	SEKARANG +{0}%
+THIS RUN	PUTARAN INI
++{0}% damage\nImpact and faces	+{0}% damage\nBenturan dan sisi
+
+# Supply Drop
+POWER	KEKUATAN
+
+# HUD
+BOSS: {0}	BOS: {0}
+NEW ENEMY: {0}	MUSUH BARU: {0}
+Wave 1 in {0}	Gelombang 1 dalam {0}
+BOSS!	BOS!
+HUGE WAVE!	GELOMBANG RAKSASA!
+Level {0}	Level {0}
+{0}  ·  Boss	{0}  ·  Bos
+{0}  ·  Final Assault	{0}  ·  Serangan Terakhir
+{0}  ·  Wave {1}/{2}	{0}  ·  Gelombang {1}/{2}
+GET READY	BERSIAP
+BOSS INCOMING in {0}	BOS DATANG dalam {0}
+FINAL ASSAULT in {0}	SERANGAN TERAKHIR dalam {0}
+HUGE WAVE INCOMING in {0}	GELOMBANG RAKSASA dalam {0}
+Next wave in {0}	Gelombang berikutnya dalam {0}
+SHELL	CANGKANG
+DICE {0} SWALLOWED	DADU {0} DITELAN
+DICE {0} STOLEN	DADU {0} DICURI
+{0} s	{0} dtk
+
+# İlk açılış işaretleri
+STEADY  ·  THIS FACE	STABIL  ·  SISI INI
+WILD  ·  RANDOM FACE	LIAR  ·  SISI ACAK
+ROLL THROUGH IT	GELINDINGKAN LEWAT SINI
+MATCH = LEVEL UP	SAMA = NAIK LEVEL
+FILL A BLANK FACE	ISI SISI KOSONG
+PLAY LEVEL {0}	MAIN LEVEL {0}
+NEW: HAZARD	BARU: BAHAYA
+DRAG TO ITEM SLOT	SERET KE SLOT ITEM
+KILLS EARN SCRAP	MEMBUNUH MEMBERI RONGSOKAN
+SECOND CHANCE	KESEMPATAN KEDUA
+
+# UXML sabit metinleri
+PLANET 1	PLANET 1
+LAUNCH	LUNCURKAN
+CORE DOWN	INTI RUNTUH
+Keep going from this wave: core back to 50%, enemies at the wall cleared.	Lanjut dari gelombang ini: inti kembali ke 50%, musuh di tembok dibersihkan.
+CONTINUE	LANJUTKAN
+GIVE UP	MENYERAH
+DAILY	HARIAN
+LOGIN CALENDAR	KALENDER LOGIN
+TODAY'S TASKS	TUGAS HARI INI
+UNDO	URUNGKAN
+SKIP	LEWATI
+CANCEL	BATAL
+START HIGHER, THROW FARTHER	TARIK DARI TENGAH, LEMPAR LEBIH JAUH
+PERMANENT FACES	SISI PERMANEN
+One face per dice	Satu sisi per dadu
+EMPTY SLOT	SLOT KOSONG
+REMOVE	LEPAS
+START	MULAI
+SUPPLY DROP	PASOKAN
+Reached	Dicapai
+Kills	Bunuh
+Best hit	Pukulan terbaik
+Time	Waktu
+NEXT PLANET	PLANET BERIKUTNYA
+RETRY	ULANGI
+PERMANENT UPGRADES	UPGRADE PERMANEN
+WAVE 1 CLEARED	GELOMBANG 1 SELESAI
+WAVE 2	GELOMBANG 2
+Wave 1 in 3	Gelombang 1 dalam 3
+Sector 1	Sektor 1
+All 9 waves	Semua 9 gelombang
+
+# Kurallar (Hazard, gezegen, seviye)
+Cracked Core: Core starts at 75%	Inti Retak: inti mulai di 75%
+Only 2 cards in drafts	Hanya 2 kartu saat memilih
+Elites ×2	Elit ×2
+Enemies have 30% more HP	HP musuh 30% lebih banyak
+Enemies move 20% faster	Musuh 20% lebih cepat
+Last Stand: Final Assault ×2	Pertahanan Terakhir: Serangan Terakhir ×2
+Lean Haul: Scrap -25%	Hasil Tipis: Rongsokan -25%
+Armored: Impact damage -30%	Berlapis Baja: damage benturan -30%
+No buffs	Tanpa buff
+Rushed: 5 s between waves	Terburu-buru: jeda gelombang 5 dtk
+Heavy Dice: Dice return 30% slower	Dadu Berat: dadu kembali 30% lebih lambat
+Shop prices +25%	Harga Pasokan +25%
+Shaky Hands: Shorter Steady reach	Tangan Gemetar: jangkauan Stabil lebih pendek
+Low gravity: dice fly longer and further	Gravitasi rendah: dadu terbang lebih lama dan lebih jauh
+Ice: dice slide further	Es: dadu meluncur lebih jauh
+Wind lanes: dice drift with the wind	Jalur angin: dadu terbawa angin
+Lava vents: eruptions burn enemies and launch dice	Kawah lava: letusan membakar musuh dan melempar dadu
+
+# Tek seferlik işaretler (varlıklar)
+LOW GRAVITY: THROW SOFTER	GRAVITASI RENDAH: LEMPAR LEBIH PELAN
+ICE: DICE SLIDE FURTHER	ES: DADU MELUNCUR LEBIH JAUH
+WIND PUSHES FLYING DICE	ANGIN MENDORONG DADU YANG TERBANG
+VENTS LAUNCH YOUR DICE	KAWAH MELEMPAR DADUMU
+BOSS: THROW ONTO IT	BOS: LEMPAR KE ATASNYA
+BOSS: USE AREA FACES	BOS: PAKAI SISI AREA
+BREAK ITS SHIELD	HANCURKAN PERISAINYA
+HIT IT FIRST	SERANG DIA DULU
+RESISTS FREEZE	TAHAN BEKU
+ROLL LOW AT IT	GELINDINGKAN RENDAH
+EXPLODES AT THE BARRIER	MELEDAK DI BARIKADE
+VENTS DON'T BURN IT	KAWAH TAK MEMBAKARNYA
+BREAK IT FIRST	HANCURKAN DIA DULU
+LEAD YOUR THROW	LEMPAR KE DEPANNYA
+SPLITS WHEN KILLED	PECAH SAAT MATI
+THROW ONTO IT	LEMPAR KE ATASNYA
+HIT IT OUTSIDE WIND	SERANG DI LUAR ANGIN
+
+# Seviye adları ve tanıtımları (varlıklar)
+Low Gravity	Gravitasi Rendah
+Prisms	Prisma
+Crystal Elites	Elit Kristal
+Narrow	Celah Sempit
+Crystal Field	Ladang Kristal
+Boss	Bos
+Thin Ice	Es Tipis
+Ice Walls	Dinding Es
+Frozen Elites	Elit Beku
+Glide	Meluncur
+Frostbitten	Membeku
+Whiteout	Badai Salju
+Training	Latihan
+Raider Rush	Serbuan Perampok
+Tank Wall	Tembok Tank
+Elite Hunt	Buru Elit
+Ricochet	Pantulan
+Air Raid	Serangan Udara
+Siege	Pengepungan
+Breeze	Semilir
+Crosswinds	Angin Silang
+Storm Elites	Elit Badai
+Tailwind	Angin Buritan
+Tempest	Topan
+Hot Ground	Tanah Panas
+Rift	Retakan
+Molten Elites	Elit Lebur
+Basalt	Basal
+Caldera	Kaldera
+Low gravity: dice fly longer and further, enemies get knocked further. Throw softer.	Gravitasi rendah: dadu terbang lebih lama dan jauh, musuh terpental lebih jauh. Lempar lebih pelan.
+Wardens shield the enemies around them. Break them first.	Penjaga memberi perisai ke musuh di sekitarnya. Hancurkan mereka dulu.
+Crystal prisms bounce your dice hard. Bank your throws off them.	Prisma kristal memantulkan dadumu dengan keras. Pantulkan lemparanmu ke sana.
+Every big wave brings twice the elites.	Tiap gelombang besar membawa elit dua kali lipat.
+A narrow lane between crystal walls. Bounce your dice along it.	Jalur sempit di antara dinding kristal. Pantulkan dadumu di sepanjangnya.
+Crystal Infantry carry their own shield. Break it, then the soldier.	Infanteri Kristal membawa perisai sendiri. Hancurkan perisainya, lalu prajuritnya.
+Everything at once, in a field of crystals.	Semuanya sekaligus, di ladang kristal.
+The crystal siege engine floats over the rock. Bring it down.	Mesin pengepung kristal melayang di atas batu. Jatuhkan dia.
+Ice makes dice slide further. Throw softer on ice.	Es membuat dadu meluncur lebih jauh. Lempar lebih pelan di atas es.
+Armored bugs split into shards when they die. Hit them with area damage.	Serangga berlapis baja pecah jadi serpihan saat mati. Serang dengan damage area.
+Ice blocks line the edges. Bank your dice off them.	Balok es berjajar di tepi. Pantulkan dadumu ke sana.
+A narrow lane of ice. Slide your dice into the swarm.	Jalur es yang sempit. Luncurkan dadumu ke tengah kawanan.
+Frost Infantry shrug off freezing.	Infanteri Es tak peduli dibekukan.
+Everything at once, on the iciest ground.	Semuanya sekaligus, di tanah paling licin.
+The frozen siege engine guards the moon. Bring it down.	Mesin pengepung beku menjaga bulan. Jatuhkan dia.
+Throw your dice at the swarm. Fill blank faces and merge matching ones.	Lempar dadumu ke kawanan. Isi sisi kosong dan gabungkan yang sama.
+Raiders zigzag fast. Lead your throws.	Perampok bergerak zigzag dengan cepat. Lempar ke depan mereka.
+Shield Tanks block shots from the front. Throw dice onto them.	Tank Perisai menahan serangan dari depan. Lempar dadu ke atas mereka.
+Bounce blocks narrow the lane. Bank your throws off them.	Balok pantul mempersempit jalur. Pantulkan lemparanmu ke sana.
+Flying Couriers stop and shoot from range. Take them down first.	Kurir Terbang berhenti dan menembak dari jauh. Jatuhkan mereka dulu.
+Everything attacks at once.	Semua menyerang sekaligus.
+The swarm's siege engine is here. Bring it down.	Mesin pengepung kawanan sudah datang. Jatuhkan dia.
+Wind lanes push dice in the air. Watch the arrows, or roll low with Steady throws.	Jalur angin mendorong dadu di udara. Perhatikan panahnya, atau gelindingkan rendah dengan lemparan Stabil.
+Gale Walkers blow flying dice away. Roll low, or hit them with area faces.	Penjelajah Angin meniup dadu yang terbang. Gelindingkan rendah, atau serang dengan sisi area.
+Two wind lanes blow in opposite directions. Curve your dice into the swarm.	Dua jalur angin bertiup berlawanan arah. Belokkan dadumu ke dalam kawanan.
+A tailwind down the middle carries your dice far. Throw softer in it.	Angin buritan di tengah membawa dadumu jauh. Lempar lebih pelan di sana.
+Storm Couriers ride the wind. Catch them outside the wind lanes.	Kurir Badai menunggangi angin. Tangkap mereka di luar jalur angin.
+Everything at once. The middle lane gusts: wait for the calm.	Semuanya sekaligus. Jalur tengah berembus kencang: tunggu sampai tenang.
+The storm siege engine rides the gale. Bring it down.	Mesin pengepung badai menunggangi angin kencang. Jatuhkan dia.
+Lava vents erupt in turns. Erupting vents burn enemies and launch your dice.	Kawah lava meletus bergantian. Kawah yang meletus membakar musuh dan melempar dadumu.
+Fast fireproof hounds. Kill them before they reach the barrier: they explode.	Anjing cepat yang tahan api. Bunuh sebelum mereka sampai di barikade: mereka meledak.
+A line of vents splits the field. Hold the swarm on it.	Deretan kawah membelah arena. Tahan kawanan di atasnya.
+Basalt columns line the edges. Bank your dice off them.	Pilar basal berjajar di tepi. Pantulkan dadumu ke sana.
+Molten Raiders walk through the vents unharmed.	Perampok Lebur berjalan melewati kawah tanpa terluka.
+Everything at once, in the hottest crater.	Semuanya sekaligus, di kawah paling panas.
+The molten siege engine rises from the crater. Bring it down.	Mesin pengepung lebur bangkit dari kawah. Jatuhkan dia.
+
+# Market yükseltme adları (varlıklar)
+Core HP	HP Inti
+Crystal Finder	Pencari Kristal
+Impact	Benturan
+Power	Kekuatan
+Recharge	Isi Ulang
+Steady	Stabil
+Fourth Card	Kartu Keempat
+Free Face Card	Kartu Sisi Gratis
+Scavenger	Pemulung
+Head Start	Start Cepat
+Start Shield	Perisai Awal
+Wave Repair	Perbaikan Gelombang
+
+# Daily görevleri (varlık)
+
+# Özel isimler (48 · 15: Türkçede her şey Türkçe; 33'ün K7'si geri alındı)
+Home Moon	Bulan Markas
+HOME MOON	BULAN MARKAS
+Frost Moon	Bulan Es
+Volcanic World	Dunia Vulkanik
+Crystal Rock	Batu Kristal
+Storm Giant	Raksasa Badai
+Scrap Golem	Golem Rongsokan
+Glacier Maw	Rahang Gletser
+Cinder Colossus	Kolosus Bara
+Prism Titan	Titan Prisma
+The Gambler	Si Penjudi
+Infantry	Infanteri
+Elite Infantry	Infanteri Elit
+Raider	Perampok
+Shield Tank	Tank Perisai
+Elite Shield Tank	Tank Perisai Elit
+Flying Courier	Kurir Terbang
+Frost Infantry	Infanteri Es
+Shardback	Punggung Serpih
+Shard	Serpih
+Magma Hound	Anjing Magma
+Molten Raider	Perampok Lebur
+Crystal Infantry	Infanteri Kristal
+Prism Warden	Penjaga Prisma
+Gale Walker	Penjelajah Angin
+Storm Courier	Kurir Badai
+Scrap Crawler	Perayap Rongsokan
+Blank	Kosong
+Plasma Blast	Ledakan Plasma
+Cryo Nova	Nova Beku
+Chain Lightning	Petir Berantai
+Shockwave	Gelombang Kejut
+Fusion Bomb	Bom Fusi
+Acid Cloud	Awan Asam
+Shield	Perisai
+Turret	Menara Tembak
+Twin	Kembar
+Vortex	Pusaran
+Overcharge	Muatan Lebih
+Salvage	Rampasan
+Glacier	Gletser
+Eruption	Letusan
+Levitate	Levitasi
+Gale	Angin Kencang
+Weighted	Berbobot
+Steady Grip	Genggaman Stabil
+Magnet	Magnet
+Lucky Echo	Gema Beruntung
+Blank Spark	Percikan Kosong
+SPK	PRC
+ECH	GMA
+MAG	MAG
+STD	STB
+WGT	BRT
+Echo	Gema
+Heavy	Berat
+Sticky	Lengket
+×2	×2
+×3	×3
+Normal	Normal
+Hazard	Bahaya
+Shardbacks	Punggung Serpih
+Magma Hounds	Anjing Magma
+Molten Raiders	Perampok Lebur
+Prism Wardens	Penjaga Prisma
+Gale Walkers	Penjelajah Angin
+Storm Couriers	Kurir Badai
+
+# Tutorial (50)
+COMMAND	KOMANDO
+DONE!	BERES!
+NEXT	LANJUT
+DEFEND!	BERTAHAN!
+The Core	Inti
+The dice	Dadu
+Our last outpost. The swarm is at the gate.	Pos terakhir kita. Kawanan sudah di gerbang.
+The heart of our base. If the Core falls, the base falls.	Jantung markas kita. Jika Inti jatuh, markas jatuh.
+Our only weapon. Throw them, crush the swarm, power up their faces.	Satu-satunya senjata kita. Lempar, hancurkan kawanan, perkuat sisinya.
+THE CORE	INTI
+YOUR DICE	DADUMU
+The swarm reached {0}. Hold the line!	Kawanan sampai di {0}. Pertahankan garis!
+MISSION {0}/{1}	MISI {0}/{1}
+MISSION	MISI
+Short pull: STEADY throw	Tarik pendek: lemparan STABIL
+Long pull: WILD throw	Tarik panjang: lemparan LIAR
+Start higher, throw far	Tarik dari tengah, lempar jauh
+Put a new face on your die	Pasang sisi baru di dadumu
+Match a face to level it up	Tumpuk sisi yang sama untuk naik level
+Roll a die over a pad	Gelindingkan dadu lewat zona kekuatan
+Destroy a Shield Tank	Hancurkan satu Tank Perisai
+Missions done. Now protect the Core!	Misi selesai. Sekarang lindungi Inti!
+THE CORE: KEEP IT ALIVE	INTI: JAGA TETAP HIDUP
+DIE IS BACK: THROW AGAIN	DADU KEMBALI: LEMPAR LAGI
+AT THE BARRIER, THEY HIT THE CORE	DI BARIKADE, MEREKA MENYERANG INTI
+×2: DOUBLE POWER THIS THROW	×2: KEKUATAN GANDA LEMPARAN INI
+×3: TRIPLE POWER THIS THROW	×3: KEKUATAN TIGA KALI LEMPARAN INI
+STICKY: DIE STOPS WHERE IT LANDS	LENGKET: DADU BERHENTI DI TEMPAT JATUH
+ECHO: FACE TRIGGERS TWICE	GEMA: SISI AKTIF DUA KALI
+HEAVY: HITS HARDER, KNOCKS FARTHER	BERAT: PUKUL LEBIH KERAS, DORONG LEBIH JAUH
+KILLS EARN SCRAP: SPEND IT HERE	MEMBUNUH MEMBERI RONGSOKAN: BELANJAKAN DI SINI
+HAZARD: SAME LEVELS, HARDER	BAHAYA: LEVEL SAMA, LEBIH SULIT
+UPGRADE: LEVEL UP ANY FACE	UPGRADE: NAIKKAN LEVEL SISI MANA SAJA
+REPAIR: HEALS THE CORE	PERBAIKAN: MEMULIHKAN INTI
+II, III: A STRONGER FACE	II, III: SISI LEBIH KUAT
+SKIP: NO CARD THIS TIME	LEWATI: TANPA KARTU KALI INI
+CRYSTALS BUY PERMANENT POWER	KRISTAL MEMBELI KEKUATAN PERMANEN
+FLUX BUYS PERMANENT FACES	FLUX MEMBELI SISI PERMANEN
+COME DAILY, GET REWARDS	DATANG TIAP HARI, DAPAT HADIAH
+COLLECT STARS, OPEN CHESTS	KUMPULKAN BINTANG, BUKA PETI
+PICK A PLANET, BEAT YOUR RECORD	PILIH PLANET, PECAHKAN REKORMU
+CRYSTALS: PERMANENT UPGRADES IN THE MARKET	KRISTAL: UPGRADE PERMANEN DI MARKET
+FLUX: PERMANENT FACES IN THE HANGAR, CONTINUE	FLUX: SISI PERMANEN DI HANGAR, LANJUTKAN
+FLUX: CONTINUE · PERMANENT FACES IN THE HANGAR AFTER THE FIRST BOSS	FLUX: LANJUTKAN · SISI PERMANEN DI HANGAR SETELAH BOS PERTAMA
+SCRAP: EARNED BY KILLS, SPENT THIS RUN	RONGSOKAN: DIDAPAT DARI MEMBUNUH, DIPAKAI DI PUTARAN INI
+COMMAND · {0}	KOMANDO · {0}
+COMMAND · Well done. The base stands.	KOMANDO · Kerja bagus. Markas masih berdiri.
+Stop them before the barrier. Get stronger in the Market.	Hentikan mereka sebelum barikade. Jadi lebih kuat di Market.
+{0} broke through: throw onto it and keep hitting.	{0} menembus garis: lempar ke atasnya dan terus serang.
+{0} is fast: throw ahead of it.	{0} cepat: lempar ke depannya.
+{0} blocks from the front: throw onto it.	{0} menahan dari depan: lempar ke atasnya.
+{0} shoots from range: hit it first.	{0} menembak dari jauh: serang dia dulu.
+{0} explodes at the barrier: stop it early.	{0} meledak di barikade: hentikan lebih awal.
+{0} splits when killed: finish the pieces.	{0} pecah saat mati: habisi pecahannya.
+{0} shields the others: break it first.	{0} melindungi yang lain: hancurkan dia dulu.
+{0} has a crystal shield: break it first.	{0} punya perisai kristal: hancurkan dulu.
+{0} walks in the wind: roll low at it.	{0} berjalan di angin: gelindingkan rendah ke arahnya.
+{0} resists freeze: use damage faces.	{0} tahan beku: pakai sisi damage.
+{0} hits hard: take it down first.	{0} memukul keras: jatuhkan dia dulu.
+{0} reached the barrier: hit the crowd earlier.	{0} sampai di barikade: serang kerumunan lebih awal.
+Empty: fill it with a card.	Kosong: isi dengan kartu.
+Powers up your next throw.	Memperkuat lemparan berikutnya.
+A big blast after a short fuse.	Ledakan besar setelah sumbu pendek.
+Zaps from enemy to enemy.	Menyambar dari musuh ke musuh.
+Opens a vent that blasts the area.	Membuka kawah yang meledakkan area.
+Blasts enemies where it lands.	Meledakkan musuh di tempat jatuh.
+Freezes enemies in place.	Membekukan musuh di tempat.
+A wind lane that blows enemies back.	Jalur angin yang mendorong musuh mundur.
+An ice field that slows enemies.	Area es yang memperlambat musuh.
+Pays for your Supply Drop.	Membiayai Pasokanmu.
+Lifts enemies, then slams them down.	Mengangkat musuh, lalu membantingnya.
+A cloud that hurts over time.	Awan yang melukai seiring waktu.
+Protects the Core for a few seconds.	Melindungi Inti selama beberapa detik.
+Buys time: pushes enemies back.	Mengulur waktu: mendorong musuh mundur.
+Stays and shoots nearby enemies.	Tetap di tempat dan menembak musuh di dekatnya.
+Two throws in one.	Dua lemparan dalam satu.
+Pulls enemies together for your next hit.	Mengumpulkan musuh untuk pukulan berikutnya.
+HOW TO PLAY	CARA BERMAIN
+THROW	LEMPAR
+Drag back from anywhere on the lower screen and let go. The longer the pull, the farther the die flies.	Tarik ke belakang dari mana saja di layar bawah, lalu lepas. Makin panjang tarikan, makin jauh dadu terbang.
+STEADY OR WILD	STABIL ATAU LIAR
+Short pull: STEADY, the top face comes up. Long pull: WILD, it flies farther but the face is random.	Tarik pendek: STABIL, sisi atas yang muncul. Tarik panjang: LIAR, terbang lebih jauh tapi sisinya acak.
+FACES AND DRAFT	SISI DAN DRAFT
+After each wave, pick a card and put it on an empty face of a die. That face triggers when it lands on top.	Setelah tiap gelombang, pilih kartu dan pasang di sisi kosong dadu. Sisi itu aktif saat mendarat di atas.
+MERGE	GABUNG
+Put a face on the same face to level it up. II and III are stronger.	Taruh sisi di atas sisi yang sama untuk naik level. II dan III lebih kuat.
+PADS	ZONA KEKUATAN
+Roll a die over a pad on the field: ×2 and ×3 power, Sticky stops, Echo repeats, Heavy hits harder.	Gelindingkan dadu lewat zona kekuatan di arena: ×2 dan ×3 kekuatan, Lengket berhenti, Gema mengulang, Berat memukul lebih keras.
+Enemies that reach the barrier hit the Core. If the Core falls, the run is over. Hit them before they arrive.	Musuh yang sampai di barikade menyerang Inti. Jika Inti jatuh, putaran berakhir. Serang mereka sebelum tiba.
+CRYSTALS, FLUX, SCRAP	KRISTAL, FLUX, RONGSOKAN
+Crystals: permanent upgrades in the Market. Flux: permanent faces in the Hangar. Scrap: Supply Drop during a run.	Kristal: upgrade permanen di Market. Flux: sisi permanen di Hangar. Rongsokan: Pasokan selama putaran.
+Each planet has a rule: ice, lava vents, low gravity, wind. Stars open chests; beat the boss to unlock Hazard.	Tiap planet punya aturan: es, kawah lava, gravitasi rendah, angin. Bintang membuka peti; kalahkan bos untuk membuka Bahaya.
+
+# Sonsuz mod (49)
+ENDLESS	TANPA AKHIR
+Endless	Tanpa Akhir
+The waves never end. How long can you hold?	Gelombang tak pernah berhenti. Berapa lama kamu bisa bertahan?
+The waves never end. No rewards, only records: how far can you go?	Gelombang tak pernah berhenti. Tanpa hadiah, hanya rekor: seberapa jauh kamu bisa?
+BEST: WAVE {0}	TERBAIK: GELOMBANG {0}
+{0} KILLS	{0} BUNUH
+Best hit {0}  ·  Longest {1}	Pukulan terbaik {0}  ·  Terlama {1}
+No record yet	Belum ada rekor
+Reach {0} in the campaign	Capai {0} di kampanye
+PLAY	MAIN
+Endless  ·  Wave {0}	Tanpa Akhir  ·  Gelombang {0}
+Best {0}	Terbaik {0}
+NEW RECORD!	REKOR BARU!
+NEW RECORD: WAVE {0}	REKOR BARU: GELOMBANG {0}
+NEW RECORD: {0} KILLS	REKOR BARU: {0} BUNUH
+NEW RECORD: BEST HIT {0}	REKOR BARU: PUKULAN TERBAIK {0}
+NEW RECORD: TIME {0}	REKOR BARU: WAKTU {0}
+Wave {0}	Gelombang {0}
+Leaving ends the run; your record is kept.	Keluar akan mengakhiri putaran; rekormu tetap tersimpan.
+
+# Hangar anlatımı ve dalga sadeleştirme (51, K10 / K11)
+GOT IT	MENGERTI
+Permanent face	Sisi permanen
+A face you buy here is on your dice at the start of every level, in place of a blank face.	Sisi yang kamu beli di sini ada di dadumu di awal setiap level, menggantikan sisi kosong.
+Flux is rare	Flux itu langka
+Flux comes from bosses, star chests, Daily and Market ads. A face costs 120; Continue costs Flux too. Pick a face you will use on many levels.	Flux didapat dari bos, peti bintang, Harian dan iklan di Market. Satu sisi seharga 120; Lanjutkan juga memakai Flux. Pilih sisi yang akan kamu pakai di banyak level.
+Swap any time	Ganti kapan saja
+You buy a face once. It sits on one die at a time; move it or remove it any time, for free.	Sisi dibeli sekali. Hanya di satu dadu pada satu waktu; pindahkan atau lepas kapan saja, gratis.
+Buy a face in the Hangar with Flux: it starts on a die at every level. Flux is rare; move or remove the face any time, for free.	Beli sisi di Hangar dengan Flux: sisi itu ada di dadu di setiap level. Flux itu langka; pindahkan atau lepas sisi kapan saja, gratis.
+
+# Yaş ve rıza (46, Adım 4; resmî metinler; 15.10: genel reklam + hukuki sebep)
+Your year of birth	Tahun lahirmu
+Please enter a valid year.	Masukkan tahun yang valid.
+Privacy notice	Pemberitahuan privasi
+Data controller: Yemre Games\n\nThe game uses the Google AdMob service to display ads. For this purpose, your device's advertising ID, your approximate location derived from your IP address and information about your interactions with ads are collected automatically by Google and processed on servers outside your country in order to display and measure ads and to prevent abuse. Your game progress is stored only on your device.\n\nPersonalized ads are shown only if you have given your explicit consent; personalized ads are not shown to users under the age of 18. If you do not give your explicit consent, ads will continue to be shown in the game; however, these ads are selected on the basis of the content of the game and your approximate location rather than your interests, and your advertising ID is processed solely for the purposes of limiting how often ads are shown, aggregated reporting and preventing abuse.\n\nIf you give your explicit consent, information about how you play the game and crash reports are collected, together with app and device identifiers, through the Google Firebase services (Google Analytics for Firebase and Firebase Crashlytics) in order to improve the game and fix errors, and are processed on servers outside your country. This data is not collected from users under the age of 18 or from users who have not given their explicit consent. When the game starts, it downloads a file containing game settings (such as difficulty values) from our website; apart from the technical connection information required for any internet request (such as your IP address), no identifier is sent with this request.\n\nThe processing of personal data for personalized ads and for game improvement data is based on your explicit consent. The processing of personal data for non-personalized ads is based on our legitimate interest in sustaining the game, which is offered free of charge, through advertising revenue, pursuant to Article 5(2)(f) of the Turkish Personal Data Protection Law No. 6698 (the “Law”).\n\nYou may exercise your rights under applicable data protection law, including Article 11 of the Law, by writing to the e-mail address above. Further details are available in the Privacy Policy.	Pengendali data: Yemre Games\n\nGame ini menggunakan layanan Google AdMob untuk menampilkan iklan. Untuk tujuan ini, ID iklan perangkat Anda, perkiraan lokasi Anda yang diperoleh dari alamat IP, dan informasi tentang interaksi Anda dengan iklan dikumpulkan secara otomatis oleh Google dan diproses di server di luar negara Anda untuk menampilkan dan mengukur iklan serta mencegah penyalahgunaan. Progres game Anda hanya disimpan di perangkat Anda.\n\nIklan yang dipersonalisasi hanya ditampilkan jika Anda telah memberikan persetujuan eksplisit; iklan yang dipersonalisasi tidak ditampilkan kepada pengguna berusia di bawah 18 tahun. Jika Anda tidak memberikan persetujuan eksplisit, iklan tetap ditampilkan di game; namun iklan tersebut dipilih berdasarkan konten game dan perkiraan lokasi Anda, bukan minat Anda, dan ID iklan Anda hanya diproses untuk membatasi seberapa sering iklan ditampilkan, pelaporan agregat, dan pencegahan penyalahgunaan.\n\nJika Anda memberikan persetujuan eksplisit, informasi tentang cara Anda bermain dan laporan crash dikumpulkan, bersama pengenal aplikasi dan perangkat, melalui layanan Google Firebase (Google Analytics for Firebase dan Firebase Crashlytics) untuk meningkatkan game dan memperbaiki kesalahan, dan diproses di server di luar negara Anda. Data ini tidak dikumpulkan dari pengguna di bawah 18 tahun atau dari pengguna yang tidak memberikan persetujuan eksplisit. Saat game dimulai, game mengunduh file berisi pengaturan game (seperti nilai tingkat kesulitan) dari situs web kami; selain informasi koneksi teknis yang diperlukan untuk setiap permintaan internet (seperti alamat IP Anda), tidak ada pengenal yang dikirim dengan permintaan ini.\n\nPemrosesan data pribadi untuk iklan yang dipersonalisasi dan untuk data peningkatan game didasarkan pada persetujuan eksplisit Anda. Pemrosesan data pribadi untuk iklan yang tidak dipersonalisasi didasarkan pada kepentingan sah kami untuk mempertahankan game, yang ditawarkan secara gratis, melalui pendapatan iklan, sesuai Pasal 5(2)(f) Undang-Undang Perlindungan Data Pribadi Turki No. 6698 ("Undang-Undang").\n\nAnda dapat menggunakan hak Anda berdasarkan hukum perlindungan data yang berlaku, termasuk Pasal 11 Undang-Undang, dengan menulis ke alamat email di atas. Rincian lebih lanjut tersedia di Kebijakan Privasi.
+I HAVE READ THIS	SAYA SUDAH MEMBACA
+Personalized ads	Iklan yang dipersonalisasi
+I CONSENT	SAYA SETUJU
+I DO NOT CONSENT	SAYA TIDAK SETUJU
+PLEASE WAIT…	MOHON TUNGGU…
+AD PREFERENCES	PREFERENSI IKLAN
+Game improvement data	Data peningkatan game
+
+# Ödüllü reklamlar (46, Adım 5)
+INTERNET REQUIRED	PERLU INTERNET
+LOADING AD…	MEMUAT IKLAN…
+NO AD RIGHT NOW, TRY AGAIN SOON	IKLAN BELUM ADA, COBA LAGI NANTI
+×2 CRYSTALS  +{0}	×2 KRISTAL  +{0}
+Ad ×2	Iklan ×2
+NEW CARDS	KARTU BARU
+WATCH	TONTON
+Free with an ad  ·  {0}/{1} left today	Gratis dengan iklan  ·  sisa {0}/{1} hari ini
+
+# Menüdeki karartmalı el (50, 15.10)
+DAILY REWARDS UNLOCKED	HADIAH HARIAN TERBUKA
+
+# Lisanslar (57, Ayarlar)
+LICENSES	LISENSI
+
+# Kişiselleştirme (59, Hangar STYLE)
+FACES	SISI
+STYLE	GAYA
+GOALS	TARGET
+DICE SKINS	SKIN DADU
+For the selected dice	Untuk dadu terpilih
+THROW TRAILS	JEJAK LEMPARAN
+All dice	Semua dadu
+AIM LINE	GARIS BIDIK
+FACE MASTERY	PENGUASAAN SISI
+Use a face in runs, then master it with crystals. Looks only.	Pakai sisi di putaran, lalu kuasai dengan kristal. Hanya tampilan.
+DEFAULT	DEFAULT
+MASTERED	DIKUASAI
+{0} is fully mastered	{0} sudah dikuasai penuh
+Use {0} {1} more times in runs	Pakai {0} {1} kali lagi di putaran
+Master {0} (Hazard III boss)	Kuasai {0} (bos Bahaya III)
+Complete {0} Daily Challenges	Selesaikan {0} Tantangan Harian
+Achievement reward	Hadiah pencapaian
+You have {0} Flux and {1} crystals. Styles change looks only.	Kamu punya {0} Flux dan {1} kristal. Gaya hanya mengubah tampilan.
+Ember	Bara
+Frost	Beku
+Toxic	Racun
+Void	Hampa
+Gold	Emas
+Obsidian	Obsidian
+Moonstone	Batu Bulan
+Magma	Magma
+Prism	Prisma
+Challenger	Penantang
+Champion	Juara
+Spark	Percikan
+Ion	Ion
+Plasma	Plasma
+Ghost	Hantu
+Comet	Komet
+Cyan	Sian
+Lime	Limau
+Rose	Mawar
+
+# Günlük Meydan Okuma ve başarımlar (59)
+DAILY CHALLENGE	TANTANGAN HARIAN
+REPLAY	MAIN LAGI
+Done today.	Selesai hari ini.
+Streak {0} · Best {1}	Beruntun {0} · Terbaik {1}
+Defeat {0}'s boss to unlock	Kalahkan bos {0} untuk membuka
+COMPLETE!	SELESAI!
+FAILED	GAGAL
+STREAK: {0} DAYS	BERUNTUN: {0} HARI
+CHALLENGES COMPLETED: {0}	TANTANGAN SELESAI: {0}
+ALREADY COMPLETED TODAY	SUDAH SELESAI HARI INI
+ACHIEVEMENT: {0}	PENCAPAIAN: {0}
+NEW STYLE: {0}	GAYA BARU: {0}
+New challenge tomorrow.	Tantangan baru besok.
+Try again. Today's challenge counts once you win.	Coba lagi. Tantangan hari ini dihitung setelah kamu menang.
+Reward: {0}	Hadiah: {0}
+{0} of {1} achievements	{0} dari {1} pencapaian
+First Victory	Kemenangan Pertama
+Win a level	Menangkan satu level
+Moon Breaker	Penghancur Bulan
+Defeat Home Moon's boss	Kalahkan bos Bulan Markas
+Conqueror	Penakluk
+Defeat all 5 planet bosses	Kalahkan kelima bos planet
+Star Collector	Pengumpul Bintang
+Earn 60 stars	Dapatkan 60 bintang
+Star Master	Master Bintang
+Earn all 120 stars	Dapatkan semua 120 bintang
+Into the Hazard	Menuju Bahaya
+Clear a Hazard level	Selesaikan satu level Bahaya
+Planet Master	Master Planet
+Master a planet (Hazard III boss)	Kuasai satu planet (bos Bahaya III)
+Grand Master	Grand Master
+Master all 5 planets	Kuasai kelima planet
+Exterminator	Pembasmi
+Defeat 1,000 enemies	Kalahkan 1.000 musuh
+Annihilator	Pemusnah
+Defeat 10,000 enemies	Kalahkan 10.000 musuh
+Endurance	Ketahanan
+Reach wave 20 in Endless	Capai gelombang 20 di Tanpa Akhir
+Unbreakable	Tak Terpatahkan
+Reach wave 40 in Endless	Capai gelombang 40 di Tanpa Akhir
+Adept	Mahir
+Master a face	Kuasai satu sisi
+Virtuoso	Virtuoso
+Fully master a face	Kuasai penuh satu sisi
+Daily Fighter	Petarung Harian
+Complete 7 Daily Challenges	Selesaikan 7 Tantangan Harian
+On a Roll	Beruntun
+Complete Daily Challenges 7 days in a row	Selesaikan Tantangan Harian 7 hari berturut-turut
+Collector	Kolektor
+Own 5 styles	Miliki 5 gaya
+Arsenal	Gudang Senjata
+Own 8 permanent faces	Miliki 8 sisi permanen
+dice skin	skin dadu
+throw trail	jejak lemparan
+aim line	garis bidik
+
+# Bildirimler (60)
+NOTIFICATIONS	NOTIFIKASI
+Shall we let you know when your daily rewards are ready?	Mau kami kabari saat hadiah harianmu siap?
+At most once a day, never on days you play.	Paling banyak sekali sehari, tidak pernah di hari kamu bermain.
+YES	YA
+NOT NOW	NANTI SAJA
+Daily rewards	Hadiah harian
+Daily rewards and your next goal, at most once a day.	Hadiah harian dan target berikutnya, paling banyak sekali sehari.
+Daily rewards are ready	Hadiah harian sudah siap
+Calendar reward, Daily Chest and Daily Challenge are waiting.	Hadiah kalender, Peti Harian, dan Tantangan Harian menunggumu.
+Calendar reward and Daily Chest are waiting.	Hadiah kalender dan Peti Harian menunggumu.
+New upgrade available	Ada upgrade baru
+You have enough crystals for an upgrade. Power up your dice!	Kristalmu cukup untuk upgrade. Perkuat dadumu!
+Your dice are ready	Dadumu sudah siap
+Back to the siege?	Kembali ke pengepungan?
+Level {0} is waiting for you.	Level {0} menunggumu.
+The boss still stands: {0}	Bosnya masih berdiri: {0}
+Hazard levels and Endless records are waiting.	Level Bahaya dan rekor Tanpa Akhir menunggumu.
+
+# Günlük sistem: yeni görevler, değiştirme, haftalık sandık (61)
+Win a Hazard level	Menangkan level Bahaya
+Defeat a boss	Kalahkan satu bos
+Trigger faces {0} times	Aktifkan sisi {0} kali
+Win with a permanent face	Menang dengan sisi permanen
+Earn {0} crystals	Dapatkan {0} kristal
+New task: {0}	Tugas baru: {0}
+Weekly chest	Peti mingguan
+Weekly chest: {0}	Peti mingguan: {0}
+Last week's chest: +{0} crystals, +{1} Flux	Peti minggu lalu: +{0} kristal, +{1} Flux
+Last week's chest: +{0} crystals	Peti minggu lalu: +{0} kristal
+Last week's chest: +{0} Flux	Peti minggu lalu: +{0} Flux
+
+# Market: yüz seviyeleri (64)
+{0}  LV {1}	{0}  LV {1}
+Face levels are permanent. Each boss raises the level cap.	Level sisi bersifat permanen. Tiap bos menaikkan batas level.
+{0} to raise the level cap	{0} untuk menaikkan batas level
+Highest level cap reached	Batas level tertinggi tercapai
+{0} is already on this face	{0} sudah ada di sisi ini
+Starts on the dice at level {0} (Market).	Mulai di dadu pada level {0} (Market).
+
+# Destek (64-C)
+RETRY WITH ASSIST  -{0}%	ULANGI DENGAN BANTUAN  -{0}%
+ASSIST ON: ENEMY HP -{0}%	BANTUAN AKTIF: HP MUSUH -{0}%
+
+# 65: nasıl oynanır + 1. seviye (birleştirme kalktı)
+FACE LEVELS	LEVEL SISI
+Upgrade your faces in the Market with crystals, from level 1 to 5. Each boss you beat raises the level cap.	Upgrade sisimu di Market dengan kristal, dari level 1 sampai 5. Tiap bos yang kamu kalahkan menaikkan batas level.
+Throw your dice at the swarm. Fill blank faces with new ones.	Lempar dadumu ke kawanan. Isi sisi kosong dengan yang baru.
+
+# 65: sonsuz listesi
+No planet rule	Tanpa aturan planet
+
+# 69: 1.1 (Market düğmesi, güncelleme kartı, videolu kart)
+RETRY LEVEL {0}	ULANGI LEVEL {0}
+NEW VERSION	VERSI BARU
+A new version of Dice Bastion is ready.	Versi baru Dice Bastion sudah siap.
+UPDATE	PERBARUI
+LATER	NANTI
+UPDATE READY	PEMBARUAN SIAP
+Restart the game to finish the update.	Mulai ulang game untuk menyelesaikan pembaruan.
+UPDATE REQUIRED	PERLU PEMBARUAN
+This version is no longer supported. Update to keep playing.	Versi ini tidak didukung lagi. Perbarui untuk terus bermain.
+SHORT PULL: STEADY  ·  THIS FACE	TARIK PENDEK: STABIL  ·  SISI INI
+LONG PULL: WILD  ·  RANDOM FACE	TARIK PANJANG: LIAR  ·  SISI ACAK
+
+# 71: rıza ekranları
+Welcome!	Selamat datang!
+Year of birth	Tahun lahir
+Dice Bastion is published by Yemre Games. The game is free and supported by ads; Google, which shows the ads, uses some device information for this.	Dice Bastion diterbitkan oleh Yemre Games. Game ini gratis dan didukung iklan; Google, yang menampilkan iklan, menggunakan beberapa informasi perangkat untuk itu.
+Privacy notice ›	Pemberitahuan privasi ›
+Details ›	Detail ›
+Two quick questions	Dua pertanyaan singkat
+One quick question	Satu pertanyaan singkat
+Should ads be picked based on your interests? If you say no, you will see the same number of ads, they just won't be picked for you. (Google uses your advertising ID for this; the data is processed outside your country.)	Mau iklan dipilih sesuai minatmu? Jika tidak, jumlah iklannya tetap sama, hanya tidak dipilih untukmu. (Google memakai ID iklanmu untuk ini; data diproses di luar negaramu.)
+Would you like to help us improve the game by sending gameplay statistics and crash reports to Google? (The data is processed outside your country.)	Mau bantu kami meningkatkan game dengan mengirim statistik bermain dan laporan crash ke Google? (Data diproses di luar negaramu.)
+You can change this at any time in Settings > Ad Preferences.	Kamu bisa mengubahnya kapan saja di Pengaturan > Preferensi Iklan.
+NO	TIDAK
+
+# 71: tutorial
+×2 POWER	×2 KEKUATAN
+×3 POWER	×3 KEKUATAN
+STICKY: STOPS WHERE IT LANDS	LENGKET: BERHENTI DI TEMPAT JATUH
+ECHO: FACE TWICE	GEMA: SISI DUA KALI
+HEAVY: HITS HARDER	BERAT: PUKUL LEBIH KERAS
+
+# 71: ekran efekti
+SCREEN FX	EFEK LAYAR
+
+# 72: video kartı
+THE DIE HITS ALL IN ITS PATH	DADU MENGHANTAM SEMUA DI JALURNYA
+THE TOP FACE FIRES ITS POWER	SISI ATAS MELEPAS KEKUATANNYA
+
+# 72: ipuçları
+Short pull: the die lands close and comes back sooner.	Tarik pendek: dadu jatuh dekat dan cepat kembali.
+Short pull keeps the top face. Long pull gives a random face.	Tarik pendek menjaga sisi atas. Tarik panjang memberi sisi acak.
+The die damages every enemy it hits on its way.	Dadu melukai setiap musuh yang ditabraknya di jalurnya.
+Level up your faces in the Market's FACES tab to make them hit harder.	Tingkatkan sisi dadumu di tab SISI di Market agar pukulannya lebih kuat.
+Roll over ×2 and ×3 pads to make that throw stronger.	Gelindingkan dadu lewat zona ×2 dan ×3 agar lemparan itu lebih kuat.
+Lost a level? Buy permanent upgrades with crystals in the Market.	Kalah? Beli peningkatan permanen dengan kristal di Market.
+
+# 72: eğitim
+TRAINING {0}/{1}	LATIHAN {0}/{1}
+Touch above the die, pull down and release. A long pull throws far.	Sentuh di atas dadu, tarik ke bawah, lalu lepas. Tarik panjang melempar jauh.
+Long pull: the die flies far and the face is random.	Tarik panjang: dadu terbang jauh dan sisinya acak.
+Robots at the Core! A short pull keeps the die close and keeps its top face.	Robot sudah dekat Inti! Tarik pendek melempar dadu dekat dan sisi atasnya tetap.
+Short pull: the top face stays the same.	Tarik pendek: sisi atas tetap sama.
+Now you! Stop the robots.	Giliranmu! Hentikan robotnya.
+Training complete!	Latihan selesai!
+Hold your finger down, pull down, then release.	Tahan jarimu, tarik ke bawah, lalu lepas.
+Pull further down for a long throw.	Tarik lebih jauh ke bawah untuk lemparan panjang.
+Too far! Pull down just a little.	Terlalu jauh! Tarik ke bawah sedikit saja.
+Aim at the robots: pull straight down.	Bidik robotnya: tarik lurus ke bawah.
+Throw near the robots with a short pull.	Lempar ke dekat robot dengan tarik pendek.
+
+# 72: Level 1 adı
+First Contact	Kontak Pertama
+
+# 72: eğitim 2
+Pull down far, then release.	Tarik jauh ke bawah, lalu lepas.
+Short pull: the top face stays.	Tarik pendek: sisi atas tetap.
+The icon in the ring is the face you'll get.	Ikon di cincin adalah sisi yang kamu dapat.
+
+# 73: Meta SDK
+Three quick questions	Tiga pertanyaan singkat
+Can we share with Meta (Facebook, Instagram) that you installed and opened the game, so we can measure our ads there? (Meta uses your advertising ID; the data is processed outside your country.)	Bolehkah kami memberi tahu Meta (Facebook, Instagram) bahwa kamu memasang dan membuka game ini, agar kami bisa mengukur iklan kami di sana? (Meta memakai ID iklanmu; data diproses di luar negaramu.)
+Meta: If you are 18 or older, outside the EEA, the UK and Switzerland, and you give your explicit consent, the Meta SDK sends information that you installed and opened the game, together with your advertising ID and device information, to Meta Platforms in order to measure and improve our ads on Facebook and Instagram; this data is processed on servers outside your country. The legal basis is your explicit consent. Without your consent the Meta SDK is not started and no data is sent to Meta. You may withdraw your consent at any time under Settings > Ad Preferences.	Meta: Jika Anda berusia 18 tahun atau lebih, berada di luar EEA, Inggris, dan Swiss, serta memberikan persetujuan eksplisit, Meta SDK mengirimkan informasi bahwa Anda telah memasang dan membuka game ini, bersama ID iklan dan informasi perangkat Anda, kepada Meta Platforms untuk mengukur dan meningkatkan iklan kami di Facebook dan Instagram; data ini diproses di server di luar negara Anda. Dasar hukumnya adalah persetujuan eksplisit Anda. Tanpa persetujuan Anda, Meta SDK tidak dijalankan dan tidak ada data yang dikirim ke Meta. Anda dapat menarik persetujuan kapan saja di Pengaturan > Preferensi Iklan.
+
+# 73: rıza özeti
+Your choice	Pilihanmu
+If you allow:	Jika kamu mengizinkan:
+Ads are picked based on your interests (Google)	Iklan dipilih sesuai minatmu (Google)
+Gameplay statistics and crash reports are sent to help improve the game (Google)	Statistik permainan dan laporan error dikirim untuk meningkatkan game (Google)
+That you installed and opened the game is shared to measure our ads (Meta: Facebook, Instagram)	Info bahwa kamu memasang dan membuka game dibagikan untuk mengukur iklan kami (Meta: Facebook, Instagram)
+Your advertising ID and device identifiers are used; the data is processed outside your country. If you say no, you see the same number of ads and the whole game stays open.	ID iklan dan pengenal perangkatmu digunakan; data diproses di luar negaramu. Jika kamu menolak, jumlah iklan tetap sama dan seluruh game tetap terbuka.
+ACCEPT ALL	TERIMA SEMUA
+REJECT ALL	TOLAK SEMUA
+Choose one by one ›	Pilih satu per satu ›
+
+# 73: Meta geri alma notu
+Sharing with Meta stops completely the next time you open the game.	Berbagi data dengan Meta berhenti sepenuhnya saat kamu membuka game lagi.
+
+# 75: 2.0
+Defeat the boss of {0}	Kalahkan bos {0}
+Your Endless record is waiting.	Rekor Tanpa Batasmu menunggu.
+Each planet has a rule: ice, lava vents, low gravity, wind. Stars open chests; beat the boss to reach the next planet.	Setiap planet punya aturan: es, lubang lava, gravitasi rendah, angin. Bintang membuka peti; kalahkan bos untuk ke planet berikutnya.
+Hard	Sulit
+Very hard	Sangat sulit
+Extreme	Ekstrem
+Freeze {0} s, {1} m, then slow\n{2} damage	Bekukan {0} dtk, {1} m, lalu perlambat\n{2} kerusakan
+Fills Overdrive by {0}%\nOverdrive: all six faces strike	Mengisi Overdrive {0}%\nOverdrive: keenam sisi menyerang
+OD	OD
+READY	SIAP
+COMBO ×{0}	KOMBO ×{0}
+MEGA COMBO ×{0}	MEGA KOMBO ×{0}
+ULTRA ×{0}	ULTRA ×{0}
+DOUBLES!	KEMBAR!
+TRIPLES!	TRIPEL!
+Same face on two dice	Sisi yang sama di dua dadu
+Overdrive ready	Overdrive siap
+OVERDRIVE READY	OVERDRIVE SIAP
+Your next die calls an orbital strike	Dadumu berikutnya memanggil serangan orbit
+ORBITAL STRIKE	SERANGAN ORBIT
+OVERDRIVE READY! Throw: the mothership strikes.	OVERDRIVE SIAP! Lempar: kapal induk menyerang.
+Defeat robots to fill the bar again.	Kalahkan robot untuk mengisi bar lagi.
+COMMANDER	KOMANDAN
+Robots are landing on our moon! Stop them before they reach the Core.	Robot mendarat di bulan kita! Hentikan sebelum mencapai Inti.
+Good shot! Up close, you choose the face.	Lemparan bagus! Dari dekat, kamu memilih sisinya.
+The mothership is in orbit. When the bar is full, call it down!	Kapal induk di orbit. Saat bar penuh, panggil dia!
+Here they come. Hold the line, Cadet!	Mereka datang. Pertahankan garis, Kadet!
+Well done, Cadet. The Core is yours to defend.	Kerja bagus, Kadet. Inti kini kau yang jaga.
+OVERDRIVE	OVERDRIVE
+Defeat robots to fill the bar on the left. When it is full, your next die calls an orbital strike: all six faces hit from the sky.	Kalahkan robot untuk mengisi bar di kiri. Saat penuh, dadumu berikutnya memanggil serangan orbit: keenam sisi menghantam dari langit.
+DOUBLES AND COMBOS	KEMBAR DAN KOMBO
+Two dice showing the same face: DOUBLES, that face strikes twice. Many robots at once: COMBO, and the bar fills faster.	Dua dadu menunjukkan sisi yang sama: KEMBAR, sisi itu menyerang dua kali. Banyak robot sekaligus: KOMBO, dan bar terisi lebih cepat.
+Clear level {0}	Selesaikan level {0}
+Aurora	Aurora
+Cinder	Bara
+Quartz	Kuarsa
+Thunder	Guntur
+
+# 75: eğitim yeniden (Design Session #6)
+Pull down a little, then release.	Tarik sedikit ke bawah, lalu lepas.
+Again! A different face.	Lagi! Sisi yang lain.
+Again, far away!	Lagi, yang jauh!
+Far away, the die rolls. Any face can come!	Di kejauhan, dadu berguling. Sisi apa pun bisa muncul!
+Good shot!	Lemparan bagus!
+BOUGHT!	DIBELI!
+REPLAY TUTORIAL	ULANGI TUTORIAL
+
+# 75: STYLE kalktı, sekme MASTERY (2.2)
+MASTERY	PENGUASAAN
+You have {0} crystals. Mastery changes looks only.	Kamu punya {0} kristal. Penguasaan hanya mengubah tampilan.
+
+# 75: yenilgide ne kadar yaklaşıldı (3.4)
+BOSS: {0}% HP LEFT	BOS: SISA NYAWA {0}%
+FINAL WAVE · {0} ROBOTS LEFT	GELOMBANG TERAKHIR · SISA {0} ROBOT
+
+# 75: sıradaki ödül ve yarının ödülü (4.1)
+NEXT · LEVEL {0}	BERIKUTNYA · LEVEL {0}
+LEVELS LEFT: {0}	SISA LEVEL: {0}
+EXTRA DIE	DADU TAMBAHAN
+NEW PLANET: {0}	PLANET BARU: {0}
+Tomorrow: {0}	Besok: {0}
+NEXT: {0}	BERIKUTNYA: {0}
+
+# 75: bildirimde sıradaki ödül (4.3)
+Next reward: {0}	Hadiah berikutnya: {0}
+
+# 75: Ayarlar başlıkları (4.5)
+SOUND AND FEEL	SUARA & NUANSA
+GAME	GAME
+PRIVACY	PRIVASI
+
+# 75: Hangar yuva seviyesi ve ara ödüller (4.4)
+HANGAR SLOT LV {0}	SLOT HANGAR LV {0}
+HANGAR SLOT LV {0} UNLOCKED	SLOT HANGAR LV {0} TERBUKA
++{0} CRYSTALS	+{0} KRISTAL
+SLOT LV {0}/{1}	SLOT LV {0}/{1}
+NEXT: FACE +{0} LEVEL	BERIKUTNYA: SISI +{0} LEVEL
+FACE +{0} LEVEL	SISI +{0} LEVEL
+Clear LEVEL {0} to unlock slot level {1}	Selesaikan LEVEL {0} untuk membuka slot level {1}
+Starts on the dice at level {0} (Market {1} + slot {2}).	Mulai di dadu pada level {0} (Market {1} + slot {2}).
+
+# 75: sandık açılış ekranı (4.9)
+TAP TO OPEN	KETUK UNTUK MEMBUKA
+COLLECT	AMBIL
+STAR CHEST	PETI BINTANG
+FIRST CHEST	PETI PERTAMA
+WEEKLY CHEST	PETI MINGGUAN
+OPENED!	TERBUKA!
+TRY IT TODAY	COBA HARI INI
+FACE UPGRADE	UPGRADE SISI
+CRYSTALS + FACE UPGRADE	KRISTAL + UPGRADE SISI
+
+# 75: Market sadeleştirme (4.8)
+Level up your faces in the Market's FACE LEVELS tab to make them hit harder.	Tingkatkan sisi dadumu di tab LEVEL SISI di Market agar pukulannya lebih kuat.
+
+# 75: Nasıl Oynanır güncellemesi (6.1)
+Buy a face in the Hangar with Flux: it starts on a die at every level. Upgrade the slot with Flux and the face starts at a higher level. Move or remove it any time, for free.	Beli sisi di Hangar dengan Flux: sisi itu ada di dadu di setiap level. Tingkatkan slot dengan Flux agar sisi mulai di level lebih tinggi. Pindahkan atau lepas kapan saja, gratis.
+Upgrade your faces in the Market with crystals, from level 1 to 5. Star chests give free levels too. Each boss you beat raises the level cap.	Upgrade sisimu di Market dengan kristal, dari level 1 sampai 5. Peti bintang juga memberi level gratis. Tiap bos yang kamu kalahkan menaikkan batas level.

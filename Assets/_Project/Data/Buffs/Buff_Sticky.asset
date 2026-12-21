@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7be821ed76f246d448b3609a450066fc, type: 3}
+  m_Name: Buff_Sticky
+  m_EditorClassIdentifier: DiceSiege.Runtime::DiceSiege.Data.BuffConfig
+  id: sticky
+  label: Sticky
+  color: {r: 0.5803922, g: 0.6431373, b: 0.4117647, a: 1}
+  icon: {fileID: 2800000, guid: c570ec2d3ee90ff44a42d9ba8cbb5a4d, type: 3}
+  kind: 1
+  multiplier: 1
+  stickLinearDamping: 25
+  stickAngularDamping: 8
+  echoDelay: 0.35
+  impactMultiplier: 3
+  knockbackMultiplier: 2
+  radius: 0.7
+  lifetime: 5.5
+  weight: 1.5

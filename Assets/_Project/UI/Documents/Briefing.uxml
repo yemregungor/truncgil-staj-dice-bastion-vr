@@ -1,0 +1,18 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <!-- 50 (Design Session #50, K1): ilk açılışın brifingi (BriefingScreen). Oyun sahnesinin üstünde hafif karartma, üstte Komuta'nın
+         paneli; sayfa yazıları koddan. Stiller: Menu.uss ("brief") -->
+    <ui:VisualElement name="brief" class="screen brief">
+        <ui:VisualElement name="brief-safe" class="safe brief__safe">
+            <ui:VisualElement name="brief-panel" class="panel brief__panel">
+                <ui:Label name="brief-kicker" class="label-caps brief__kicker no-loc" text="COMMAND" />
+                <ui:Label name="brief-title" class="brief__title no-loc" text="" />
+                <ui:Label name="brief-text" class="brief__text no-loc" text="" />
+                <ui:VisualElement name="brief-pips" class="brief__pips" />
+                <ui:VisualElement class="brief__buttons">
+                    <ui:Button name="brief-skip" class="button brief__skip no-loc" text="SKIP" />
+                    <ui:Button name="brief-next" class="button button--primary brief__next no-loc" text="NEXT" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

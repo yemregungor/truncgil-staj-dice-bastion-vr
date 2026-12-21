@@ -1,0 +1,50 @@
+/* Dalga arası hazırlık (07: "Start now" düğmesi). 32: ortada panel (temizlenen dalga, sıradaki dalga, 3-2-1, START);
+   HUD'un orta yazısı hazırlıkta susar. Konum HUD'un orta yazısıyla aynı bant (Hud.uss .hud__center top 34%). */
+
+.prep {
+    align-items: center;
+}
+
+.prep__card {
+    position: absolute;
+    top: 29%;
+    left: 120px;
+    right: 120px;
+    padding: 34px 40px 40px 40px;
+    align-items: center;
+}
+
+.prep__kicker {
+    font-size: 34px;
+    letter-spacing: 3px;
+    -unity-font-style: bold;
+    color: var(--amber);
+    -unity-text-align: middle-center;
+}
+
+.prep__next {
+    margin-top: 8px;
+    font-size: 64px;
+    letter-spacing: 4px;
+    -unity-font-style: bold;
+    white-space: normal;
+    -unity-text-align: middle-center;
+    color: var(--color-text);
+}
+
+.prep__next--warn {
+    color: var(--color-bad);
+}
+
+.prep__count {
+    margin-top: 2px;
+    font-size: 120px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    color: var(--amber-hi);
+}
+
+.prep__start {
+    margin-top: 10px;
+    width: 440px;
+}

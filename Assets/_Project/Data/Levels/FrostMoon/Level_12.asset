@@ -1,0 +1,104 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0daf21c8f1a3209439bc04f1e396832c, type: 3}
+  m_Name: Level_12
+  m_EditorClassIdentifier: DiceSiege.Runtime::DiceSiege.Data.LevelConfig
+  id: frost_moon_04
+  kind: 1
+  featureName: Frozen Elites
+  featureText: Every big wave brings twice the elites.
+  introEnemy: {fileID: 0}
+  difficulty: 0.907
+  enemyHpScale: 1.09
+  enemySpeedScale: 1.03
+  rules:
+  - {fileID: 11400000, guid: 17bd2cd0f34ed06438b3f253baefdc2d, type: 2}
+  sections:
+  - roster:
+    - enemy: {fileID: 11400000, guid: e257ada3e95289646adeccc45ccfb2bb, type: 2}
+      weight: 5
+    - enemy: {fileID: 11400000, guid: e140823137f893446990cb06befdfa63, type: 2}
+      weight: 2
+    - enemy: {fileID: 11400000, guid: 4d40fc29fa2e2694e98b2894a9914bcd, type: 2}
+      weight: 2
+    waves:
+    - kind: 0
+      budget: 49
+      enemies: []
+      elites: []
+      groupScale: 1
+      speedScale: 0.9
+    - kind: 1
+      budget: 70
+      enemies: []
+      elites:
+      - {fileID: 11400000, guid: 4f147e5b8f006bf43bcfc7ff48188c84, type: 2}
+      groupScale: 1.5
+      speedScale: 0.9
+  - roster:
+    - enemy: {fileID: 11400000, guid: e257ada3e95289646adeccc45ccfb2bb, type: 2}
+      weight: 5
+    - enemy: {fileID: 11400000, guid: e140823137f893446990cb06befdfa63, type: 2}
+      weight: 2
+    - enemy: {fileID: 11400000, guid: 423a58f7726454d409b7673df01015f3, type: 2}
+      weight: 1
+    - enemy: {fileID: 11400000, guid: 4d40fc29fa2e2694e98b2894a9914bcd, type: 2}
+      weight: 2.5
+    waves:
+    - kind: 0
+      budget: 116
+      enemies: []
+      elites: []
+      groupScale: 1.25
+      speedScale: 1
+    - kind: 1
+      budget: 150
+      enemies: []
+      elites:
+      - {fileID: 11400000, guid: 4f147e5b8f006bf43bcfc7ff48188c84, type: 2}
+      groupScale: 1.875
+      speedScale: 1
+  - roster:
+    - enemy: {fileID: 11400000, guid: e257ada3e95289646adeccc45ccfb2bb, type: 2}
+      weight: 5
+    - enemy: {fileID: 11400000, guid: e140823137f893446990cb06befdfa63, type: 2}
+      weight: 2
+    - enemy: {fileID: 11400000, guid: 423a58f7726454d409b7673df01015f3, type: 2}
+      weight: 1
+    - enemy: {fileID: 11400000, guid: 4635717cfbe20154e9a5504c1991c69d, type: 2}
+      weight: 1.5
+    - enemy: {fileID: 11400000, guid: 4d40fc29fa2e2694e98b2894a9914bcd, type: 2}
+      weight: 2
+    waves:
+    - kind: 0
+      budget: 234
+      enemies: []
+      elites: []
+      groupScale: 1.6
+      speedScale: 1.1
+    - kind: 2
+      budget: 254
+      enemies: []
+      elites:
+      - {fileID: 11400000, guid: 4f147e5b8f006bf43bcfc7ff48188c84, type: 2}
+      - {fileID: 11400000, guid: 4f147e5b8f006bf43bcfc7ff48188c84, type: 2}
+      groupScale: 2.5600002
+      speedScale: 1.2
+  layoutPrefab: {fileID: 2151657315857919128, guid: 2a11d14a8dd1f7a439e5f2ec59f819d6, type: 3}
+  enemyLaneHalfWidth: 0
+  unlockFaces: []
+  unlockItems: []
+  unlocksShop: 0
+  firstClearCrystals: 60
+  crystalWaves: 9
+  star3HpFraction: 0.8
+  star2HpFraction: 0.4

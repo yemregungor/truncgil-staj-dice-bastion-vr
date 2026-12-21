@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 79661c6306581d946aac6f49c0327b6d, type: 3}
+  m_Name: VAT_Shard
+  m_EditorClassIdentifier: DiceSiege.Runtime::DiceSiege.Data.VatAnimation
+  mesh: {fileID: 4300000, guid: c322cae282506784b8ce23b213124a02, type: 2}
+  material: {fileID: 2100000, guid: 3b1aeb4be10038f4cbd5a8d1e8e093e4, type: 2}
+  positions: {fileID: 2800000, guid: f04585e378d624440b98756e0d297bd9, type: 2}
+  normals: {fileID: 2800000, guid: c5f3f3969d0574141814c15c615817f6, type: 2}
+  clips:
+  - name: Walk
+    startRow: 0
+    frames: 20
+    fps: 30
+    loop: 1
+  - name: Attack
+    startRow: 20
+    frames: 30
+    fps: 30
+    loop: 1
+  - name: Hit
+    startRow: 50
+    frames: 13
+    fps: 30
+    loop: 0
+  - name: Death
+    startRow: 63
+    frames: 37
+    fps: 30
+    loop: 0

@@ -1,0 +1,1001 @@
+# DiceSiege — Rusça tablo (71, 1.2 madde 4). Satır: İngilizce<TAB>RU; \n = satır sonu.
+# Bu dosya Tools/Localization/tr_ru.txt'den üretilir (build_lang.py); elle düzenlenirse kaynak da güncellenmeli.
+# Tabloda olmayan anahtar İngilizce görünür.
+
+# Ayarlar (33)
+SETTINGS	НАСТРОЙКИ
+MUSIC	МУЗЫКА
+EFFECTS	ЭФФЕКТЫ
+VIBRATION	ВИБРАЦИЯ
+LANGUAGE	ЯЗЫК
+SHOW TIPS AGAIN	СНОВА ПОКАЗАТЬ ПОДСКАЗКИ
+PRIVACY POLICY	КОНФИДЕНЦИАЛЬНОСТЬ
+CLOSE	ЗАКРЫТЬ
+ON	ВКЛ
+OFF	ВЫКЛ
+Tips will show again.	Подсказки снова будут показаны.
+Version {0}	Версия {0}
+Sounds: Kenney (CC0) · Font: Chakra Petch (OFL)	Звуки: Kenney (CC0) · Шрифты: Chakra Petch, Exo 2 (OFL)
+{0}%	{0}%
+
+# Duraklatma
+PAUSED	ПАУЗА
+RESUME	ПРОДОЛЖИТЬ
+RESTART	ЗАНОВО
+LEVEL {0}	УРОВЕНЬ {0}
+
+# Yüz ve eşya açıklamaları
+No effect\nImpact damage only	Без эффекта\nТолько урон от удара
+Next thrown dice ×{0}\nImpact and face, stacks	Следующий бросок ×{0}\nУдар и грань, складывается
+{0} damage after {1} s\n{2} m, hits flyers	{0} урона через {1} с\n{2} м, бьёт летающих
+Hits {0} times, {1} each\nJumps to nearest, hits flyers	Бьёт {0} раз по {1}\nПрыгает к ближайшему, бьёт летающих
+Vent erupts after {0} s, {1} m\n{2} damage + burn, pushes back\nLaunches nearby dice	Жерло извергается через {0} с, {1} м\n{2} урона + поджог, отбрасывает\nПодбрасывает кубики рядом
+{0} damage, {1} m\n+{2}% vs frozen	{0} урона, {1} м\n+{2}% по замороженным
+Freeze {0} s, {1} m\n{2} damage	Заморозка {0} с, {1} м\n{2} урона
+Freeze {0} s, {1} m\n{2} damage, not flyers	Заморозка {0} с, {1} м\n{2} урона, не летающих
+Gale lane for {0} s, {1} x {2} m\nEnemies in it are blown back\n{3} damage	Полоса ветра на {0} с, {1} x {2} м\nОтбрасывает врагов в ней\n{3} урона
+Ice patch for {0} s, {1} m\nEnemies on it {2}% slower\n{3} damage	Ледяное поле на {0} с, {1} м\nВраги на нём медленнее на {2}%\n{3} урона
++{0} scrap per enemy hit\n{1} damage, {2} m	+{0} лома за каждого задетого врага\n{1} урона, {2} м
+Lifts enemies for {0} s, {1} m\nThey can't move\n{2} damage on landing	Поднимает врагов на {0} с, {1} м\nОни не могут двигаться\n{2} урона при падении
+{0} damage/s for {1} s\n{2} m cloud	{0} урона/с в течение {1} с\nОблако {2} м
+{0} damage/s for {1} s\n{2} m cloud, not flyers	{0} урона/с в течение {1} с\nОблако {2} м, не летающих
++{0} core shield\nBlocks damage, fades in a few seconds	+{0} щита ядра\nБлокирует урон, исчезает за пару секунд
+{0} damage, {1} m\nPushes back {2} m	{0} урона, {1} м\nОтбрасывает на {2} м
+{0} shots × {1} in {2} s\nDie stays, hits flyers	{0} выстр. × {1} за {2} с\nКубик остаётся, бьёт летающих
+Splits into {0} mini dice\nEach: random face of this dice, {1}% power	Делится на {0} мини-кубика\nКаждый: случайная грань этого кубика, {1}% силы
+Pulls enemies in\n{0} m, {1} s, dice stays	Стягивает врагов\n{0} м, {1} с, кубик остаётся
+Pulls ground enemies in\n{0} m, {1} s, dice stays	Стягивает наземных врагов\n{0} м, {1} с, кубик остаётся
+Blank result:\n{0} damage, {1} m	Выпала пустая грань:\n{0} урона, {1} м
+{0}% chance:\nresult triggers twice	Шанс {0}%:\nрезультат срабатывает дважды
+Picks up buffs\nfrom +{0} m further	Подбирает бонусы\nдальше на +{0} м
+Steady throws\n+{0}% reach	Точные броски\n+{0}% дальности
+Impact damage x{0}\nKnockback +{1}%	Урон от удара x{0}\nОтбрасывание +{1}%
+
+# Draft
+Upgrade	Улучшение
+Repair	Ремонт
+NEW DICE	НОВЫЙ КУБИК
+SHOP	МАГАЗИН
+HUGE WAVE CLEARED  ·  BIG REWARD	ОГРОМНАЯ ВОЛНА ОТБИТА  ·  БОЛЬШАЯ НАГРАДА
+WAVE {0} CLEARED	ВОЛНА {0} ОТБИТА
+Pick a face for dice {0}	Грань для кубика {0}
+Place your card	Помести карту
+Pick a card	Выбери карту
+FACE	ГРАНЬ
+UPGRADE	УЛУЧШЕНИЕ
+ITEM	ПРЕДМЕТ
+REPAIR	РЕМОНТ
++{0} level to a face\nUp to level III	+{0} уровень грани\nДо уровня III
++{0} core HP	+{0} ОЗ ядра
+Tap a card first	Сначала коснись карты
+Upgrade goes on a face	Улучшение ставится на грань
+Faces go on a dice face	Грань ставится на грань кубика
+{0} is already max level	{0} уже на макс. уровне
+Blank can't be upgraded	Пустую грань нельзя улучшить
+Dice {0} already has {1}	У кубика {0} уже есть {1}
+Both item slots are full. Drop on an item to replace it.	Оба слота предметов заняты. Перетащи на предмет, чтобы заменить его.
+PLACED	ПОМЕЩЕНО
+ON DICE x{0}	НА КУБИКЕ x{0}
+NEW	НОВОЕ
+CORE {0:0}/{1:0}	ЯДРО {0:0}/{1:0}
+Drop Upgrade on a face. Amber = can level up.	Перетащи улучшение на грань. Янтарная = можно улучшить.
+Tap a face to upgrade. Amber = can level up.	Коснись грани для улучшения. Янтарная = можно улучшить.
+Drop {0} on a dice. Both slots full? Pick an item to replace.	Перетащи {0} на кубик. Оба слота заняты? Выбери предмет для замены.
+Tap a dice for {0}. Both slots full? Pick an item to replace.	Коснись кубика для {0}. Оба слота заняты? Выбери предмет для замены.
+Drop {0} on a face. Amber = level up.	Перетащи {0} на грань. Янтарная = повышение уровня.
+Tap a face for {0}. Amber = level up.	Коснись грани для {0}. Янтарная = повышение уровня.
+{0} levels up to {1} on dice {2}.	{0} повышается до {1} на кубике {2}.
+empty	пусто
+{0} replaces {1} on dice {2}.	{0} заменяет {1} на кубике {2}.
+{0} goes on dice {1}.	{0} ставится на кубик {1}.
+Core heals {0:0} HP, to {1:0}/{2:0}.	Ядро лечится на {0:0} ОЗ, до {1:0}/{2:0}.
+Drag a card onto dice {0}, or tap a card, then a face.	Перетащи карту на кубик {0} или коснись карты, затем грани.
+Drag the card onto a dice, or tap it, then a face.	Перетащи карту на кубик или коснись её, затем грани.
+Drag a card onto a dice, or tap a card, then a target.	Перетащи карту на кубик или коснись карты, затем цели.
+
+# Koşu sonu, devam, hazırlık
+Crystals: {0}	Кристаллы: {0}
+CORE LOST	ЯДРО ПОТЕРЯНО
+{0} CLEARED	{0} ПРОЙДЕН
+LEVEL {0} CLEARED	УРОВЕНЬ {0} ПРОЙДЕН
+VICTORY	ПОБЕДА
+{0} CLEARED!	{0} ПРОЙДЕН!
+NEW BEST!	НОВЫЙ РЕКОРД!
++{0} DICE! {1} DICE IN HAND	+{0} КУБИК! {1} КУБИКА В РУКЕ
+NEW FACE: {0}	НОВАЯ ГРАНЬ: {0}
+NEW ITEM: {0}	НОВЫЙ ПРЕДМЕТ: {0}
+SUPPLY DROP UNLOCKED	СБРОС ПРИПАСОВ ОТКРЫТ
+{0} MASTERED!	{0} ОСВОЕН!
++{0} FLUX  ·  HANGAR UNLOCKED	+{0} ФЛЮКСА  ·  АНГАР ОТКРЫТ
+HANGAR UNLOCKED	АНГАР ОТКРЫТ
+DAILY UNLOCKED	ЕЖЕДНЕВНОЕ ОТКРЫТО
+{0} UNLOCKED!	{0} ОТКРЫТ!
+LEVEL {0} UNLOCKED	УРОВЕНЬ {0} ОТКРЫТ
+{0} UNLOCKED	{0} ОТКРЫТ
+All {0} waves	Все {0} волн
+Wave {0}/{1}	Волна {0}/{1}
+3 stars: finish with {0}%+ core health	3 звезды: закончи с {0}%+ прочности ядра
+MARKET	РЫНОК
+NEXT LEVEL	СЛЕД. УРОВЕНЬ
+Waves reached ({0})	Достигнуто волн ({0})
+Victory	Победа
+First clear	Первое прохождение
+New star	Новая звезда
+New stars ({0})	Новые звёзды ({0})
+Hazard first clear	Первое прохождение Угрозы
+{0} first clear	Первое прохождение: {0}
+Upgrades +{0}%	Улучшения +{0}%
+LEVEL {0}  ·  WAVE {1}/{2}	УРОВЕНЬ {0}  ·  ВОЛНА {1}/{2}
+LEVEL {0}  ·  WAVE {1}	УРОВЕНЬ {0}  ·  ВОЛНА {1}
+You have {0} Flux	У тебя {0} Флюкса
+BOSS INCOMING	ИДЁТ БОСС
+FINAL ASSAULT	ПОСЛЕДНИЙ ШТУРМ
+HUGE WAVE	ОГРОМНАЯ ВОЛНА
+WAVE {0}	ВОЛНА {0}
+HUGE WAVE CLEARED	ОГРОМНАЯ ВОЛНА ОТБИТА
++{0} FLUX	+{0} ФЛЮКСА
+
+# Ana ekran, Hangar, Market düğümleri
+QUIT GAME?	ВЫЙТИ ИЗ ИГРЫ?
+Your progress is saved.	Твой прогресс сохранён.
+KEEP PLAYING	ИГРАТЬ ДАЛЬШЕ
+QUIT	ВЫЙТИ
+OPEN CHEST	ОТКРЫТЬ СУНДУК
+PLANET {0}	ПЛАНЕТА {0}
+COMING SOON	СКОРО
+SOON	СКОРО
+PLANET {0}  ·  MASTERED	ПЛАНЕТА {0}  ·  ОСВОЕНА
+NO PLANET RULE	БЕЗ ПРАВИЛА ПЛАНЕТЫ
+Defeat the {0} boss to unlock	Победи босса планеты {0}, чтобы открыть
+Defeat the previous planet boss to unlock	Победи босса прошлой планеты, чтобы открыть
+LOCKED	ЗАКРЫТО
+OPEN CHEST  +{0}  +{1} FLUX	ОТКРЫТЬ СУНДУК  +{0}  +{1} ФЛЮКСА
+OPEN CHEST  +{0}	ОТКРЫТЬ СУНДУК  +{0}
+Next chest at {0} stars	Следующий сундук: {0} звёзд
+All chests opened	Все сундуки открыты
+<b>New: {0}</b>	<b>Новое: {0}</b>
+FIRST CLEAR  +{0} FLUX  ·  BOSS +{1}	ПЕРВОЕ ПРОХОЖДЕНИЕ  +{0} ФЛЮКСА  ·  БОСС +{1}
+NORMAL	ОБЫЧНЫЙ
+ELITE	ЭЛИТА
+BOSS	БОСС
+HANGAR	АНГАР
+PLANETS	ПЛАНЕТЫ
+Defeat {0}'s boss to get dice {1}	Победи босса планеты {0}, чтобы получить кубик {1}
+Dice {0} is not in your hand yet	Кубика {0} пока нет в руке
+Clear LEVEL {0} to unlock {1}	Пройди УРОВЕНЬ {0}, чтобы открыть {1}
+{0} is locked	{0} закрыто
+Not enough Flux	Не хватает Флюкса
+EMPTY	ПУСТО
+DICE {0}  ·  {1}	КУБИК {0}  ·  {1}
+DICE {0}  ·  EMPTY SLOT	КУБИК {0}  ·  ПУСТОЙ СЛОТ
+Starts on the dice at level 1.	Появляется на кубике с уровнем 1.
+Pick a face below. It replaces a Blank on dice {0} at the start of every level.	Выбери грань ниже. Она заменяет пустую грань кубика {0} в начале каждого уровня.
+You have {0} Flux. A face is bought once and fits one dice at a time.	У тебя {0} Флюкса. Грань покупается один раз и стоит на одном кубике за раз.
+ON {0}	НА {0}
+LV {0}	УР. {0}
+EQUIPPED	ВЫБРАНО
+EQUIP	ВЫБРАТЬ
+Enemies +{0}%	Враги +{0}%
+Enemy HP +{0}%	ОЗ врагов +{0}%
++{0} HP after each wave	+{0} ОЗ после каждой волны
+Start with {0} shield	Старт с {0} щита
+Dice return {0}% faster	Кубики возвращаются на {0}% быстрее
++{0} impact damage	+{0} урона от удара
++{0} dice in hand	+{0} кубик в руке
++{0}% scrap	+{0}% лома
++{0} draft card	+{0} карта на выбор
+{0} free shop face card per run	{0} бесплатная карта грани в магазине за забег
++{0}% crystals	+{0}% кристаллов
+Steady throws +{0}% reach	Точные броски +{0}% дальности
+Returns {0}% faster	Возврат на {0}% быстрее
++{0}% face power	+{0}% силы граней
+Steady reach +{0} m	Дальность точного броска +{0} м
+Start runs with {0} scrap	Старт забега с {0} лома
+
+# Market, Daily, Supply Drop
+DICE	КУБИКИ
+CORE	ЯДРО
+BACK	НАЗАД
+Defeat {0}'s boss	Победи босса планеты {0}
+Not enough crystals	Не хватает кристаллов
+{0} to unlock tier {1}	{0}, чтобы открыть ярус {1}
+Highest tier reached	Достигнут высший ярус
+Needs {0} first	Сначала нужно: {0}
+another upgrade	другое улучшение
+TIER {0} / {1}	ЯРУС {0} / {1}
+Next tier: {0}	Следующий ярус: {0}
+All tiers open	Все ярусы открыты
+DIE	КУБИК
+Each dice has its own upgrades. Pick a dice above.	У каждого кубика свои улучшения. Выбери кубик выше.
+Upgrades are permanent. Each boss opens a new tier.	Улучшения постоянные. Каждый босс открывает новый ярус.
+{0}\nNext: {1}	{0}\nДалее: {1}
+MAX	МАКС
+TIER {0}	ЯРУС {0}
+DAY {0}	ДН. {0}
+Day {0}: {1}	День {0}: {1}
+All tasks done: {0}	Все задания выполнены: {0}
+Daily Chest: {0}	Ежедневный сундук: {0}
++{0} crystals, +{1} Flux	+{0} кристаллов, +{1} Флюкса
++{0} crystals	+{0} кристаллов
++{0} Flux	+{0} Флюкса
+CLAIM	ВЗЯТЬ
+DONE	ГОТОВО
+GO	ВПЕРЁД
+Complete all {0} tasks	Выполни все {0} задания
+DAILY CHEST	ЕЖЕДНЕВНЫЙ СУНДУК
+CHEST OPENED	СУНДУК ОТКРЫТ
+{0} and a face to try on your next level	{0} и грань для пробы на следующем уровне
+{0} was on your first level today. Come back tomorrow.	{0} была на твоём первом уровне сегодня. Возвращайся завтра.
+Try {0} on your next level!	Попробуй {0} на следующем уровне!
+Come back tomorrow.	Возвращайся завтра.
+WATCH AD	СМОТРЕТЬ РЕКЛАМУ
+OPEN	ОТКРЫТЬ
+New day in {0}h {1}m	Сброс через {0} ч {1} мин
+New day in {0}m	Сброс через {0} мин
+Play {0} levels	Сыграй уровней: {0}
+Win {0} levels	Выиграй уровней: {0}
+Defeat {0} enemies	Победи врагов: {0}
+Earn {0} stars	Получи звёзд: {0}
+Win a level with 3 stars	Выиграй уровень на 3 звезды
+Clear {0} waves	Отбей волн: {0}
+Buy {0} Market upgrade	Купи улучшений на Рынке: {0}
+Not enough scrap	Не хватает лома
+Core is at full health	Ядро полностью целое
+Tap a price to buy. Prices rise with each purchase.	Коснись цены, чтобы купить. Цены растут с каждой покупкой.
+FULL	ПОЛНО
+FREE	БЕСПЛАТНО
+Face	Грань
++{0}%	+{0}%
+Dice power	Сила кубиков
+NOW +{0}%	СЕЙЧАС +{0}%
+THIS RUN	В ЭТОМ ЗАБЕГЕ
++{0}% damage\nImpact and faces	+{0}% урона\nУдар и грани
+
+# Supply Drop
+POWER	СИЛА
+
+# HUD
+BOSS: {0}	БОСС: {0}
+NEW ENEMY: {0}	НОВЫЙ ВРАГ: {0}
+Wave 1 in {0}	Волна 1 через {0}
+BOSS!	БОСС!
+HUGE WAVE!	ОГРОМНАЯ ВОЛНА!
+Level {0}	Уровень {0}
+{0}  ·  Boss	{0}  ·  Босс
+{0}  ·  Final Assault	{0}  ·  Последний штурм
+{0}  ·  Wave {1}/{2}	{0}  ·  Волна {1}/{2}
+GET READY	ПРИГОТОВЬСЯ
+BOSS INCOMING in {0}	БОСС ЧЕРЕЗ {0}
+FINAL ASSAULT in {0}	ПОСЛЕДНИЙ ШТУРМ ЧЕРЕЗ {0}
+HUGE WAVE INCOMING in {0}	ОГРОМНАЯ ВОЛНА ЧЕРЕЗ {0}
+Next wave in {0}	Следующая волна через {0}
+SHELL	ПАНЦИРЬ
+DICE {0} SWALLOWED	КУБИК {0} ПРОГЛОЧЕН
+DICE {0} STOLEN	КУБИК {0} УКРАДЕН
+{0} s	{0} с
+
+# İlk açılış işaretleri
+STEADY  ·  THIS FACE	ТОЧНЫЙ  ·  ЭТА ГРАНЬ
+WILD  ·  RANDOM FACE	ДИКИЙ  ·  СЛУЧАЙНАЯ ГРАНЬ
+ROLL THROUGH IT	ПРОКАТИ ЧЕРЕЗ НЕЁ
+MATCH = LEVEL UP	СОВПАДЕНИЕ = НОВЫЙ УРОВЕНЬ
+FILL A BLANK FACE	ЗАПОЛНИ ПУСТУЮ ГРАНЬ
+PLAY LEVEL {0}	ИГРАТЬ УРОВЕНЬ {0}
+NEW: HAZARD	НОВОЕ: УГРОЗА
+DRAG TO ITEM SLOT	ПЕРЕТАЩИ В СЛОТ ПРЕДМЕТА
+KILLS EARN SCRAP	ЗА УБИЙСТВА — ЛОМ
+SECOND CHANCE	ВТОРОЙ ШАНС
+
+# UXML sabit metinleri
+PLANET 1	ПЛАНЕТА 1
+LAUNCH	ЗАПУСК
+CORE DOWN	ЯДРО ПАЛО
+Keep going from this wave: core back to 50%, enemies at the wall cleared.	Продолжи с этой волны: ядро снова на 50%, враги у стены уничтожены.
+CONTINUE	ПРОДОЛЖИТЬ
+GIVE UP	СДАТЬСЯ
+DAILY	ЕЖЕДНЕВНОЕ
+LOGIN CALENDAR	КАЛЕНДАРЬ ВХОДА
+TODAY'S TASKS	ЗАДАНИЯ НА СЕГОДНЯ
+UNDO	ОТМЕНИТЬ
+SKIP	ПРОПУСТИТЬ
+CANCEL	ОТМЕНА
+START HIGHER, THROW FARTHER	НАЧНИ ВЫШЕ, БРОСАЙ ДАЛЬШЕ
+PERMANENT FACES	ПОСТОЯННЫЕ ГРАНИ
+One face per dice	Одна грань на кубик
+EMPTY SLOT	ПУСТОЙ СЛОТ
+REMOVE	СНЯТЬ
+START	СТАРТ
+SUPPLY DROP	СБРОС ПРИПАСОВ
+Reached	Достигнуто
+Kills	Убито
+Best hit	Лучший удар
+Time	Время
+NEXT PLANET	СЛЕД. ПЛАНЕТА
+RETRY	ЕЩЁ РАЗ
+PERMANENT UPGRADES	ПОСТОЯННЫЕ УЛУЧШЕНИЯ
+WAVE 1 CLEARED	ВОЛНА 1 ОТБИТА
+WAVE 2	ВОЛНА 2
+Wave 1 in 3	Волна 1 через 3
+Sector 1	Сектор 1
+All 9 waves	Все 9 волн
+
+# Kurallar (Hazard, gezegen, seviye)
+Cracked Core: Core starts at 75%	Треснувшее ядро: ядро начинает с 75%
+Only 2 cards in drafts	Только 2 карты на выбор
+Elites ×2	Элита ×2
+Enemies have 30% more HP	У врагов на 30% больше ОЗ
+Enemies move 20% faster	Враги быстрее на 20%
+Last Stand: Final Assault ×2	Последний рубеж: Последний штурм ×2
+Lean Haul: Scrap -25%	Скудная добыча: лом -25%
+Armored: Impact damage -30%	Броня: урон от удара -30%
+No buffs	Без бонусов
+Rushed: 5 s between waves	Спешка: 5 с между волнами
+Heavy Dice: Dice return 30% slower	Тяжёлые кубики: возврат на 30% медленнее
+Shop prices +25%	Цены в магазине +25%
+Shaky Hands: Shorter Steady reach	Дрожащие руки: точный бросок короче
+Low gravity: dice fly longer and further	Низкая гравитация: кубики летят дольше и дальше
+Ice: dice slide further	Лёд: кубики скользят дальше
+Wind lanes: dice drift with the wind	Полосы ветра: кубики сносит ветром
+Lava vents: eruptions burn enemies and launch dice	Лавовые жерла: извержения жгут врагов и подбрасывают кубики
+
+# Tek seferlik işaretler (varlıklar)
+LOW GRAVITY: THROW SOFTER	НИЗКАЯ ГРАВИТАЦИЯ: БРОСАЙ МЯГЧЕ
+ICE: DICE SLIDE FURTHER	ЛЁД: КУБИКИ СКОЛЬЗЯТ ДАЛЬШЕ
+WIND PUSHES FLYING DICE	ВЕТЕР СНОСИТ КУБИКИ В ПОЛЁТЕ
+VENTS LAUNCH YOUR DICE	ЖЕРЛА ПОДБРАСЫВАЮТ КУБИКИ
+BOSS: THROW ONTO IT	БОСС: БРОСАЙ НА НЕГО
+BOSS: USE AREA FACES	БОСС: БЕЙ ГРАНЯМИ ПО ПЛОЩАДИ
+BREAK ITS SHIELD	СЛОМАЙ ЕГО ЩИТ
+HIT IT FIRST	БЕЙ ЕГО ПЕРВЫМ
+RESISTS FREEZE	НЕ ЗАМЕРЗАЕТ
+ROLL LOW AT IT	КАТИ ПО НЕМУ НИЗКО
+EXPLODES AT THE BARRIER	ВЗРЫВАЕТСЯ У БАРЬЕРА
+VENTS DON'T BURN IT	ЖЕРЛА ЕГО НЕ ЖГУТ
+BREAK IT FIRST	СЛОМАЙ ЕГО ПЕРВЫМ
+LEAD YOUR THROW	БРОСАЙ НА ОПЕРЕЖЕНИЕ
+SPLITS WHEN KILLED	ДЕЛИТСЯ ПРИ СМЕРТИ
+THROW ONTO IT	БРОСАЙ НА НЕГО
+HIT IT OUTSIDE WIND	БЕЙ ЕГО ВНЕ ВЕТРА
+
+# Seviye adları ve tanıtımları (varlıklar)
+Low Gravity	Низкая гравитация
+Prisms	Призмы
+Crystal Elites	Кристальная элита
+Narrow	Теснина
+Crystal Field	Кристальное поле
+Boss	Босс
+Thin Ice	Тонкий лёд
+Ice Walls	Ледяные стены
+Frozen Elites	Ледяная элита
+Glide	Скольжение
+Frostbitten	Обморожение
+Whiteout	Белая мгла
+Training	Тренировка
+Raider Rush	Набег налётчиков
+Tank Wall	Стена танков
+Elite Hunt	Охота на элиту
+Ricochet	Рикошет
+Air Raid	Воздушный налёт
+Siege	Осада
+Breeze	Бриз
+Crosswinds	Встречные ветра
+Storm Elites	Штормовая элита
+Tailwind	Попутный ветер
+Tempest	Буря
+Hot Ground	Горячая земля
+Rift	Разлом
+Molten Elites	Огненная элита
+Basalt	Базальт
+Caldera	Кальдера
+Low gravity: dice fly longer and further, enemies get knocked further. Throw softer.	Низкая гравитация: кубики летят дольше и дальше, врагов отбрасывает дальше. Бросай мягче.
+Wardens shield the enemies around them. Break them first.	Стражи закрывают щитом врагов вокруг себя. Ломай их первыми.
+Crystal prisms bounce your dice hard. Bank your throws off them.	Кристальные призмы сильно отбивают кубики. Бросай от них рикошетом.
+Every big wave brings twice the elites.	Каждая огромная волна приводит вдвое больше элиты.
+A narrow lane between crystal walls. Bounce your dice along it.	Узкий проход между кристальными стенами. Отбивай кубики вдоль него.
+Crystal Infantry carry their own shield. Break it, then the soldier.	У кристальных пехотинцев свой щит. Сломай его, потом солдата.
+Everything at once, in a field of crystals.	Всё сразу, на кристальном поле.
+The crystal siege engine floats over the rock. Bring it down.	Кристальная осадная машина парит над скалой. Сбей её.
+Ice makes dice slide further. Throw softer on ice.	На льду кубики скользят дальше. На льду бросай мягче.
+Armored bugs split into shards when they die. Hit them with area damage.	Бронированные жуки при смерти распадаются на осколки. Бей по площади.
+Ice blocks line the edges. Bank your dice off them.	Ледяные блоки по краям. Бросай от них рикошетом.
+A narrow lane of ice. Slide your dice into the swarm.	Узкая ледяная дорожка. Запускай кубики в рой.
+Frost Infantry shrug off freezing.	Ледяные пехотинцы не боятся заморозки.
+Everything at once, on the iciest ground.	Всё сразу, на самом скользком льду.
+The frozen siege engine guards the moon. Bring it down.	Ледяная осадная машина охраняет луну. Сбей её.
+Throw your dice at the swarm. Fill blank faces and merge matching ones.	Бросай кубики в рой. Заполняй пустые грани и объединяй одинаковые.
+Raiders zigzag fast. Lead your throws.	Налётчики быстро петляют. Бросай на опережение.
+Shield Tanks block shots from the front. Throw dice onto them.	Танки-щиты блокируют выстрелы спереди. Бросай кубики на них сверху.
+Bounce blocks narrow the lane. Bank your throws off them.	Отбойные блоки сужают проход. Бросай от них рикошетом.
+Flying Couriers stop and shoot from range. Take them down first.	Летающие курьеры останавливаются и стреляют издалека. Сбивай их первыми.
+Everything attacks at once.	Атакуют все сразу.
+The swarm's siege engine is here. Bring it down.	Осадная машина роя уже здесь. Сбей её.
+Wind lanes push dice in the air. Watch the arrows, or roll low with Steady throws.	Полосы ветра сносят кубики в воздухе. Следи за стрелками или кати низко точными бросками.
+Gale Walkers blow flying dice away. Roll low, or hit them with area faces.	Ветроходы сдувают летящие кубики. Кати низко или бей гранями по площади.
+Two wind lanes blow in opposite directions. Curve your dice into the swarm.	Две полосы ветра дуют в разные стороны. Закручивай кубики в рой.
+A tailwind down the middle carries your dice far. Throw softer in it.	Попутный ветер по центру уносит кубики далеко. Бросай в нём мягче.
+Storm Couriers ride the wind. Catch them outside the wind lanes.	Штормовые курьеры летят по ветру. Лови их вне полос ветра.
+Everything at once. The middle lane gusts: wait for the calm.	Всё сразу. В центральной полосе порывы: дождись затишья.
+The storm siege engine rides the gale. Bring it down.	Штормовая осадная машина несётся на шквале. Сбей её.
+Lava vents erupt in turns. Erupting vents burn enemies and launch your dice.	Лавовые жерла извергаются по очереди. Извержения жгут врагов и подбрасывают кубики.
+Fast fireproof hounds. Kill them before they reach the barrier: they explode.	Быстрые огнеупорные гончие. Убей их до барьера: там они взрываются.
+A line of vents splits the field. Hold the swarm on it.	Ряд жерл делит поле. Держи рой на нём.
+Basalt columns line the edges. Bank your dice off them.	Базальтовые колонны по краям. Бросай от них рикошетом.
+Molten Raiders walk through the vents unharmed.	Огненные налётчики проходят через жерла невредимыми.
+Everything at once, in the hottest crater.	Всё сразу, в самом горячем кратере.
+The molten siege engine rises from the crater. Bring it down.	Огненная осадная машина поднимается из кратера. Сбей её.
+
+# Market yükseltme adları (varlıklar)
+Core HP	ОЗ ядра
+Crystal Finder	Добыча кристаллов
+Impact	Удар
+Power	Сила
+Recharge	Перезарядка
+Steady	Точность
+Fourth Card	Четвёртая карта
+Free Face Card	Бесплатная грань
+Scavenger	Сборщик
+Head Start	Фора
+Start Shield	Стартовый щит
+Wave Repair	Ремонт за волну
+
+# Daily görevleri (varlık)
+
+# Özel isimler (48 · 15: Türkçede her şey Türkçe; 33'ün K7'si geri alındı)
+Home Moon	Родная Луна
+HOME MOON	РОДНАЯ ЛУНА
+Frost Moon	Ледяная Луна
+Volcanic World	Вулканический мир
+Crystal Rock	Кристальная скала
+Storm Giant	Штормовой гигант
+Scrap Golem	Голем из лома
+Glacier Maw	Ледяная пасть
+Cinder Colossus	Пепельный колосс
+Prism Titan	Призматический титан
+The Gambler	Игрок
+Infantry	Пехотинец
+Elite Infantry	Элитный пехотинец
+Raider	Налётчик
+Shield Tank	Танк-щит
+Elite Shield Tank	Элитный танк-щит
+Flying Courier	Летающий курьер
+Frost Infantry	Ледяной пехотинец
+Shardback	Осколочник
+Shard	Осколок
+Magma Hound	Магмовая гончая
+Molten Raider	Огненный налётчик
+Crystal Infantry	Кристальный пехотинец
+Prism Warden	Призматический страж
+Gale Walker	Ветроход
+Storm Courier	Штормовой курьер
+Scrap Crawler	Ломоползун
+Blank	Пустая
+Plasma Blast	Взрыв плазмы
+Cryo Nova	Крионова
+Chain Lightning	Цепная молния
+Shockwave	Ударная волна
+Fusion Bomb	Синтез-бомба
+Acid Cloud	Кислотное облако
+Shield	Щит
+Turret	Турель
+Twin	Близнец
+Vortex	Вихрь
+Overcharge	Перегрузка
+Salvage	Утиль
+Glacier	Ледник
+Eruption	Извержение
+Levitate	Левитация
+Gale	Шквал
+Weighted	Утяжеление
+Steady Grip	Твёрдая рука
+Magnet	Магнит
+Lucky Echo	Счастливое эхо
+Blank Spark	Искра пустоты
+SPK	ИСК
+ECH	ЭХО
+MAG	МАГ
+STD	ТВР
+WGT	ТЯЖ
+Echo	Эхо
+Heavy	Тяжесть
+Sticky	Липкость
+×2	×2
+×3	×3
+Normal	Обычный
+Hazard	Угроза
+Shardbacks	Осколочники
+Magma Hounds	Магмовые гончие
+Molten Raiders	Огненные налётчики
+Prism Wardens	Призматические стражи
+Gale Walkers	Ветроходы
+Storm Couriers	Штормовые курьеры
+
+# Tutorial (50)
+COMMAND	ШТАБ
+DONE!	ГОТОВО!
+NEXT	ДАЛЕЕ
+DEFEND!	ЗАЩИЩАЙ!
+The Core	Ядро
+The dice	Кубики
+Our last outpost. The swarm is at the gate.	Наш последний аванпост. Рой у ворот.
+The heart of our base. If the Core falls, the base falls.	Сердце нашей базы. Если падёт Ядро, падёт и база.
+Our only weapon. Throw them, crush the swarm, power up their faces.	Наше единственное оружие. Бросай их, круши рой, усиливай их грани.
+THE CORE	ЯДРО
+YOUR DICE	ТВОИ КУБИКИ
+The swarm reached {0}. Hold the line!	Рой дошёл до {0}. Держи оборону!
+MISSION {0}/{1}	ЗАДАНИЕ {0}/{1}
+MISSION	ЗАДАНИЕ
+Short pull: STEADY throw	Короткий рывок: ТОЧНЫЙ бросок
+Long pull: WILD throw	Длинный рывок: ДИКИЙ бросок
+Start higher, throw far	Начни выше, брось далеко
+Put a new face on your die	Поставь новую грань на кубик
+Match a face to level it up	Совмести грань, чтобы улучшить её
+Roll a die over a pad	Прокати кубик по площадке
+Destroy a Shield Tank	Уничтожь танк-щит
+Missions done. Now protect the Core!	Задания выполнены. Теперь защищай Ядро!
+THE CORE: KEEP IT ALIVE	ЯДРО: НЕ ДАЙ ЕМУ ПАСТЬ
+DIE IS BACK: THROW AGAIN	КУБИК ВЕРНУЛСЯ: БРОСАЙ СНОВА
+AT THE BARRIER, THEY HIT THE CORE	У БАРЬЕРА ОНИ БЬЮТ ПО ЯДРУ
+×2: DOUBLE POWER THIS THROW	×2: ДВОЙНАЯ СИЛА ЭТОГО БРОСКА
+×3: TRIPLE POWER THIS THROW	×3: ТРОЙНАЯ СИЛА ЭТОГО БРОСКА
+STICKY: DIE STOPS WHERE IT LANDS	ЛИПКОСТЬ: КУБИК ОСТАНАВЛИВАЕТСЯ НА МЕСТЕ
+ECHO: FACE TRIGGERS TWICE	ЭХО: ГРАНЬ СРАБАТЫВАЕТ ДВАЖДЫ
+HEAVY: HITS HARDER, KNOCKS FARTHER	ТЯЖЕСТЬ: БЬЁТ СИЛЬНЕЕ, ОТБРАСЫВАЕТ ДАЛЬШЕ
+KILLS EARN SCRAP: SPEND IT HERE	ЗА УБИЙСТВА — ЛОМ: ТРАТЬ ЕГО ЗДЕСЬ
+HAZARD: SAME LEVELS, HARDER	УГРОЗА: ТЕ ЖЕ УРОВНИ, НО СЛОЖНЕЕ
+UPGRADE: LEVEL UP ANY FACE	УЛУЧШЕНИЕ: ПОВЫШАЕТ ЛЮБУЮ ГРАНЬ
+REPAIR: HEALS THE CORE	РЕМОНТ: ЛЕЧИТ ЯДРО
+II, III: A STRONGER FACE	II, III: ГРАНЬ СИЛЬНЕЕ
+SKIP: NO CARD THIS TIME	ПРОПУСК: В ЭТОТ РАЗ БЕЗ КАРТЫ
+CRYSTALS BUY PERMANENT POWER	КРИСТАЛЛЫ: ПОСТОЯННАЯ СИЛА
+FLUX BUYS PERMANENT FACES	ФЛЮКС: ПОСТОЯННЫЕ ГРАНИ
+COME DAILY, GET REWARDS	ЗАХОДИ КАЖДЫЙ ДЕНЬ ЗА НАГРАДАМИ
+COLLECT STARS, OPEN CHESTS	СОБИРАЙ ЗВЁЗДЫ, ОТКРЫВАЙ СУНДУКИ
+PICK A PLANET, BEAT YOUR RECORD	ВЫБЕРИ ПЛАНЕТУ, ПОБЕЙ СВОЙ РЕКОРД
+CRYSTALS: PERMANENT UPGRADES IN THE MARKET	КРИСТАЛЛЫ: ПОСТОЯННЫЕ УЛУЧШЕНИЯ НА РЫНКЕ
+FLUX: PERMANENT FACES IN THE HANGAR, CONTINUE	ФЛЮКС: ПОСТОЯННЫЕ ГРАНИ В АНГАРЕ, ПРОДОЛЖЕНИЕ
+FLUX: CONTINUE · PERMANENT FACES IN THE HANGAR AFTER THE FIRST BOSS	ФЛЮКС: ПРОДОЛЖЕНИЕ · ПОСТОЯННЫЕ ГРАНИ В АНГАРЕ ПОСЛЕ ПЕРВОГО БОССА
+SCRAP: EARNED BY KILLS, SPENT THIS RUN	ЛОМ: ЗА УБИЙСТВА, ТРАТИТСЯ В ЭТОМ ЗАБЕГЕ
+COMMAND · {0}	ШТАБ · {0}
+COMMAND · Well done. The base stands.	ШТАБ · Отлично. База стоит.
+Stop them before the barrier. Get stronger in the Market.	Останови их до барьера. Становись сильнее на Рынке.
+{0} broke through: throw onto it and keep hitting.	{0} прорвался: бросай на него и бей дальше.
+{0} is fast: throw ahead of it.	{0} быстрый: бросай на опережение.
+{0} blocks from the front: throw onto it.	{0} закрывается спереди: бросай на него сверху.
+{0} shoots from range: hit it first.	{0} стреляет издалека: бей его первым.
+{0} explodes at the barrier: stop it early.	{0} взрывается у барьера: останови его заранее.
+{0} splits when killed: finish the pieces.	{0} делится при смерти: добей осколки.
+{0} shields the others: break it first.	{0} защищает остальных: сломай его первым.
+{0} has a crystal shield: break it first.	У {0} кристальный щит: сломай его первым.
+{0} walks in the wind: roll low at it.	{0} идёт по ветру: кати по нему низко.
+{0} resists freeze: use damage faces.	{0} не замерзает: используй грани урона.
+{0} hits hard: take it down first.	{0} бьёт сильно: убери его первым.
+{0} reached the barrier: hit the crowd earlier.	{0} дошёл до барьера: бей толпу раньше.
+Empty: fill it with a card.	Пусто: заполни её картой.
+Powers up your next throw.	Усиливает следующий бросок.
+A big blast after a short fuse.	Мощный взрыв после короткого запала.
+Zaps from enemy to enemy.	Бьёт током от врага к врагу.
+Opens a vent that blasts the area.	Открывает жерло, которое взрывает область.
+Blasts enemies where it lands.	Взрывает врагов там, где упадёт.
+Freezes enemies in place.	Замораживает врагов на месте.
+A wind lane that blows enemies back.	Полоса ветра, отбрасывающая врагов.
+An ice field that slows enemies.	Ледяное поле, замедляющее врагов.
+Pays for your Supply Drop.	Оплачивает твой сброс припасов.
+Lifts enemies, then slams them down.	Поднимает врагов и бросает их вниз.
+A cloud that hurts over time.	Облако, наносящее урон со временем.
+Protects the Core for a few seconds.	Защищает Ядро на несколько секунд.
+Buys time: pushes enemies back.	Даёт время: отбрасывает врагов.
+Stays and shoots nearby enemies.	Остаётся и стреляет по врагам рядом.
+Two throws in one.	Два броска в одном.
+Pulls enemies together for your next hit.	Стягивает врагов для следующего удара.
+HOW TO PLAY	КАК ИГРАТЬ
+THROW	БРОСОК
+Drag back from anywhere on the lower screen and let go. The longer the pull, the farther the die flies.	Потяни назад в любом месте нижней части экрана и отпусти. Чем длиннее рывок, тем дальше летит кубик.
+STEADY OR WILD	ТОЧНЫЙ ИЛИ ДИКИЙ
+Short pull: STEADY, the top face comes up. Long pull: WILD, it flies farther but the face is random.	Короткий рывок: ТОЧНЫЙ, выпадает верхняя грань. Длинный рывок: ДИКИЙ, летит дальше, но грань случайная.
+FACES AND DRAFT	ГРАНИ И ВЫБОР КАРТ
+After each wave, pick a card and put it on an empty face of a die. That face triggers when it lands on top.	После каждой волны выбери карту и поставь её на пустую грань кубика. Грань срабатывает, когда выпадает сверху.
+MERGE	ОБЪЕДИНЕНИЕ
+Put a face on the same face to level it up. II and III are stronger.	Поставь грань на такую же грань, чтобы повысить её уровень. II и III сильнее.
+PADS	ПЛОЩАДКИ
+Roll a die over a pad on the field: ×2 and ×3 power, Sticky stops, Echo repeats, Heavy hits harder.	Прокати кубик по площадке на поле: ×2 и ×3 к силе, Липкость останавливает, Эхо повторяет, Тяжесть бьёт сильнее.
+Enemies that reach the barrier hit the Core. If the Core falls, the run is over. Hit them before they arrive.	Враги у барьера бьют по Ядру. Если Ядро падёт, забег окончен. Бей их до того, как они дойдут.
+CRYSTALS, FLUX, SCRAP	КРИСТАЛЛЫ, ФЛЮКС, ЛОМ
+Crystals: permanent upgrades in the Market. Flux: permanent faces in the Hangar. Scrap: Supply Drop during a run.	Кристаллы: постоянные улучшения на Рынке. Флюкс: постоянные грани в Ангаре. Лом: сброс припасов во время забега.
+Each planet has a rule: ice, lava vents, low gravity, wind. Stars open chests; beat the boss to unlock Hazard.	У каждой планеты своё правило: лёд, лавовые жерла, низкая гравитация, ветер. Звёзды открывают сундуки; победи босса, чтобы открыть Угрозу.
+
+# Sonsuz mod (49)
+ENDLESS	БЕСКОНЕЧНЫЙ
+Endless	Бесконечный
+The waves never end. How long can you hold?	Волны не кончаются. Сколько ты продержишься?
+The waves never end. No rewards, only records: how far can you go?	Волны не кончаются. Без наград, только рекорды: как далеко ты зайдёшь?
+BEST: WAVE {0}	РЕКОРД: ВОЛНА {0}
+{0} KILLS	УБИТО: {0}
+Best hit {0}  ·  Longest {1}	Лучший удар {0}  ·  Дольше всего {1}
+No record yet	Рекорда пока нет
+Reach {0} in the campaign	Дойди до {0} в кампании
+PLAY	ИГРАТЬ
+Endless  ·  Wave {0}	Бесконечный  ·  Волна {0}
+Best {0}	Лучшее: {0}
+NEW RECORD!	НОВЫЙ РЕКОРД!
+NEW RECORD: WAVE {0}	НОВЫЙ РЕКОРД: ВОЛНА {0}
+NEW RECORD: {0} KILLS	НОВЫЙ РЕКОРД: УБИТО {0}
+NEW RECORD: BEST HIT {0}	НОВЫЙ РЕКОРД: ЛУЧШИЙ УДАР {0}
+NEW RECORD: TIME {0}	НОВЫЙ РЕКОРД: ВРЕМЯ {0}
+Wave {0}	Волна {0}
+Leaving ends the run; your record is kept.	Выход завершит забег; рекорд сохранится.
+
+# Hangar anlatımı ve dalga sadeleştirme (51, K10 / K11)
+GOT IT	ПОНЯТНО
+Permanent face	Постоянная грань
+A face you buy here is on your dice at the start of every level, in place of a blank face.	Купленная здесь грань стоит на кубике в начале каждого уровня вместо пустой.
+Flux is rare	Флюкс — редкость
+Flux comes from bosses, star chests, Daily and Market ads. A face costs 120; Continue costs Flux too. Pick a face you will use on many levels.	Флюкс дают боссы, звёздные сундуки, Ежедневное и реклама на Рынке. Грань стоит 120; продолжение тоже стоит Флюкс. Выбирай грань, которой будешь пользоваться на многих уровнях.
+Swap any time	Меняй когда угодно
+You buy a face once. It sits on one die at a time; move it or remove it any time, for free.	Грань покупается один раз. Она стоит на одном кубике за раз; переставляй или снимай её когда угодно, бесплатно.
+Buy a face in the Hangar with Flux: it starts on a die at every level. Flux is rare; move or remove the face any time, for free.	Купи грань в Ангаре за Флюкс: она будет на кубике в каждом уровне. Флюкс — редкость; переставляй или снимай грань когда угодно, бесплатно.
+
+# Yaş ve rıza (46, Adım 4; resmî metinler; 15.10: genel reklam + hukuki sebep)
+Your year of birth	Твой год рождения
+Please enter a valid year.	Введи правильный год.
+Privacy notice	Уведомление о конфиденциальности
+Data controller: Yemre Games\n\nThe game uses the Google AdMob service to display ads. For this purpose, your device's advertising ID, your approximate location derived from your IP address and information about your interactions with ads are collected automatically by Google and processed on servers outside your country in order to display and measure ads and to prevent abuse. Your game progress is stored only on your device.\n\nPersonalized ads are shown only if you have given your explicit consent; personalized ads are not shown to users under the age of 18. If you do not give your explicit consent, ads will continue to be shown in the game; however, these ads are selected on the basis of the content of the game and your approximate location rather than your interests, and your advertising ID is processed solely for the purposes of limiting how often ads are shown, aggregated reporting and preventing abuse.\n\nIf you give your explicit consent, information about how you play the game and crash reports are collected, together with app and device identifiers, through the Google Firebase services (Google Analytics for Firebase and Firebase Crashlytics) in order to improve the game and fix errors, and are processed on servers outside your country. This data is not collected from users under the age of 18 or from users who have not given their explicit consent. When the game starts, it downloads a file containing game settings (such as difficulty values) from our website; apart from the technical connection information required for any internet request (such as your IP address), no identifier is sent with this request.\n\nThe processing of personal data for personalized ads and for game improvement data is based on your explicit consent. The processing of personal data for non-personalized ads is based on our legitimate interest in sustaining the game, which is offered free of charge, through advertising revenue, pursuant to Article 5(2)(f) of the Turkish Personal Data Protection Law No. 6698 (the “Law”).\n\nYou may exercise your rights under applicable data protection law, including Article 11 of the Law, by writing to the e-mail address above. Further details are available in the Privacy Policy.	Оператор данных: Yemre Games\n\nИгра использует сервис Google AdMob для показа рекламы. Для этого рекламный идентификатор Вашего устройства, Ваше приблизительное местоположение, определённое по IP-адресу, и сведения о Ваших взаимодействиях с рекламой автоматически собираются Google и обрабатываются на серверах за пределами Вашей страны, чтобы показывать и измерять рекламу и предотвращать злоупотребления. Ваш игровой прогресс хранится только на Вашем устройстве.\n\nПерсонализированная реклама показывается только при наличии Вашего явного согласия; пользователям младше 18 лет персонализированная реклама не показывается. Если Вы не даёте явного согласия, реклама в игре продолжит показываться; однако она подбирается по содержанию игры и Вашему приблизительному местоположению, а не по Вашим интересам, и Ваш рекламный идентификатор обрабатывается только для ограничения частоты показа рекламы, сводной отчётности и предотвращения злоупотреблений.\n\nЕсли Вы даёте явное согласие, сведения о том, как Вы играете, и отчёты о сбоях собираются вместе с идентификаторами приложения и устройства через сервисы Google Firebase (Google Analytics for Firebase и Firebase Crashlytics), чтобы улучшать игру и исправлять ошибки, и обрабатываются на серверах за пределами Вашей страны. Эти данные не собираются у пользователей младше 18 лет и у пользователей, не давших явного согласия. При запуске игра загружает с нашего сайта файл с настройками игры (например, значениями сложности); кроме технической информации о соединении, необходимой для любого интернет-запроса (например, Вашего IP-адреса), с этим запросом не передаётся никакой идентификатор.\n\nОбработка персональных данных для персонализированной рекламы и для данных об улучшении игры основана на Вашем явном согласии. Обработка персональных данных для неперсонализированной рекламы основана на нашем законном интересе в поддержании бесплатной игры за счёт доходов от рекламы, в соответствии со статьёй 5(2)(f) Закона Турции о защите персональных данных № 6698 (далее — «Закон»).\n\nВы можете осуществить свои права по применимому законодательству о защите данных, включая статью 11 Закона, написав на указанный выше адрес электронной почты. Подробнее — в Политике конфиденциальности.
+I HAVE READ THIS	Я ПРОЧИТАЛ(А)
+Personalized ads	Персонализированная реклама
+I CONSENT	Я СОГЛАСЕН(НА)
+I DO NOT CONSENT	Я НЕ СОГЛАСЕН(НА)
+PLEASE WAIT…	ПОДОЖДИ…
+AD PREFERENCES	НАСТРОЙКИ РЕКЛАМЫ
+Game improvement data	Данные для улучшения игры
+
+# Ödüllü reklamlar (46, Adım 5)
+INTERNET REQUIRED	НУЖЕН ИНТЕРНЕТ
+LOADING AD…	ЗАГРУЗКА РЕКЛАМЫ…
+NO AD RIGHT NOW, TRY AGAIN SOON	РЕКЛАМЫ ПОКА НЕТ, ПОПРОБУЙ ПОЗЖЕ
+×2 CRYSTALS  +{0}	×2 КРИСТАЛЛА  +{0}
+Ad ×2	Реклама ×2
+NEW CARDS	НОВЫЕ КАРТЫ
+WATCH	ВИДЕО
+Free with an ad  ·  {0}/{1} left today	Бесплатно за рекламу  ·  осталось {0}/{1} сегодня
+
+# Menüdeki karartmalı el (50, 15.10)
+DAILY REWARDS UNLOCKED	ЕЖЕДНЕВНЫЕ НАГРАДЫ ОТКРЫТЫ
+
+# Lisanslar (57, Ayarlar)
+LICENSES	ЛИЦЕНЗИИ
+
+# Kişiselleştirme (59, Hangar STYLE)
+FACES	ГРАНИ
+STYLE	СТИЛЬ
+GOALS	ЦЕЛИ
+DICE SKINS	СКИНЫ КУБИКОВ
+For the selected dice	Для выбранного кубика
+THROW TRAILS	СЛЕДЫ БРОСКА
+All dice	Все кубики
+AIM LINE	ЛИНИЯ ПРИЦЕЛА
+FACE MASTERY	МАСТЕРСТВО ГРАНЕЙ
+Use a face in runs, then master it with crystals. Looks only.	Используй грань в забегах, затем освой её за кристаллы. Только внешний вид.
+DEFAULT	ПО УМОЛЧАНИЮ
+MASTERED	ОСВОЕНО
+{0} is fully mastered	{0} освоена полностью
+Use {0} {1} more times in runs	Используй {0} ещё {1} раз в забегах
+Master {0} (Hazard III boss)	Освой {0} (босс Угрозы III)
+Complete {0} Daily Challenges	Выполни {0} ежедневных испытаний
+Achievement reward	Награда за достижение
+You have {0} Flux and {1} crystals. Styles change looks only.	У тебя {0} Флюкса и {1} кристаллов. Стили меняют только внешний вид.
+Ember	Жар
+Frost	Иней
+Toxic	Токсин
+Void	Пустота
+Gold	Золото
+Obsidian	Обсидиан
+Moonstone	Лунный камень
+Magma	Магма
+Prism	Призма
+Challenger	Претендент
+Champion	Чемпион
+Spark	Искра
+Ion	Ион
+Plasma	Плазма
+Ghost	Призрак
+Comet	Комета
+Cyan	Циан
+Lime	Лайм
+Rose	Роза
+
+# Günlük Meydan Okuma ve başarımlar (59)
+DAILY CHALLENGE	ИСПЫТАНИЕ ДНЯ
+REPLAY	ПОВТОРИТЬ
+Done today.	Сегодня выполнено.
+Streak {0} · Best {1}	Серия {0} · Лучшая {1}
+Defeat {0}'s boss to unlock	Победи босса планеты {0}, чтобы открыть
+COMPLETE!	ВЫПОЛНЕНО!
+FAILED	ПРОВАЛ
+STREAK: {0} DAYS	СЕРИЯ: {0} ДН.
+CHALLENGES COMPLETED: {0}	ИСПЫТАНИЙ ВЫПОЛНЕНО: {0}
+ALREADY COMPLETED TODAY	УЖЕ ВЫПОЛНЕНО СЕГОДНЯ
+ACHIEVEMENT: {0}	ДОСТИЖЕНИЕ: {0}
+NEW STYLE: {0}	НОВЫЙ СТИЛЬ: {0}
+New challenge tomorrow.	Новое испытание завтра.
+Try again. Today's challenge counts once you win.	Попробуй ещё. Испытание засчитается, когда победишь.
+Reward: {0}	Награда: {0}
+{0} of {1} achievements	{0} из {1} достижений
+First Victory	Первая победа
+Win a level	Выиграй уровень
+Moon Breaker	Сокрушитель луны
+Defeat Home Moon's boss	Победи босса Родной Луны
+Conqueror	Завоеватель
+Defeat all 5 planet bosses	Победи всех 5 боссов планет
+Star Collector	Собиратель звёзд
+Earn 60 stars	Получи 60 звёзд
+Star Master	Звёздный мастер
+Earn all 120 stars	Получи все 120 звёзд
+Into the Hazard	Навстречу Угрозе
+Clear a Hazard level	Пройди уровень Угрозы
+Planet Master	Мастер планеты
+Master a planet (Hazard III boss)	Освой планету (босс Угрозы III)
+Grand Master	Великий мастер
+Master all 5 planets	Освой все 5 планет
+Exterminator	Истребитель
+Defeat 1,000 enemies	Победи 1000 врагов
+Annihilator	Аннигилятор
+Defeat 10,000 enemies	Победи 10 000 врагов
+Endurance	Стойкость
+Reach wave 20 in Endless	Дойди до 20-й волны в Бесконечном
+Unbreakable	Несокрушимый
+Reach wave 40 in Endless	Дойди до 40-й волны в Бесконечном
+Adept	Знаток
+Master a face	Освой грань
+Virtuoso	Виртуоз
+Fully master a face	Полностью освой грань
+Daily Fighter	Ежедневный боец
+Complete 7 Daily Challenges	Выполни 7 ежедневных испытаний
+On a Roll	На волне успеха
+Complete Daily Challenges 7 days in a row	Выполняй ежедневные испытания 7 дней подряд
+Collector	Коллекционер
+Own 5 styles	Собери 5 стилей
+Arsenal	Арсенал
+Own 8 permanent faces	Собери 8 постоянных граней
+dice skin	скин кубика
+throw trail	след броска
+aim line	линия прицела
+
+# Bildirimler (60)
+NOTIFICATIONS	УВЕДОМЛЕНИЯ
+Shall we let you know when your daily rewards are ready?	Сообщить, когда ежедневные награды будут готовы?
+At most once a day, never on days you play.	Не чаще раза в день и никогда в дни, когда ты играешь.
+YES	ДА
+NOT NOW	НЕ СЕЙЧАС
+Daily rewards	Ежедневные награды
+Daily rewards and your next goal, at most once a day.	Ежедневные награды и следующая цель, не чаще раза в день.
+Daily rewards are ready	Ежедневные награды готовы
+Calendar reward, Daily Chest and Daily Challenge are waiting.	Награда календаря, ежедневный сундук и ежедневное испытание ждут.
+Calendar reward and Daily Chest are waiting.	Награда календаря и ежедневный сундук ждут.
+New upgrade available	Доступно новое улучшение
+You have enough crystals for an upgrade. Power up your dice!	Кристаллов хватает на улучшение. Усиль свои кубики!
+Your dice are ready	Твои кубики готовы
+Back to the siege?	Вернёшься к осаде?
+Level {0} is waiting for you.	Уровень {0} ждёт тебя.
+The boss still stands: {0}	Босс всё ещё стоит: {0}
+Hazard levels and Endless records are waiting.	Уровни Угрозы и рекорды Бесконечного ждут.
+
+# Günlük sistem: yeni görevler, değiştirme, haftalık sandık (61)
+Win a Hazard level	Выиграй уровень Угрозы
+Defeat a boss	Победи босса
+Trigger faces {0} times	Активируй грани {0} раз
+Win with a permanent face	Победи с постоянной гранью
+Earn {0} crystals	Получи {0} кристаллов
+New task: {0}	Новое задание: {0}
+Weekly chest	Еженедельный сундук
+Weekly chest: {0}	Еженедельный сундук: {0}
+Last week's chest: +{0} crystals, +{1} Flux	Сундук прошлой недели: +{0} кристаллов, +{1} Флюкса
+Last week's chest: +{0} crystals	Сундук прошлой недели: +{0} кристаллов
+Last week's chest: +{0} Flux	Сундук прошлой недели: +{0} Флюкса
+
+# Market: yüz seviyeleri (64)
+{0}  LV {1}	{0}  УР. {1}
+Face levels are permanent. Each boss raises the level cap.	Уровни граней постоянные. Каждый босс поднимает предел уровня.
+{0} to raise the level cap	{0}, чтобы поднять предел уровня
+Highest level cap reached	Достигнут высший предел уровня
+{0} is already on this face	{0} уже на этой грани
+Starts on the dice at level {0} (Market).	Появляется на кубике с уровнем {0} (Рынок).
+
+# Destek (64-C)
+RETRY WITH ASSIST  -{0}%	ЕЩЁ РАЗ С ПОМОЩЬЮ  -{0}%
+ASSIST ON: ENEMY HP -{0}%	ПОМОЩЬ ВКЛ: ОЗ ВРАГОВ -{0}%
+
+# 65: nasıl oynanır + 1. seviye (birleştirme kalktı)
+FACE LEVELS	УРОВНИ ГРАНЕЙ
+Upgrade your faces in the Market with crystals, from level 1 to 5. Each boss you beat raises the level cap.	Улучшай грани на Рынке за кристаллы, с 1 по 5 уровень. Каждый побеждённый босс поднимает предел уровня.
+Throw your dice at the swarm. Fill blank faces with new ones.	Бросай кубики в рой. Заполняй пустые грани новыми.
+
+# 65: sonsuz listesi
+No planet rule	Без правила планеты
+
+# 69: 1.1 (Market düğmesi, güncelleme kartı, videolu kart)
+RETRY LEVEL {0}	ЕЩЁ РАЗ УРОВЕНЬ {0}
+NEW VERSION	НОВАЯ ВЕРСИЯ
+A new version of Dice Bastion is ready.	Новая версия Dice Bastion готова.
+UPDATE	ОБНОВИТЬ
+LATER	ПОЗЖЕ
+UPDATE READY	ОБНОВЛЕНИЕ ГОТОВО
+Restart the game to finish the update.	Перезапусти игру, чтобы завершить обновление.
+UPDATE REQUIRED	НУЖНО ОБНОВЛЕНИЕ
+This version is no longer supported. Update to keep playing.	Эта версия больше не поддерживается. Обнови игру, чтобы играть дальше.
+SHORT PULL: STEADY  ·  THIS FACE	КОРОТКИЙ РЫВОК: ТОЧНЫЙ  ·  ЭТА ГРАНЬ
+LONG PULL: WILD  ·  RANDOM FACE	ДЛИННЫЙ РЫВОК: ДИКИЙ  ·  СЛУЧАЙНАЯ ГРАНЬ
+
+# 71: rıza ekranları
+Welcome!	Добро пожаловать!
+Year of birth	Год рождения
+Dice Bastion is published by Yemre Games. The game is free and supported by ads; Google, which shows the ads, uses some device information for this.	Dice Bastion издаёт Yemre Games. Игра бесплатная и живёт за счёт рекламы; Google, который показывает рекламу, использует для этого некоторые данные устройства.
+Privacy notice ›	Уведомление о конфиденциальности ›
+Details ›	Подробнее ›
+Two quick questions	Два коротких вопроса
+One quick question	Один короткий вопрос
+Should ads be picked based on your interests? If you say no, you will see the same number of ads, they just won't be picked for you. (Google uses your advertising ID for this; the data is processed outside your country.)	Подбирать рекламу по твоим интересам? Если ответишь «нет», рекламы будет столько же, просто она не будет подобрана для тебя. (Google использует для этого твой рекламный идентификатор; данные обрабатываются за пределами твоей страны.)
+Would you like to help us improve the game by sending gameplay statistics and crash reports to Google? (The data is processed outside your country.)	Поможешь улучшить игру, отправляя в Google игровую статистику и отчёты о сбоях? (Данные обрабатываются за пределами твоей страны.)
+You can change this at any time in Settings > Ad Preferences.	Это можно изменить в любой момент: Настройки > Настройки рекламы.
+NO	НЕТ
+
+# 71: tutorial
+×2 POWER	×2 СИЛА
+×3 POWER	×3 СИЛА
+STICKY: STOPS WHERE IT LANDS	ЛИПКОСТЬ: СТОП НА МЕСТЕ
+ECHO: FACE TWICE	ЭХО: ГРАНЬ ДВАЖДЫ
+HEAVY: HITS HARDER	ТЯЖЕСТЬ: БЬЁТ СИЛЬНЕЕ
+
+# 71: ekran efekti
+SCREEN FX	ЭФФЕКТЫ ЭКРАНА
+
+# 72: video kartı
+THE DIE HITS ALL IN ITS PATH	КУБИК БЬЁТ ВСЕХ НА СВОЁМ ПУТИ
+THE TOP FACE FIRES ITS POWER	ВЕРХНЯЯ ГРАНЬ ВЫПУСКАЕТ СИЛУ
+
+# 72: ipuçları
+Short pull: the die lands close and comes back sooner.	Короткий рывок: кубик падает близко и быстрее возвращается.
+Short pull keeps the top face. Long pull gives a random face.	Короткий рывок сохраняет верхнюю грань. Длинный даёт случайную грань.
+The die damages every enemy it hits on its way.	Кубик ранит каждого врага, в которого врезается на пути.
+Level up your faces in the Market's FACES tab to make them hit harder.	Улучшай грани во вкладке ГРАНИ на Рынке, чтобы они били сильнее.
+Roll over ×2 and ×3 pads to make that throw stronger.	Прокати кубик по площадкам ×2 и ×3, и этот бросок станет сильнее.
+Lost a level? Buy permanent upgrades with crystals in the Market.	Проиграл? Купи постоянные улучшения за кристаллы на Рынке.
+
+# 72: eğitim
+TRAINING {0}/{1}	ТРЕНИРОВКА {0}/{1}
+Touch above the die, pull down and release. A long pull throws far.	Коснись экрана над кубиком, потяни вниз и отпусти. Длинный рывок бросает далеко.
+Long pull: the die flies far and the face is random.	Длинный рывок: кубик летит далеко, грань случайная.
+Robots at the Core! A short pull keeps the die close and keeps its top face.	Роботы у Ядра! Короткий рывок бросает кубик близко и сохраняет верхнюю грань.
+Short pull: the top face stays the same.	Короткий рывок: верхняя грань не меняется.
+Now you! Stop the robots.	Теперь ты! Останови роботов.
+Training complete!	Тренировка пройдена!
+Hold your finger down, pull down, then release.	Удерживай палец, потяни вниз, затем отпусти.
+Pull further down for a long throw.	Для длинного броска тяни ниже.
+Too far! Pull down just a little.	Слишком далеко! Потяни вниз совсем немного.
+Aim at the robots: pull straight down.	Целься в роботов: тяни прямо вниз.
+Throw near the robots with a short pull.	Брось коротким рывком рядом с роботами.
+
+# 72: Level 1 adı
+First Contact	Первый контакт
+
+# 72: eğitim 2
+Pull down far, then release.	Потяни далеко вниз и отпусти.
+Short pull: the top face stays.	Короткий рывок: верхняя грань остаётся.
+The icon in the ring is the face you'll get.	Значок в кольце — грань, которая выпадет.
+
+# 73: Meta SDK
+Three quick questions	Три коротких вопроса
+Can we share with Meta (Facebook, Instagram) that you installed and opened the game, so we can measure our ads there? (Meta uses your advertising ID; the data is processed outside your country.)	Можно сообщить Meta (Facebook, Instagram), что ты установил и открыл игру, чтобы мы могли оценивать там нашу рекламу? (Meta использует твой рекламный идентификатор; данные обрабатываются за пределами твоей страны.)
+Meta: If you are 18 or older, outside the EEA, the UK and Switzerland, and you give your explicit consent, the Meta SDK sends information that you installed and opened the game, together with your advertising ID and device information, to Meta Platforms in order to measure and improve our ads on Facebook and Instagram; this data is processed on servers outside your country. The legal basis is your explicit consent. Without your consent the Meta SDK is not started and no data is sent to Meta. You may withdraw your consent at any time under Settings > Ad Preferences.	Meta: если вам 18 лет или больше, вы находитесь за пределами ЕЭЗ, Великобритании и Швейцарии и даёте явное согласие, Meta SDK передаёт компании Meta Platforms сведения о том, что вы установили и открыли игру, вместе с вашим рекламным идентификатором и данными об устройстве, чтобы оценивать и улучшать нашу рекламу в Facebook и Instagram; эти данные обрабатываются на серверах за пределами вашей страны. Правовое основание — ваше явное согласие. Без вашего согласия Meta SDK не запускается и никакие данные в Meta не передаются. Вы можете отозвать согласие в любой момент: Настройки > Настройки рекламы.
+
+# 73: rıza özeti
+Your choice	Твой выбор
+If you allow:	Если ты разрешишь:
+Ads are picked based on your interests (Google)	Реклама подбирается по твоим интересам (Google)
+Gameplay statistics and crash reports are sent to help improve the game (Google)	Игровая статистика и отчёты о сбоях отправляются, чтобы улучшать игру (Google)
+That you installed and opened the game is shared to measure our ads (Meta: Facebook, Instagram)	Сведения о том, что ты установил и открыл игру, передаются для оценки нашей рекламы (Meta: Facebook, Instagram)
+Your advertising ID and device identifiers are used; the data is processed outside your country. If you say no, you see the same number of ads and the whole game stays open.	Используются твой рекламный идентификатор и идентификаторы устройства; данные обрабатываются за пределами твоей страны. Если откажешься, рекламы будет столько же, и вся игра останется доступной.
+ACCEPT ALL	ПРИНЯТЬ ВСЁ
+REJECT ALL	ОТКЛОНИТЬ ВСЁ
+Choose one by one ›	Выбрать по отдельности ›
+
+# 73: Meta geri alma notu
+Sharing with Meta stops completely the next time you open the game.	Передача данных в Meta полностью прекратится при следующем запуске игры.
+
+# 75: 2.0
+Defeat the boss of {0}	Победи босса: {0}
+Your Endless record is waiting.	Твой рекорд в бесконечном режиме ждёт.
+Each planet has a rule: ice, lava vents, low gravity, wind. Stars open chests; beat the boss to reach the next planet.	У каждой планеты своё правило: лёд, лавовые жерла, низкая гравитация, ветер. Звёзды открывают сундуки; победи босса, чтобы попасть на следующую планету.
+Hard	Сложно
+Very hard	Очень сложно
+Extreme	Экстрим
+Freeze {0} s, {1} m, then slow\n{2} damage	Заморозка {0} с, {1} м, затем замедление\n{2} урона
+Fills Overdrive by {0}%\nOverdrive: all six faces strike	Заполняет Overdrive на {0}%\nOverdrive: бьют все шесть граней
+OD	OD
+READY	ГОТОВО
+COMBO ×{0}	КОМБО ×{0}
+MEGA COMBO ×{0}	МЕГА-КОМБО ×{0}
+ULTRA ×{0}	УЛЬТРА ×{0}
+DOUBLES!	ДУБЛЬ!
+TRIPLES!	ТРИПЛЕТ!
+Same face on two dice	Одна грань на двух кубиках
+Overdrive ready	Overdrive готов
+OVERDRIVE READY	OVERDRIVE ГОТОВ
+Your next die calls an orbital strike	Следующий кубик вызовет орбитальный удар
+ORBITAL STRIKE	ОРБИТАЛЬНЫЙ УДАР
+OVERDRIVE READY! Throw: the mothership strikes.	OVERDRIVE ГОТОВ! Бросай: бьёт корабль-матка.
+Defeat robots to fill the bar again.	Побеждай роботов, чтобы снова заполнить шкалу.
+COMMANDER	КОМАНДИР
+Robots are landing on our moon! Stop them before they reach the Core.	Роботы высаживаются на нашу луну! Останови их, пока они не добрались до Ядра.
+Good shot! Up close, you choose the face.	Отличный бросок! Вблизи грань выбираешь ты.
+The mothership is in orbit. When the bar is full, call it down!	Корабль-матка на орбите. Когда шкала заполнится, вызывай его!
+Here they come. Hold the line, Cadet!	Вот они. Держи оборону, кадет!
+Well done, Cadet. The Core is yours to defend.	Молодец, кадет. Теперь Ядро защищаешь ты.
+OVERDRIVE	OVERDRIVE
+Defeat robots to fill the bar on the left. When it is full, your next die calls an orbital strike: all six faces hit from the sky.	Побеждай роботов, чтобы заполнить шкалу слева. Когда она полна, следующий кубик вызовет орбитальный удар: все шесть граней бьют с неба.
+DOUBLES AND COMBOS	ДУБЛИ И КОМБО
+Two dice showing the same face: DOUBLES, that face strikes twice. Many robots at once: COMBO, and the bar fills faster.	Два кубика с одной гранью: ДУБЛЬ, эта грань бьёт дважды. Много роботов сразу: КОМБО, и шкала заполняется быстрее.
+Clear level {0}	Пройди уровень {0}
+Aurora	Аврора
+Cinder	Уголь
+Quartz	Кварц
+Thunder	Гром
+
+# 75: eğitim yeniden (Design Session #6)
+Pull down a little, then release.	Потяни немного вниз и отпусти.
+Again! A different face.	Ещё раз! Другая грань.
+Again, far away!	Ещё раз, подальше!
+Far away, the die rolls. Any face can come!	Вдали кубик катится. Может выпасть любая грань!
+Good shot!	Отличный бросок!
+BOUGHT!	КУПЛЕНО!
+REPLAY TUTORIAL	ПРОЙТИ ОБУЧЕНИЕ СНОВА
+
+# 75: STYLE kalktı, sekme MASTERY (2.2)
+MASTERY	МАСТЕРСТВО
+You have {0} crystals. Mastery changes looks only.	У тебя {0} кристаллов. Мастерство меняет только внешний вид.
+
+# 75: yenilgide ne kadar yaklaşıldı (3.4)
+BOSS: {0}% HP LEFT	БОСС: ОСТАЛОСЬ {0}% ЗДОРОВЬЯ
+FINAL WAVE · {0} ROBOTS LEFT	ПОСЛЕДНЯЯ ВОЛНА · ОСТАЛОСЬ РОБОТОВ: {0}
+
+# 75: sıradaki ödül ve yarının ödülü (4.1)
+NEXT · LEVEL {0}	ДАЛЕЕ · УРОВЕНЬ {0}
+LEVELS LEFT: {0}	ОСТАЛОСЬ УРОВНЕЙ: {0}
+EXTRA DIE	ДОП. КУБИК
+NEW PLANET: {0}	НОВАЯ ПЛАНЕТА: {0}
+Tomorrow: {0}	Завтра: {0}
+NEXT: {0}	ДАЛЕЕ: {0}
+
+# 75: bildirimde sıradaki ödül (4.3)
+Next reward: {0}	Следующая награда: {0}
+
+# 75: Ayarlar başlıkları (4.5)
+SOUND AND FEEL	ЗВУК И ОЩУЩЕНИЯ
+GAME	ИГРА
+PRIVACY	КОНФИДЕНЦИАЛЬНОСТЬ
+
+# 75: Hangar yuva seviyesi ve ara ödüller (4.4)
+HANGAR SLOT LV {0}	СЛОТ АНГАРА УР. {0}
+HANGAR SLOT LV {0} UNLOCKED	СЛОТ АНГАРА УР. {0} ОТКРЫТ
++{0} CRYSTALS	+{0} КРИСТАЛЛОВ
+SLOT LV {0}/{1}	СЛОТ УР. {0}/{1}
+NEXT: FACE +{0} LEVEL	ДАЛЕЕ: ГРАНЬ +{0} УР.
+FACE +{0} LEVEL	ГРАНЬ +{0} УР.
+Clear LEVEL {0} to unlock slot level {1}	Пройди УРОВЕНЬ {0}, чтобы открыть слот ур. {1}
+Starts on the dice at level {0} (Market {1} + slot {2}).	Появляется на кубике с уровнем {0} (Рынок {1} + слот {2}).
+
+# 75: sandık açılış ekranı (4.9)
+TAP TO OPEN	НАЖМИ, ЧТОБЫ ОТКРЫТЬ
+COLLECT	ЗАБРАТЬ
+STAR CHEST	ЗВЁЗДНЫЙ СУНДУК
+FIRST CHEST	ПЕРВЫЙ СУНДУК
+WEEKLY CHEST	ЕЖЕНЕДЕЛЬНЫЙ СУНДУК
+OPENED!	ОТКРЫТО!
+TRY IT TODAY	ПОПРОБУЙ СЕГОДНЯ
+FACE UPGRADE	УЛУЧШЕНИЕ ГРАНИ
+CRYSTALS + FACE UPGRADE	КРИСТАЛЛЫ + УЛУЧШЕНИЕ ГРАНИ
+
+# 75: Market sadeleştirme (4.8)
+Level up your faces in the Market's FACE LEVELS tab to make them hit harder.	Улучшай грани во вкладке УРОВНИ ГРАНЕЙ на Рынке, чтобы они били сильнее.
+
+# 75: Nasıl Oynanır güncellemesi (6.1)
+Buy a face in the Hangar with Flux: it starts on a die at every level. Upgrade the slot with Flux and the face starts at a higher level. Move or remove it any time, for free.	Купи грань в Ангаре за Флюкс: она будет на кубике в каждом уровне. Улучши слот за Флюкс, и грань начнёт выше. Переставляй или снимай её бесплатно.
+Upgrade your faces in the Market with crystals, from level 1 to 5. Star chests give free levels too. Each boss you beat raises the level cap.	Улучшай грани на Рынке за кристаллы, с 1 по 5 уровень. Звёздные сундуки тоже дают уровни бесплатно. Каждый побеждённый босс поднимает предел уровня.

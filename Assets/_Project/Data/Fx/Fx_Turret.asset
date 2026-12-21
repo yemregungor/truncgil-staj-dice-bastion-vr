@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eede59aba6ea91d4f8408021c4ac6d9e, type: 3}
+  m_Name: Fx_Turret
+  m_EditorClassIdentifier: DiceSiege.Runtime::DiceSiege.Data.FxCue
+  particles: {fileID: 4689111677879228522, guid: 1dd83c2b1df64014fa7bdf61aedc0144, type: 3}
+  scaleMode: 0
+  scale: 1
+  tint: 1
+  height: 0.5
+  ring: 1
+  ringScale: 1
+  sound: 147
+  gain: 1
+  pitch: {x: 1, y: 1}
+  shake: 0
+  shakeDuration: 0.18
+  delay: 0

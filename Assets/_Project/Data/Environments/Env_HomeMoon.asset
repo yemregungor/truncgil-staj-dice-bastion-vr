@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0b02c47b6b78cef44867bbf00b89999a, type: 3}
+  m_Name: Env_HomeMoon
+  m_EditorClassIdentifier: DiceSiege.Runtime::DiceSiege.Data.ArenaEnvironment
+  prefab: {fileID: 2061805462929356925, guid: ba5a11894ea7d2146b1e243ccab684ba, type: 3}
+  lightColor: {r: 0.95, g: 0.96, b: 1, a: 1}
+  lightIntensity: 1.15
+  lightEuler: {x: 55, y: 30, z: 0}
+  ambientColor: {r: 0.21, g: 0.22, b: 0.27, a: 1}
+  cameraBackground: {r: 0.05, g: 0.05, b: 0.06, a: 1}

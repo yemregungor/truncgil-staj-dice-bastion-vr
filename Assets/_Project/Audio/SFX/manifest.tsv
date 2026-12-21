@@ -1,0 +1,116 @@
+# id	volume	pitchMin	pitchMax	maxVoices	stealOldest	cooldown	priority	group	clips	note
+DieHitHard	1.00	0.960	1.040	4	0	0.025	110	Sfx	Dice/DieHitHard_00.wav,Dice/DieHitHard_01.wav,Dice/DieHitHard_02.wav,Dice/DieHitHard_03.wav,Dice/DieHitHard_04.wav	Casino die/dice-throw: sert tek vuruşlar; perde ×0.85, 3 kHz yumuşak, 130→70 Hz gövde 0 dB
+DieHitMedium	1.00	0.960	1.040	4	0	0.025	120	Sfx	Dice/DieHitMedium_00.wav,Dice/DieHitMedium_01.wav,Dice/DieHitMedium_02.wav,Dice/DieHitMedium_03.wav,Dice/DieHitMedium_04.wav	Casino die/dice-throw: orta vuruşlar; perde ×0.85, 3 kHz yumuşak, gövde −2 dB
+DieHitLight	1.00	0.960	1.040	4	0	0.020	140	Sfx	Dice/DieHitLight_00.wav,Dice/DieHitLight_01.wav,Dice/DieHitLight_02.wav,Dice/DieHitLight_03.wav,Dice/DieHitLight_04.wav,Dice/DieHitLight_05.wav	Casino die/dice-throw: hafif vuruşlar; perde ×0.85, 3 kHz yumuşak, gövde −4 dB
+DieDie	1.00	0.960	1.040	3	0	0.030	130	Sfx	Dice/DieDie_00.wav,Dice/DieDie_01.wav,Dice/DieDie_02.wav,Dice/DieDie_03.wav	zar ↔ zar, kısa; perde ×0.95, 3 kHz yumuşak, kısa gövde −3 dB
+DieWall	1.00	0.960	1.040	3	0	0.030	120	Sfx	Dice/DieWall_00.wav,Dice/DieWall_01.wav,Dice/DieWall_02.wav,Dice/DieWall_03.wav	tok zar vuruşu + Impact impactMetal_light −12 dB (2.5 kHz alçak geçiren, istasyon duvarı)
+DieThrow	1.00	0.960	1.040	2	0	0.050	120	Sfx	Dice/DieThrow_00.wav,Dice/DieThrow_01.wav,Dice/DieThrow_02.wav	sentez: yükselen süzülmüş gürültü + UI click
+DieSlide	1.00	1.000	1.000	1	0	0.000	150	Sfx	Dice/DieSlide_00.wav	sentez döngü: taneli süzülmüş gürültü (kayma)
+DieResult	1.00	0.960	1.040	3	0	0.040	90	Sfx	Dice/DieResult_00.wav,Dice/DieResult_01.wav,Dice/DieResult_02.wav	Interface tick_002 + sentez çan (yüze göre perde kodda)
+DieReturn	1.00	0.960	1.040	2	0	0.060	180	Sfx	Dice/DieReturn_00.wav,Dice/DieReturn_01.wav,Dice/DieReturn_02.wav	Casino chip-lay, alçak geçiren
+BuffPower	1.00	0.960	1.040	2	0	0.030	80	Sfx	Buff/BuffPower_00.wav,Buff/BuffPower_01.wav,Buff/BuffPower_02.wav	Digital powerUp (en kısa 3)
+Pickup	1.00	0.960	1.040	2	0	0.030	80	Sfx	Buff/BuffPower_00.wav,Buff/BuffPower_01.wav,Buff/BuffPower_02.wav	Digital powerUp (en kısa 3)
+BuffSticky	1.00	0.960	1.040	2	0	0.030	80	Sfx	Buff/BuffSticky_00.wav,Buff/BuffSticky_01.wav,Buff/BuffSticky_02.wav	Impact impactSoft_medium + Sci-fi slime
+BuffEcho	1.00	0.960	1.040	2	0	0.030	80	Sfx	Buff/BuffEcho_00.wav,Buff/BuffEcho_01.wav	Digital powerUp + iki yankı
+BuffHeavy	1.00	0.960	1.040	2	0	0.030	80	Sfx	Buff/BuffHeavy_00.wav,Buff/BuffHeavy_01.wav,Buff/BuffHeavy_02.wav	Impact punch_heavy + metal_heavy, perde 0.9
+PlasmaBlast	1.00	0.960	1.040	3	0	0.030	70	Sfx	Faces/PlasmaBlast_00.wav,Faces/PlasmaBlast_01.wav,Faces/PlasmaBlast_02.wav	Sci-fi explosionCrunch + lowFrequency_explosion + sentez plazma süpürmesi + alt bas
+Boom	1.00	0.960	1.040	3	0	0.030	70	Sfx	Faces/PlasmaBlast_00.wav,Faces/PlasmaBlast_01.wav,Faces/PlasmaBlast_02.wav	Sci-fi explosionCrunch + lowFrequency_explosion + sentez plazma süpürmesi + alt bas
+ChainLightning	1.00	0.960	1.040	2	0	0.030	70	Sfx	Faces/ChainLightning_00.wav,Faces/ChainLightning_01.wav,Faces/ChainLightning_02.wav	Digital zap + sentez ark çıtırtısı + Interface glitch
+Zap	1.00	0.960	1.040	2	0	0.030	70	Sfx	Faces/ChainLightning_00.wav,Faces/ChainLightning_01.wav,Faces/ChainLightning_02.wav	Digital zap + sentez ark çıtırtısı + Interface glitch
+ChainHit	1.00	0.960	1.040	3	0	0.040	110	Sfx	Faces/ChainHit_00.wav,Faces/ChainHit_01.wav,Faces/ChainHit_02.wav,Faces/ChainHit_03.wav	Interface glitch + kısa çıtırtı
+Shockwave	1.00	0.960	1.040	2	0	0.030	70	Sfx	Faces/Shockwave_00.wav,Faces/Shockwave_01.wav,Faces/Shockwave_02.wav	sentez alt bas darbesi + dışa açılan süpürme + Impact punch_heavy
+Whoosh	1.00	0.960	1.040	2	0	0.030	70	Sfx	Faces/Shockwave_00.wav,Faces/Shockwave_01.wav,Faces/Shockwave_02.wav	sentez alt bas darbesi + dışa açılan süpürme + Impact punch_heavy
+CryoNova	1.00	0.960	1.040	2	0	0.030	70	Sfx	Faces/CryoNova_00.wav,Faces/CryoNova_01.wav,Faces/CryoNova_02.wav	Impact impactGlass_light/medium + sentez buz ışıltısı + süpürme
+Frost	1.00	0.960	1.040	2	0	0.030	70	Sfx	Faces/CryoNova_00.wav,Faces/CryoNova_01.wav,Faces/CryoNova_02.wav	Impact impactGlass_light/medium + sentez buz ışıltısı + süpürme
+Glacier	1.00	0.960	1.040	2	0	0.030	70	Sfx	Faces/Glacier_00.wav,Faces/Glacier_01.wav,Faces/Glacier_02.wav	Impact impactGlass_heavy + sentez yayılan buz çatırtısı + gümleme
+ShieldFace	1.00	0.960	1.040	2	0	0.030	70	Sfx	Faces/ShieldFace_00.wav,Faces/ShieldFace_01.wav,Faces/ShieldFace_02.wav	Sci-fi forceField + sentez yükselen ton
+ShieldUp	1.00	0.960	1.040	2	0	0.030	70	Sfx	Faces/ShieldFace_00.wav,Faces/ShieldFace_01.wav,Faces/ShieldFace_02.wav	Sci-fi forceField + sentez yükselen ton
+TurretDeploy	1.00	0.960	1.040	2	0	0.030	90	Sfx	Faces/TurretDeploy_00.wav,Faces/TurretDeploy_01.wav	Impact impactMetal_medium + Digital phaserUp
+TurretShot	1.00	0.960	1.040	3	0	0.050	150	Sfx	Faces/TurretShot_00.wav,Faces/TurretShot_01.wav,Faces/TurretShot_02.wav,Faces/TurretShot_03.wav,Faces/TurretShot_04.wav	Sci-fi laserSmall (5)
+Shot	1.00	0.960	1.040	3	0	0.050	150	Sfx	Faces/TurretShot_00.wav,Faces/TurretShot_01.wav,Faces/TurretShot_02.wav,Faces/TurretShot_03.wav,Faces/TurretShot_04.wav	Sci-fi laserSmall (5)
+AcidCloud	1.00	0.960	1.040	2	0	0.030	80	Sfx	Faces/AcidCloud_00.wav,Faces/AcidCloud_01.wav	Sci-fi slime_000 + sentez tıslama
+Hiss	1.00	0.960	1.040	2	0	0.030	80	Sfx	Faces/AcidCloud_00.wav,Faces/AcidCloud_01.wav	Sci-fi slime_000 + sentez tıslama
+Vortex	1.00	0.960	1.040	2	0	0.030	80	Sfx	Faces/Vortex_00.wav,Faces/Vortex_01.wav	sentez dönen süpürme + Digital phaseJump
+BombPlace	1.00	0.960	1.040	2	0	0.030	90	Sfx	Faces/BombPlace_00.wav,Faces/BombPlace_01.wav	Impact impactMetal_light + sentez fitil tıslaması
+BombTick	1.00	0.960	1.040	4	0	0.050	170	Sfx	Faces/BombTick_00.wav	Interface tick_001
+Tick	1.00	0.960	1.040	4	0	0.050	170	Sfx	Faces/BombTick_00.wav	Interface tick_001
+BombExplode	1.00	0.960	1.040	2	0	0.030	60	Sfx	Faces/BombExplode_00.wav,Faces/BombExplode_01.wav	Sci-fi explosionCrunch (uzun) + lowFrequency_explosion_001
+Twin	1.00	0.960	1.040	2	0	0.030	90	Sfx	Faces/Twin_00.wav,Faces/Twin_01.wav	Interface pluck + hafif zar vuruşu
+Pop	1.00	0.960	1.040	2	0	0.030	90	Sfx	Faces/Twin_00.wav,Faces/Twin_01.wav	Interface pluck + hafif zar vuruşu
+Blessing	1.00	0.960	1.040	2	0	0.030	80	Sfx	Faces/Blessing_00.wav,Faces/Blessing_01.wav	Digital powerUp + sentez majör akor çanları
+Bless	1.00	0.960	1.040	2	0	0.030	80	Sfx	Faces/Blessing_00.wav,Faces/Blessing_01.wav	Digital powerUp + sentez majör akor çanları
+Gold	1.00	0.960	1.040	3	0	0.030	90	Sfx	Faces/Gold_00.wav,Faces/Gold_01.wav,Faces/Gold_02.wav	Casino chips-stack + sentez metal 'tın'
+Eruption	1.00	0.960	1.040	2	0	0.030	70	Sfx	Faces/Eruption_00.wav,Faces/Eruption_01.wav	Sci-fi lowFrequency_explosion + explosionCrunch + gürleme
+Levitate	1.00	0.960	1.040	2	0	0.030	80	Sfx	Faces/Levitate_00.wav,Faces/Levitate_01.wav	sentez yükselen süpürme + Digital phaserUp + forceField (perde ×1.5)
+Gale	1.00	0.960	1.040	2	0	0.030	80	Sfx	Faces/Gale_00.wav,Faces/Gale_01.wav	sentez rüzgâr esintisi (LFO'lu süzülen gürültü)
+BlankSpark	1.00	0.960	1.040	2	0	0.030	80	Sfx	Faces/BlankSpark_00.wav,Faces/BlankSpark_01.wav	Interface glitch + Digital zap + çıtırtı
+Hit	1.00	0.960	1.040	4	0	0.030	110	Sfx	Enemies/Hit_00.wav,Enemies/Hit_01.wav,Enemies/Hit_02.wav,Enemies/Hit_03.wav,Enemies/Hit_04.wav	eski güm (0.09 sn, 150→70 Hz) + Impact impactPunch_medium/impactGeneric_light −12 dB (0.11 sn, 3 kHz): zar düşmana çarpar
+Kill	1.00	0.960	1.040	3	0	0.030	100	Sfx	Enemies/Kill_00.wav,Enemies/Kill_01.wav,Enemies/Kill_02.wav,Enemies/Kill_03.wav,Enemies/Kill_04.wav	eski güm (0.16 sn, 120→45 Hz) + Impact impactPunch_heavy/impactMetal_heavy −10 dB (0.2 sn, 3 kHz): öldüren vuruş
+EnemyDeath	1.00	0.960	1.040	4	0	0.030	140	Sfx	Enemies/EnemyDeath_00.wav,Enemies/EnemyDeath_01.wav,Enemies/EnemyDeath_02.wav,Enemies/EnemyDeath_03.wav	Sci-fi explosionCrunch (kısa, alçak geçiren) + metal kırıntı
+Poof	1.00	0.960	1.040	4	0	0.030	140	Sfx	Enemies/EnemyDeath_00.wav,Enemies/EnemyDeath_01.wav,Enemies/EnemyDeath_02.wav,Enemies/EnemyDeath_03.wav	Sci-fi explosionCrunch (kısa, alçak geçiren) + metal kırıntı
+EnemyDeathBig	1.00	0.960	1.040	2	0	0.030	80	Sfx	Enemies/EnemyDeathBig_00.wav,Enemies/EnemyDeathBig_01.wav	Sci-fi explosionCrunch + lowFrequency_explosion
+ShieldBlock	1.00	0.960	1.040	3	0	0.040	110	Sfx	Enemies/ShieldBlock_00.wav,Enemies/ShieldBlock_01.wav,Enemies/ShieldBlock_02.wav,Enemies/ShieldBlock_03.wav	Impact impactPlate_medium: ön kalkana çarpma (çınlayan plaka)
+CrystalShieldBreak	1.00	0.960	1.040	3	0	0.030	100	Sfx	Enemies/CrystalShieldBreak_00.wav,Enemies/CrystalShieldBreak_01.wav,Enemies/CrystalShieldBreak_02.wav,Enemies/CrystalShieldBreak_03.wav	Impact impactGlass_heavy
+WardenShield	1.00	0.960	1.040	2	0	0.200	150	Sfx	Enemies/WardenShield_00.wav,Enemies/WardenShield_01.wav	Sci-fi forceField (perde ×1.4, kısa)
+Split	1.00	0.960	1.040	3	0	0.030	110	Sfx	Enemies/Split_00.wav,Enemies/Split_01.wav,Enemies/Split_02.wav	Impact impactGlass_medium + kısa ezilme
+CourierShot	1.00	0.960	1.040	3	0	0.050	140	Sfx	Enemies/CourierShot_00.wav,Enemies/CourierShot_01.wav,Enemies/CourierShot_02.wav,Enemies/CourierShot_03.wav,Enemies/CourierShot_04.wav	Sci-fi laserRetro (5)
+CourierImpact	1.00	0.960	1.040	3	0	0.040	150	Sfx	Enemies/CourierImpact_00.wav,Enemies/CourierImpact_01.wav,Enemies/CourierImpact_02.wav,Enemies/CourierImpact_03.wav	Impact impactMetal_light (kısa)
+HoundBlast	1.00	0.960	1.040	2	0	0.030	70	Sfx	Enemies/HoundBlast_00.wav,Enemies/HoundBlast_01.wav	Sci-fi explosionCrunch (perde ×1.1)
+EnemyWarp	1.00	0.960	1.040	2	0	0.150	220	Sfx	Enemies/EnemyWarp_00.wav,Enemies/EnemyWarp_01.wav,Enemies/EnemyWarp_02.wav,Enemies/EnemyWarp_03.wav,Enemies/EnemyWarp_04.wav	Digital phaseJump (alçak geçiren, çok kısık)
+EliteWarp	1.00	0.960	1.040	1	0	0.300	120	Sfx	Enemies/EliteWarp_00.wav,Enemies/EliteWarp_01.wav	Digital phaseJump (perde ×0.72)
+VentEruption	1.00	0.960	1.040	2	0	0.030	100	Sfx	Enemies/VentEruption_00.wav,Enemies/VentEruption_01.wav	Sci-fi lowFrequency_explosion + thrusterFire
+BarrierHit	1.00	0.960	1.040	3	0	0.060	200	Sfx	Core/BarrierHit_00.wav,Core/BarrierHit_01.wav,Core/BarrierHit_02.wav,Core/BarrierHit_03.wav,Core/BarrierHit_04.wav	Sci-fi impactMetal (alçak gümleme, kısık)
+ShieldAbsorb	1.00	0.960	1.040	2	0	0.080	170	Sfx	Core/ShieldAbsorb_00.wav,Core/ShieldAbsorb_01.wav,Core/ShieldAbsorb_02.wav	Impact impactGlass_light + forceField
+CoreHit	1.00	0.960	1.040	1	0	0.400	60	Sfx	Core/CoreHit_00.wav,Core/CoreHit_01.wav	Impact impactSoft_heavy + sentez alarm sinyali
+CoreLow	1.00	0.960	1.040	1	0	0.850	60	Sfx	Core/CoreLow_00.wav	sentez kalp atışı (çift gümleme)
+CoreDown	1.00	0.960	1.040	1	0	0.030	20	Sfx	Core/CoreDown_00.wav	Sci-fi lowFrequency_explosion_001 + explosionCrunch
+ContinueRevive	1.00	0.960	1.040	1	0	0.030	30	Sfx	Core/ContinueRevive_00.wav	Digital powerUp + forceField
+BossArrive	1.00	0.960	1.040	1	0	0.030	20	Sfx	Boss/BossArrive_00.wav	Sci-fi spaceEngineLow (yükselen) + lowFrequency_explosion
+BossPhase	1.00	0.960	1.040	1	0	0.030	30	Sfx	Boss/BossPhase_00.wav,Boss/BossPhase_01.wav,Boss/BossPhase_02.wav	Impact impactMining + lowFrequency_explosion
+BossDeath	1.00	0.960	1.040	1	0	0.030	10	Sfx	Boss/BossDeath_00.wav	Sci-fi explosionCrunch + lowFrequency_explosion_001 + dağılan metal
+BossShed	1.00	0.960	1.040	1	0	0.030	40	Sfx	Boss/BossShed_00.wav,Boss/BossShed_01.wav	Digital spaceTrash + Impact impactPlate_light
+BossFreeze	1.00	0.960	1.040	1	0	0.030	40	Sfx	Boss/BossFreeze_00.wav,Boss/BossFreeze_01.wav	Impact impactGlass_heavy + sentez buz ışıltısı
+BossSwallow	1.00	0.960	1.040	1	0	0.030	40	Sfx	Boss/BossSwallow_00.wav,Boss/BossSwallow_01.wav	Impact impactSoft_heavy (perde ×0.6, yutkunma) + slime
+BossSpit	1.00	0.960	1.040	1	0	0.030	40	Sfx	Boss/BossSpit_00.wav,Boss/BossSpit_01.wav	sentez süpürme + explosionCrunch
+BossShell	1.00	0.960	1.040	1	0	0.030	40	Sfx	Boss/BossShell_00.wav,Boss/BossShell_01.wav	Sci-fi forceField (perde ×0.8) + cam ışıltısı
+BossShellBreak	1.00	0.960	1.040	1	0	0.030	30	Sfx	Boss/BossShellBreak_00.wav,Boss/BossShellBreak_01.wav	Impact impactGlass_heavy × 2 + ezilme
+BossSteal	1.00	0.960	1.040	1	0	0.030	40	Sfx	Boss/BossSteal_00.wav,Boss/BossSteal_01.wav	sentez süpürme + Casino chips-handle (kumarbaz)
+IntroCard	1.00	0.960	1.040	1	0	0.030	60	Ui	Flow/IntroCard_00.wav	Interface maximize (en yumuşak)
+CountTick	1.00	0.960	1.040	1	0	0.200	60	Ui	Flow/CountTick_00.wav	Interface tick_002
+Star	1.00	0.960	1.040	3	0	0.050	50	Ui	Flow/Star_00.wav	Interface glass (en uzun): perde yıldızda kod
+CrystalTick	1.00	0.960	1.040	2	0	0.030	200	Ui	Flow/CrystalTick_00.wav	Interface tick_004
+CrystalTotal	1.00	0.960	1.040	1	0	0.030	50	Ui	Flow/CrystalTotal_00.wav	Interface confirmation + glass
+Unlock	1.00	0.960	1.040	1	0	0.030	40	Ui	Flow/Unlock_00.wav	Digital powerUp + sentez akor
+BigWave	1.00	0.960	1.040	1	0	0.030	40	Sfx	Flow/BigWave_00.wav	sentez alarm (tek)
+FinalAssault	1.00	0.960	1.040	1	0	0.030	30	Sfx	Flow/FinalAssault_00.wav	sentez alarm (iki)
+DraftOpen	1.00	0.960	1.040	1	0	0.030	60	Ui	Draft/DraftOpen_00.wav,Draft/DraftOpen_01.wav	Casino card-fan
+CardPick	1.00	0.960	1.040	2	0	0.040	70	Ui	Draft/CardPick_00.wav,Draft/CardPick_01.wav,Draft/CardPick_02.wav,Draft/CardPick_03.wav	Casino card-slide (kısa 4)
+CardPlace	1.00	0.960	1.040	2	0	0.030	50	Ui	Draft/CardPlace_00.wav,Draft/CardPlace_01.wav,Draft/CardPlace_02.wav,Draft/CardPlace_03.wav	Casino card-place: 'şak'
+CardMerge	1.00	0.960	1.040	1	0	0.030	40	Ui	Draft/CardMerge_00.wav,Draft/CardMerge_01.wav	Casino card-place + sentez yükselen çanlar
+Invalid	1.00	0.960	1.040	1	0	0.150	60	Ui	Draft/Invalid_00.wav,Draft/Invalid_01.wav	Interface error (en yumuşak 2)
+Undo	1.00	0.960	1.040	1	0	0.030	60	Ui	Draft/Undo_00.wav,Draft/Undo_01.wav,Draft/Undo_02.wav	Casino card-shove
+Confirm	1.00	0.960	1.040	1	0	0.030	50	Ui	Draft/Confirm_00.wav,Draft/Confirm_01.wav	Interface confirmation
+Skip	1.00	0.960	1.040	1	0	0.030	60	Ui	Draft/Skip_00.wav	Interface minimize
+ShopOpen	1.00	0.960	1.040	1	0	0.030	60	Ui	Draft/ShopOpen_00.wav,Draft/ShopOpen_01.wav	Sci-fi doorOpen (hava kilidi)
+Buy	1.00	0.960	1.040	2	0	0.030	50	Ui	Draft/Buy_00.wav,Draft/Buy_01.wav,Draft/Buy_02.wav	Casino chips-stack + Interface confirmation: dükkanda alım
+NotEnough	1.00	0.960	1.040	1	0	0.200	60	Ui	Draft/NotEnough_00.wav,Draft/NotEnough_01.wav	Interface error
+Coin	1.00	0.960	1.040	3	0	0.030	200	Sfx	Draft/Coin_00.wav,Draft/Coin_01.wav,Draft/Coin_02.wav	Casino chip-lay / chips-collide: scrap kazanma
+UiClick	1.00	0.960	1.040	2	0	0.040	40	Ui	UI/UiClick_00.wav,UI/UiClick_01.wav,UI/UiClick_02.wav	UI Audio click
+UiBack	1.00	0.960	1.040	1	0	0.050	40	Ui	UI/UiBack_00.wav,UI/UiBack_01.wav	Interface back
+UiTab	1.00	0.960	1.040	1	0	0.050	40	Ui	UI/UiTab_00.wav,UI/UiTab_01.wav,UI/UiTab_02.wav	UI Audio switch (kısa)
+UiOpen	1.00	0.960	1.040	1	0	0.100	80	Ui	UI/UiOpen_00.wav	Interface maximize (çok kısık)
+UiClose	1.00	0.960	1.040	1	0	0.100	80	Ui	UI/UiClose_00.wav	Interface minimize (çok kısık)
+MarketBuy	1.00	0.960	1.040	1	0	0.030	40	Ui	UI/MarketBuy_00.wav,UI/MarketBuy_01.wav	Interface confirmation + glass (kristal)
+Locked	1.00	0.960	1.040	1	0	0.200	60	Ui	UI/Locked_00.wav	Interface error
+HangarBuy	1.00	0.960	1.040	1	0	0.030	40	Ui	UI/HangarBuy_00.wav	Digital phaserUp + Interface confirmation (Flux)
+Equip	1.00	0.960	1.040	1	0	0.030	50	Ui	UI/Equip_00.wav	Casino card-place + metal tık
+DailyClaim	1.00	0.960	1.040	1	0	0.030	40	Ui	UI/DailyClaim_00.wav	Interface confirmation + glass + chips
+ChestOpen	1.00	0.960	1.040	1	0	0.030	40	Ui	UI/ChestOpen_00.wav	Sci-fi doorOpen + Digital powerUp
+Select	1.00	0.960	1.040	1	0	0.050	50	Ui	UI/Select_00.wav,UI/Select_01.wav,UI/Select_02.wav	Interface select (kısa)
+Callout	1.00	0.960	1.040	1	0	0.300	90	Ui	UI/Callout_00.wav	Interface pluck
+EruptionWarn	1.00	0.960	1.040	2	0	0.030	90	Sfx	Faces/EruptionWarn_00.wav,Faces/EruptionWarn_01.wav	38 (Eruption'ın kızarması, 0.8 sn): lav kabarcıkları + yükselen sentez gürleme −4 dB + yer çatırtısı −6 dB
+LevitateHover	1.00	0.960	1.040	2	0	0.060	190	Sfx	Faces/LevitateHover_00.wav,Faces/LevitateHover_01.wav,Faces/LevitateHover_02.wav	38 (havadaki her düşman, kısık): yükselen titreşimli ton + hava süpürmesi + forceField (perde ×1.8)
+LevitateLand	1.00	0.960	1.040	3	0	0.040	160	Sfx	Faces/LevitateLand_00.wav,Faces/LevitateLand_01.wav,Faces/LevitateLand_02.wav	38 (Levitate'te iniş): toz pufu + doyurulmuş sentez gümleme −3 dB + Impact impactSoft_medium (2.2 kHz) −6 dB
+GlacierArea	1.00	0.960	1.040	1	0	0.300	150	Sfx	Faces/GlacierArea_00.wav,Faces/GlacierArea_01.wav	38 (Glacier yaması kurulunca): soğuk hava (süzülen gürültü) + buz çınlamaları + hafif çatırtı
+GaleArea	1.00	0.960	1.040	1	0	0.300	150	Sfx	Faces/GaleArea_00.wav,Faces/GaleArea_01.wav	38 (Gale koridoru açılınca): esen rüzgâr (süzülen gürültü, esinti) + hafif ıslık
+StormThunder	1.00	0.960	1.040	2	0	0.400	170	Sfx	Env/StormThunder_00.wav,Env/StormThunder_01.wav,Env/StormThunder_02.wav	38 (Storm Giant'ın şimşekleri): uzak gök gürültüsü: sentez yuvarlanan gürleme (doyurulmuş) + orta bant 180–800 Hz −6 dB + çatırtı −8 dB + lowFrequency_explosion (×0.75) −5 dB

@@ -1,0 +1,1001 @@
+# DiceSiege — Portekizce (Brezilya) tablo (71, 1.2 madde 4). Satır: İngilizce<TAB>PT_BR; \n = satır sonu.
+# Bu dosya Tools/Localization/tr_pt_br.txt'den üretilir (build_lang.py); elle düzenlenirse kaynak da güncellenmeli.
+# Tabloda olmayan anahtar İngilizce görünür.
+
+# Ayarlar (33)
+SETTINGS	AJUSTES
+MUSIC	MÚSICA
+EFFECTS	EFEITOS
+VIBRATION	VIBRAÇÃO
+LANGUAGE	IDIOMA
+SHOW TIPS AGAIN	MOSTRAR DICAS DE NOVO
+PRIVACY POLICY	POLÍTICA DE PRIVACIDADE
+CLOSE	FECHAR
+ON	SIM
+OFF	NÃO
+Tips will show again.	As dicas vão aparecer de novo.
+Version {0}	Versão {0}
+Sounds: Kenney (CC0) · Font: Chakra Petch (OFL)	Sons: Kenney (CC0) · Fonte: Chakra Petch (OFL)
+{0}%	{0}%
+
+# Duraklatma
+PAUSED	PAUSADO
+RESUME	CONTINUAR
+RESTART	REINICIAR
+LEVEL {0}	NÍVEL {0}
+
+# Yüz ve eşya açıklamaları
+No effect\nImpact damage only	Sem efeito\nSó dano de impacto
+Next thrown dice ×{0}\nImpact and face, stacks	Próximo dado lançado ×{0}\nImpacto e face, acumula
+{0} damage after {1} s\n{2} m, hits flyers	{0} de dano após {1} s\n{2} m, atinge voadores
+Hits {0} times, {1} each\nJumps to nearest, hits flyers	Atinge {0} vezes, {1} cada\nPula para o mais próximo, atinge voadores
+Vent erupts after {0} s, {1} m\n{2} damage + burn, pushes back\nLaunches nearby dice	Fenda entra em erupção após {0} s, {1} m\n{2} de dano + queimadura, empurra\nLança dados próximos
+{0} damage, {1} m\n+{2}% vs frozen	{0} de dano, {1} m\n+{2}% contra congelados
+Freeze {0} s, {1} m\n{2} damage	Congela {0} s, {1} m\n{2} de dano
+Freeze {0} s, {1} m\n{2} damage, not flyers	Congela {0} s, {1} m\n{2} de dano, não voadores
+Gale lane for {0} s, {1} x {2} m\nEnemies in it are blown back\n{3} damage	Faixa de vento por {0} s, {1} x {2} m\nEmpurra os inimigos nela\n{3} de dano
+Ice patch for {0} s, {1} m\nEnemies on it {2}% slower\n{3} damage	Gelo por {0} s, {1} m\nInimigos nele {2}% mais lentos\n{3} de dano
++{0} scrap per enemy hit\n{1} damage, {2} m	+{0} de sucata por inimigo atingido\n{1} de dano, {2} m
+Lifts enemies for {0} s, {1} m\nThey can't move\n{2} damage on landing	Levanta inimigos por {0} s, {1} m\nEles não podem se mover\n{2} de dano na queda
+{0} damage/s for {1} s\n{2} m cloud	{0} de dano/s por {1} s\nNuvem de {2} m
+{0} damage/s for {1} s\n{2} m cloud, not flyers	{0} de dano/s por {1} s\nNuvem de {2} m, não voadores
++{0} core shield\nBlocks damage, fades in a few seconds	+{0} de escudo do núcleo\nBloqueia dano, some em poucos segundos
+{0} damage, {1} m\nPushes back {2} m	{0} de dano, {1} m\nEmpurra {2} m
+{0} shots × {1} in {2} s\nDie stays, hits flyers	{0} tiros × {1} em {2} s\nO dado fica, atinge voadores
+Splits into {0} mini dice\nEach: random face of this dice, {1}% power	Divide-se em {0} minidados\nCada um: face aleatória deste dado, {1}% de poder
+Pulls enemies in\n{0} m, {1} s, dice stays	Puxa inimigos\n{0} m, {1} s, o dado fica
+Pulls ground enemies in\n{0} m, {1} s, dice stays	Puxa inimigos terrestres\n{0} m, {1} s, o dado fica
+Blank result:\n{0} damage, {1} m	Resultado vazio:\n{0} de dano, {1} m
+{0}% chance:\nresult triggers twice	{0}% de chance:\no resultado ativa duas vezes
+Picks up buffs\nfrom +{0} m further	Pega bônus\nde +{0} m mais longe
+Steady throws\n+{0}% reach	Lançamentos firmes\n+{0}% de alcance
+Impact damage x{0}\nKnockback +{1}%	Dano de impacto x{0}\nRepulsão +{1}%
+
+# Draft
+Upgrade	Melhoria
+Repair	Reparo
+NEW DICE	NOVO DADO
+SHOP	LOJA
+HUGE WAVE CLEARED  ·  BIG REWARD	ONDA GIGANTE VENCIDA  ·  GRANDE PRÊMIO
+WAVE {0} CLEARED	ONDA {0} VENCIDA
+Pick a face for dice {0}	Face para o dado {0}
+Place your card	Coloque sua carta
+Pick a card	Escolha uma carta
+FACE	FACE
+UPGRADE	MELHORIA
+ITEM	ITEM
+REPAIR	REPARO
++{0} level to a face\nUp to level III	+{0} nível em uma face\nAté o nível III
++{0} core HP	+{0} PV do núcleo
+Tap a card first	Toque em uma carta primeiro
+Upgrade goes on a face	Melhoria vai em uma face
+Faces go on a dice face	Faces vão em uma face do dado
+{0} is already max level	{0} já está no nível máximo
+Blank can't be upgraded	A face vazia não pode ser melhorada
+Dice {0} already has {1}	O dado {0} já tem {1}
+Both item slots are full. Drop on an item to replace it.	Os dois espaços de item estão cheios. Solte sobre um item para substituí-lo.
+PLACED	COLOCADO
+ON DICE x{0}	NO DADO x{0}
+NEW	NOVO
+CORE {0:0}/{1:0}	NÚCLEO {0:0}/{1:0}
+Drop Upgrade on a face. Amber = can level up.	Solte a Melhoria em uma face. Âmbar = pode subir de nível.
+Tap a face to upgrade. Amber = can level up.	Toque em uma face para melhorar. Âmbar = pode subir de nível.
+Drop {0} on a dice. Both slots full? Pick an item to replace.	Solte {0} em um dado. Espaços cheios? Escolha um item para substituir.
+Tap a dice for {0}. Both slots full? Pick an item to replace.	Toque em um dado para {0}. Espaços cheios? Escolha um item para substituir.
+Drop {0} on a face. Amber = level up.	Solte {0} em uma face. Âmbar = sobe de nível.
+Tap a face for {0}. Amber = level up.	Toque em uma face para {0}. Âmbar = sobe de nível.
+{0} levels up to {1} on dice {2}.	{0} sobe para {1} no dado {2}.
+empty	vazia
+{0} replaces {1} on dice {2}.	{0} substitui {1} no dado {2}.
+{0} goes on dice {1}.	{0} vai no dado {1}.
+Core heals {0:0} HP, to {1:0}/{2:0}.	O núcleo recupera {0:0} PV, até {1:0}/{2:0}.
+Drag a card onto dice {0}, or tap a card, then a face.	Arraste uma carta até o dado {0}, ou toque na carta e depois em uma face.
+Drag the card onto a dice, or tap it, then a face.	Arraste a carta até um dado, ou toque nela e depois em uma face.
+Drag a card onto a dice, or tap a card, then a target.	Arraste uma carta até um dado, ou toque na carta e depois em um alvo.
+
+# Koşu sonu, devam, hazırlık
+Crystals: {0}	Cristais: {0}
+CORE LOST	NÚCLEO PERDIDO
+{0} CLEARED	{0} CONCLUÍDO
+LEVEL {0} CLEARED	NÍVEL {0} CONCLUÍDO
+VICTORY	VITÓRIA
+{0} CLEARED!	{0} CONCLUÍDO!
+NEW BEST!	NOVO RECORDE!
++{0} DICE! {1} DICE IN HAND	+{0} DADO! {1} DADOS NA MÃO
+NEW FACE: {0}	NOVA FACE: {0}
+NEW ITEM: {0}	NOVO ITEM: {0}
+SUPPLY DROP UNLOCKED	SUPRIMENTOS LIBERADOS
+{0} MASTERED!	{0} DOMINADO!
++{0} FLUX  ·  HANGAR UNLOCKED	+{0} FLUX  ·  HANGAR LIBERADO
+HANGAR UNLOCKED	HANGAR LIBERADO
+DAILY UNLOCKED	DIÁRIO LIBERADO
+{0} UNLOCKED!	{0} LIBERADO!
+LEVEL {0} UNLOCKED	NÍVEL {0} LIBERADO
+{0} UNLOCKED	{0} LIBERADO
+All {0} waves	Todas as {0} ondas
+Wave {0}/{1}	Onda {0}/{1}
+3 stars: finish with {0}%+ core health	3 estrelas: termine com {0}%+ de vida do núcleo
+MARKET	MERCADO
+NEXT LEVEL	PRÓXIMO NÍVEL
+Waves reached ({0})	Ondas alcançadas ({0})
+Victory	Vitória
+First clear	Primeira vitória
+New star	Nova estrela
+New stars ({0})	Novas estrelas ({0})
+Hazard first clear	Primeira vitória no Perigo
+{0} first clear	Primeira vitória: {0}
+Upgrades +{0}%	Melhorias +{0}%
+LEVEL {0}  ·  WAVE {1}/{2}	NÍVEL {0}  ·  ONDA {1}/{2}
+LEVEL {0}  ·  WAVE {1}	NÍVEL {0}  ·  ONDA {1}
+You have {0} Flux	Você tem {0} Flux
+BOSS INCOMING	CHEFE CHEGANDO
+FINAL ASSAULT	ATAQUE FINAL
+HUGE WAVE	ONDA GIGANTE
+WAVE {0}	ONDA {0}
+HUGE WAVE CLEARED	ONDA GIGANTE VENCIDA
++{0} FLUX	+{0} FLUX
+
+# Ana ekran, Hangar, Market düğümleri
+QUIT GAME?	SAIR DO JOGO?
+Your progress is saved.	Seu progresso está salvo.
+KEEP PLAYING	CONTINUAR JOGANDO
+QUIT	SAIR
+OPEN CHEST	ABRIR BAÚ
+PLANET {0}	PLANETA {0}
+COMING SOON	EM BREVE
+SOON	EM BREVE
+PLANET {0}  ·  MASTERED	PLANETA {0}  ·  DOMINADO
+NO PLANET RULE	SEM REGRA DE PLANETA
+Defeat the {0} boss to unlock	Derrote o chefe de {0} para liberar
+Defeat the previous planet boss to unlock	Derrote o chefe do planeta anterior para liberar
+LOCKED	TRAVADO
+OPEN CHEST  +{0}  +{1} FLUX	ABRIR BAÚ  +{0}  +{1} FLUX
+OPEN CHEST  +{0}	ABRIR BAÚ  +{0}
+Next chest at {0} stars	Próximo baú com {0} estrelas
+All chests opened	Todos os baús abertos
+<b>New: {0}</b>	<b>Novo: {0}</b>
+FIRST CLEAR  +{0} FLUX  ·  BOSS +{1}	PRIMEIRA VITÓRIA  +{0} FLUX  ·  CHEFE +{1}
+NORMAL	NORMAL
+ELITE	ELITE
+BOSS	CHEFE
+HANGAR	HANGAR
+PLANETS	PLANETAS
+Defeat {0}'s boss to get dice {1}	Derrote o chefe de {0} para ganhar o dado {1}
+Dice {0} is not in your hand yet	O dado {0} ainda não está na sua mão
+Clear LEVEL {0} to unlock {1}	Conclua o NÍVEL {0} para liberar {1}
+{0} is locked	{0} está bloqueado
+Not enough Flux	Flux insuficiente
+EMPTY	VAZIO
+DICE {0}  ·  {1}	DADO {0}  ·  {1}
+DICE {0}  ·  EMPTY SLOT	DADO {0}  ·  ESPAÇO VAZIO
+Starts on the dice at level 1.	Começa no dado no nível 1.
+Pick a face below. It replaces a Blank on dice {0} at the start of every level.	Escolha uma face abaixo. Ela substitui uma face vazia do dado {0} no início de cada nível.
+You have {0} Flux. A face is bought once and fits one dice at a time.	Você tem {0} Flux. Uma face é comprada uma vez e fica em um dado por vez.
+ON {0}	EM {0}
+LV {0}	NV {0}
+EQUIPPED	EQUIPADO
+EQUIP	EQUIPAR
+Enemies +{0}%	Inimigos +{0}%
+Enemy HP +{0}%	PV dos inimigos +{0}%
++{0} HP after each wave	+{0} PV após cada onda
+Start with {0} shield	Começa com {0} de escudo
+Dice return {0}% faster	Dados voltam {0}% mais rápido
++{0} impact damage	+{0} de dano de impacto
++{0} dice in hand	+{0} dado na mão
++{0}% scrap	+{0}% de sucata
++{0} draft card	+{0} carta na escolha
+{0} free shop face card per run	{0} carta de face grátis na loja por partida
++{0}% crystals	+{0}% de cristais
+Steady throws +{0}% reach	Lançamentos firmes +{0}% de alcance
+Returns {0}% faster	Volta {0}% mais rápido
++{0}% face power	+{0}% de poder das faces
+Steady reach +{0} m	Alcance firme +{0} m
+Start runs with {0} scrap	Começa a partida com {0} de sucata
+
+# Market, Daily, Supply Drop
+DICE	DADOS
+CORE	NÚCLEO
+BACK	VOLTAR
+Defeat {0}'s boss	Derrote o chefe de {0}
+Not enough crystals	Cristais insuficientes
+{0} to unlock tier {1}	{0} para liberar o estágio {1}
+Highest tier reached	Estágio máximo alcançado
+Needs {0} first	Precisa de {0} antes
+another upgrade	outra melhoria
+TIER {0} / {1}	ESTÁGIO {0} / {1}
+Next tier: {0}	Próximo estágio: {0}
+All tiers open	Todos os estágios abertos
+DIE	DADO
+Each dice has its own upgrades. Pick a dice above.	Cada dado tem suas melhorias. Escolha um dado acima.
+Upgrades are permanent. Each boss opens a new tier.	Melhorias são permanentes. Cada chefe abre um novo estágio.
+{0}\nNext: {1}	{0}\nPróximo: {1}
+MAX	MÁX
+TIER {0}	ESTÁGIO {0}
+DAY {0}	DIA {0}
+Day {0}: {1}	Dia {0}: {1}
+All tasks done: {0}	Todas as tarefas feitas: {0}
+Daily Chest: {0}	Baú diário: {0}
++{0} crystals, +{1} Flux	+{0} cristais, +{1} Flux
++{0} crystals	+{0} cristais
++{0} Flux	+{0} Flux
+CLAIM	PEGAR
+DONE	FEITO
+GO	IR
+Complete all {0} tasks	Complete as {0} tarefas
+DAILY CHEST	BAÚ DIÁRIO
+CHEST OPENED	BAÚ ABERTO
+{0} and a face to try on your next level	{0} e uma face para testar no próximo nível
+{0} was on your first level today. Come back tomorrow.	{0} estava no seu primeiro nível de hoje. Volte amanhã.
+Try {0} on your next level!	Teste {0} no próximo nível!
+Come back tomorrow.	Volte amanhã.
+WATCH AD	VER ANÚNCIO
+OPEN	ABRIR
+New day in {0}h {1}m	Novo dia em {0}h {1}min
+New day in {0}m	Novo dia em {0}min
+Play {0} levels	Jogue {0} níveis
+Win {0} levels	Vença {0} níveis
+Defeat {0} enemies	Derrote {0} inimigos
+Earn {0} stars	Ganhe {0} estrelas
+Win a level with 3 stars	Vença um nível com 3 estrelas
+Clear {0} waves	Vença {0} ondas
+Buy {0} Market upgrade	Compre {0} melhoria no Mercado
+Not enough scrap	Sucata insuficiente
+Core is at full health	O núcleo está com vida cheia
+Tap a price to buy. Prices rise with each purchase.	Toque em um preço para comprar. Os preços sobem a cada compra.
+FULL	CHEIO
+FREE	GRÁTIS
+Face	Face
++{0}%	+{0}%
+Dice power	Poder dos dados
+NOW +{0}%	AGORA +{0}%
+THIS RUN	NESTA PARTIDA
++{0}% damage\nImpact and faces	+{0}% de dano\nImpacto e faces
+
+# Supply Drop
+POWER	PODER
+
+# HUD
+BOSS: {0}	CHEFE: {0}
+NEW ENEMY: {0}	NOVO INIMIGO: {0}
+Wave 1 in {0}	Onda 1 em {0}
+BOSS!	CHEFE!
+HUGE WAVE!	ONDA GIGANTE!
+Level {0}	Nível {0}
+{0}  ·  Boss	{0}  ·  Chefe
+{0}  ·  Final Assault	{0}  ·  Ataque Final
+{0}  ·  Wave {1}/{2}	{0}  ·  Onda {1}/{2}
+GET READY	PREPARE-SE
+BOSS INCOMING in {0}	CHEFE CHEGANDO EM {0}
+FINAL ASSAULT in {0}	ATAQUE FINAL EM {0}
+HUGE WAVE INCOMING in {0}	ONDA GIGANTE EM {0}
+Next wave in {0}	Próxima onda em {0}
+SHELL	CASCO
+DICE {0} SWALLOWED	DADO {0} ENGOLIDO
+DICE {0} STOLEN	DADO {0} ROUBADO
+{0} s	{0} s
+
+# İlk açılış işaretleri
+STEADY  ·  THIS FACE	FIRME  ·  ESTA FACE
+WILD  ·  RANDOM FACE	SELVAGEM  ·  FACE ALEATÓRIA
+ROLL THROUGH IT	ROLE POR CIMA
+MATCH = LEVEL UP	IGUAIS = SOBE DE NÍVEL
+FILL A BLANK FACE	PREENCHA UMA FACE VAZIA
+PLAY LEVEL {0}	JOGAR NÍVEL {0}
+NEW: HAZARD	NOVO: PERIGO
+DRAG TO ITEM SLOT	ARRASTE PARA O ESPAÇO DE ITEM
+KILLS EARN SCRAP	ABATES DÃO SUCATA
+SECOND CHANCE	SEGUNDA CHANCE
+
+# UXML sabit metinleri
+PLANET 1	PLANETA 1
+LAUNCH	LANÇAR
+CORE DOWN	NÚCLEO CAIU
+Keep going from this wave: core back to 50%, enemies at the wall cleared.	Continue desta onda: núcleo volta a 50%, inimigos no muro eliminados.
+CONTINUE	CONTINUAR
+GIVE UP	DESISTIR
+DAILY	DIÁRIO
+LOGIN CALENDAR	CALENDÁRIO DE LOGIN
+TODAY'S TASKS	TAREFAS DE HOJE
+UNDO	DESFAZER
+SKIP	PULAR
+CANCEL	CANCELAR
+START HIGHER, THROW FARTHER	COMECE MAIS ALTO, JOGUE MAIS LONGE
+PERMANENT FACES	FACES PERMANENTES
+One face per dice	Uma face por dado
+EMPTY SLOT	ESPAÇO VAZIO
+REMOVE	REMOVER
+START	INICIAR
+SUPPLY DROP	SUPRIMENTOS
+Reached	Alcançado
+Kills	Abates
+Best hit	Melhor golpe
+Time	Tempo
+NEXT PLANET	PRÓXIMO PLANETA
+RETRY	REPETIR
+PERMANENT UPGRADES	MELHORIAS PERMANENTES
+WAVE 1 CLEARED	ONDA 1 VENCIDA
+WAVE 2	ONDA 2
+Wave 1 in 3	Onda 1 em 3
+Sector 1	Setor 1
+All 9 waves	Todas as 9 ondas
+
+# Kurallar (Hazard, gezegen, seviye)
+Cracked Core: Core starts at 75%	Núcleo Rachado: o núcleo começa com 75%
+Only 2 cards in drafts	Só 2 cartas na escolha
+Elites ×2	Elites ×2
+Enemies have 30% more HP	Inimigos têm 30% mais PV
+Enemies move 20% faster	Inimigos 20% mais rápidos
+Last Stand: Final Assault ×2	Última Resistência: Ataque Final ×2
+Lean Haul: Scrap -25%	Coleta Magra: sucata -25%
+Armored: Impact damage -30%	Blindados: dano de impacto -30%
+No buffs	Sem bônus
+Rushed: 5 s between waves	Pressa: 5 s entre ondas
+Heavy Dice: Dice return 30% slower	Dados Pesados: dados voltam 30% mais devagar
+Shop prices +25%	Preços da loja +25%
+Shaky Hands: Shorter Steady reach	Mãos Trêmulas: alcance firme menor
+Low gravity: dice fly longer and further	Baixa gravidade: os dados voam mais tempo e mais longe
+Ice: dice slide further	Gelo: os dados deslizam mais
+Wind lanes: dice drift with the wind	Faixas de vento: os dados são levados pelo vento
+Lava vents: eruptions burn enemies and launch dice	Fendas de lava: erupções queimam inimigos e lançam dados
+
+# Tek seferlik işaretler (varlıklar)
+LOW GRAVITY: THROW SOFTER	BAIXA GRAVIDADE: JOGUE MAIS FRACO
+ICE: DICE SLIDE FURTHER	GELO: OS DADOS DESLIZAM MAIS
+WIND PUSHES FLYING DICE	O VENTO EMPURRA DADOS NO AR
+VENTS LAUNCH YOUR DICE	FENDAS LANÇAM SEUS DADOS
+BOSS: THROW ONTO IT	CHEFE: JOGUE EM CIMA DELE
+BOSS: USE AREA FACES	CHEFE: USE FACES DE ÁREA
+BREAK ITS SHIELD	QUEBRE O ESCUDO DELE
+HIT IT FIRST	ACERTE-O PRIMEIRO
+RESISTS FREEZE	RESISTE A CONGELAMENTO
+ROLL LOW AT IT	ROLE BAIXO NELE
+EXPLODES AT THE BARRIER	EXPLODE NA BARREIRA
+VENTS DON'T BURN IT	FENDAS NÃO O QUEIMAM
+BREAK IT FIRST	QUEBRE-O PRIMEIRO
+LEAD YOUR THROW	JOGUE À FRENTE DELE
+SPLITS WHEN KILLED	SE DIVIDE AO MORRER
+THROW ONTO IT	JOGUE EM CIMA DELE
+HIT IT OUTSIDE WIND	ACERTE-O FORA DO VENTO
+
+# Seviye adları ve tanıtımları (varlıklar)
+Low Gravity	Baixa Gravidade
+Prisms	Prismas
+Crystal Elites	Elite de Cristal
+Narrow	Estreito
+Crystal Field	Campo de Cristal
+Boss	Chefe
+Thin Ice	Gelo Fino
+Ice Walls	Paredes de Gelo
+Frozen Elites	Elite Congelada
+Glide	Deslize
+Frostbitten	Congelados
+Whiteout	Nevasca
+Training	Treino
+Raider Rush	Investida Saqueadora
+Tank Wall	Muralha de Tanques
+Elite Hunt	Caça à Elite
+Ricochet	Ricochete
+Air Raid	Ataque Aéreo
+Siege	Cerco
+Breeze	Brisa
+Crosswinds	Ventos Cruzados
+Storm Elites	Elite da Tempestade
+Tailwind	Vento a Favor
+Tempest	Tormenta
+Hot Ground	Chão Quente
+Rift	Fenda
+Molten Elites	Elite Ígnea
+Basalt	Basalto
+Caldera	Caldeira
+Low gravity: dice fly longer and further, enemies get knocked further. Throw softer.	Baixa gravidade: os dados voam mais tempo e mais longe, e os inimigos são lançados mais longe. Jogue mais fraco.
+Wardens shield the enemies around them. Break them first.	Guardiões protegem com escudo os inimigos ao redor. Quebre-os primeiro.
+Crystal prisms bounce your dice hard. Bank your throws off them.	Prismas de cristal rebatem seus dados com força. Use-os para tabelas.
+Every big wave brings twice the elites.	Toda onda gigante traz o dobro de elites.
+A narrow lane between crystal walls. Bounce your dice along it.	Um corredor estreito entre paredes de cristal. Rebata seus dados por ele.
+Crystal Infantry carry their own shield. Break it, then the soldier.	Soldados de Cristal têm escudo próprio. Quebre o escudo, depois o soldado.
+Everything at once, in a field of crystals.	Tudo de uma vez, num campo de cristais.
+The crystal siege engine floats over the rock. Bring it down.	A máquina de cerco de cristal flutua sobre a rocha. Derrube-a.
+Ice makes dice slide further. Throw softer on ice.	No gelo os dados deslizam mais. Jogue mais fraco no gelo.
+Armored bugs split into shards when they die. Hit them with area damage.	Insetos blindados se partem em estilhaços ao morrer. Use dano em área.
+Ice blocks line the edges. Bank your dice off them.	Blocos de gelo cercam as bordas. Faça tabelas com seus dados.
+A narrow lane of ice. Slide your dice into the swarm.	Um corredor estreito de gelo. Deslize seus dados até o enxame.
+Frost Infantry shrug off freezing.	Soldados Gélidos não ligam para congelamento.
+Everything at once, on the iciest ground.	Tudo de uma vez, no gelo mais liso.
+The frozen siege engine guards the moon. Bring it down.	A máquina de cerco congelada guarda a lua. Derrube-a.
+Throw your dice at the swarm. Fill blank faces and merge matching ones.	Jogue seus dados no enxame. Preencha faces vazias e junte as iguais.
+Raiders zigzag fast. Lead your throws.	Saqueadores correm em zigue-zague. Jogue à frente deles.
+Shield Tanks block shots from the front. Throw dice onto them.	Tanques-Escudo bloqueiam tiros de frente. Jogue os dados em cima deles.
+Bounce blocks narrow the lane. Bank your throws off them.	Blocos de rebote estreitam o corredor. Faça tabelas neles.
+Flying Couriers stop and shoot from range. Take them down first.	Mensageiros Voadores param e atiram de longe. Derrube-os primeiro.
+Everything attacks at once.	Todos atacam de uma vez.
+The swarm's siege engine is here. Bring it down.	A máquina de cerco do enxame chegou. Derrube-a.
+Wind lanes push dice in the air. Watch the arrows, or roll low with Steady throws.	Faixas de vento empurram dados no ar. Siga as setas ou role baixo com lançamentos firmes.
+Gale Walkers blow flying dice away. Roll low, or hit them with area faces.	Andarilhos do Vento sopram os dados no ar. Role baixo ou use faces de área.
+Two wind lanes blow in opposite directions. Curve your dice into the swarm.	Duas faixas de vento sopram em direções opostas. Curve seus dados até o enxame.
+A tailwind down the middle carries your dice far. Throw softer in it.	Um vento a favor no meio leva seus dados longe. Jogue mais fraco nele.
+Storm Couriers ride the wind. Catch them outside the wind lanes.	Mensageiros da Tempestade voam com o vento. Pegue-os fora das faixas de vento.
+Everything at once. The middle lane gusts: wait for the calm.	Tudo de uma vez. A faixa do meio dá rajadas: espere a calmaria.
+The storm siege engine rides the gale. Bring it down.	A máquina de cerco da tempestade vem no vendaval. Derrube-a.
+Lava vents erupt in turns. Erupting vents burn enemies and launch your dice.	Fendas de lava entram em erupção em turnos. Erupções queimam inimigos e lançam seus dados.
+Fast fireproof hounds. Kill them before they reach the barrier: they explode.	Cães rápidos e à prova de fogo. Mate-os antes da barreira: lá eles explodem.
+A line of vents splits the field. Hold the swarm on it.	Uma linha de fendas divide o campo. Segure o enxame em cima dela.
+Basalt columns line the edges. Bank your dice off them.	Colunas de basalto cercam as bordas. Faça tabelas com seus dados.
+Molten Raiders walk through the vents unharmed.	Saqueadores Ígneos atravessam as fendas sem dano.
+Everything at once, in the hottest crater.	Tudo de uma vez, na cratera mais quente.
+The molten siege engine rises from the crater. Bring it down.	A máquina de cerco ígnea sobe da cratera. Derrube-a.
+
+# Market yükseltme adları (varlıklar)
+Core HP	PV do Núcleo
+Crystal Finder	Caçador de Cristais
+Impact	Impacto
+Power	Poder
+Recharge	Recarga
+Steady	Firmeza
+Fourth Card	Quarta Carta
+Free Face Card	Face Grátis
+Scavenger	Catador
+Head Start	Largada
+Start Shield	Escudo Inicial
+Wave Repair	Reparo por Onda
+
+# Daily görevleri (varlık)
+
+# Özel isimler (48 · 15: Türkçede her şey Türkçe; 33'ün K7'si geri alındı)
+Home Moon	Lua Natal
+HOME MOON	LUA NATAL
+Frost Moon	Lua Gélida
+Volcanic World	Mundo Vulcânico
+Crystal Rock	Rocha de Cristal
+Storm Giant	Gigante Tormenta
+Scrap Golem	Golem de Sucata
+Glacier Maw	Bocarra Glacial
+Cinder Colossus	Colosso de Cinzas
+Prism Titan	Titã Prismático
+The Gambler	O Apostador
+Infantry	Soldado
+Elite Infantry	Soldado de Elite
+Raider	Saqueador
+Shield Tank	Tanque-Escudo
+Elite Shield Tank	Tanque-Escudo de Elite
+Flying Courier	Mensageiro Voador
+Frost Infantry	Soldado Gélido
+Shardback	Estilhaçador
+Shard	Estilhaço
+Magma Hound	Cão de Magma
+Molten Raider	Saqueador Ígneo
+Crystal Infantry	Soldado de Cristal
+Prism Warden	Guardião Prismático
+Gale Walker	Andarilho do Vento
+Storm Courier	Mensageiro da Tempestade
+Scrap Crawler	Rastejador de Sucata
+Blank	Vazia
+Plasma Blast	Explosão de Plasma
+Cryo Nova	Crio Nova
+Chain Lightning	Raio em Cadeia
+Shockwave	Onda de Choque
+Fusion Bomb	Bomba de Fusão
+Acid Cloud	Nuvem Ácida
+Shield	Escudo
+Turret	Torreta
+Twin	Gêmeo
+Vortex	Vórtice
+Overcharge	Sobrecarga
+Salvage	Reciclagem
+Glacier	Geleira
+Eruption	Erupção
+Levitate	Levitação
+Gale	Vendaval
+Weighted	Peso
+Steady Grip	Mão Firme
+Magnet	Ímã
+Lucky Echo	Eco da Sorte
+Blank Spark	Faísca Vazia
+SPK	FAÍ
+ECH	ECO
+MAG	ÍMÃ
+STD	FIR
+WGT	PES
+Echo	Eco
+Heavy	Pesado
+Sticky	Grudento
+×2	×2
+×3	×3
+Normal	Normal
+Hazard	Perigo
+Shardbacks	Estilhaçadores
+Magma Hounds	Cães de Magma
+Molten Raiders	Saqueadores Ígneos
+Prism Wardens	Guardiões Prismáticos
+Gale Walkers	Andarilhos do Vento
+Storm Couriers	Mensageiros da Tempestade
+
+# Tutorial (50)
+COMMAND	COMANDO
+DONE!	FEITO!
+NEXT	PRÓXIMO
+DEFEND!	DEFENDA!
+The Core	O Núcleo
+The dice	Os dados
+Our last outpost. The swarm is at the gate.	Nosso último posto avançado. O enxame está no portão.
+The heart of our base. If the Core falls, the base falls.	O coração da nossa base. Se o Núcleo cair, a base cai.
+Our only weapon. Throw them, crush the swarm, power up their faces.	Nossa única arma. Jogue-os, esmague o enxame, fortaleça suas faces.
+THE CORE	O NÚCLEO
+YOUR DICE	SEUS DADOS
+The swarm reached {0}. Hold the line!	O enxame chegou a {0}. Segure a linha!
+MISSION {0}/{1}	MISSÃO {0}/{1}
+MISSION	MISSÃO
+Short pull: STEADY throw	Puxada curta: lançamento FIRME
+Long pull: WILD throw	Puxada longa: lançamento SELVAGEM
+Start higher, throw far	Comece mais alto, jogue longe
+Put a new face on your die	Coloque uma face nova no dado
+Match a face to level it up	Junte faces iguais para subir de nível
+Roll a die over a pad	Role um dado sobre uma plataforma
+Destroy a Shield Tank	Destrua um Tanque-Escudo
+Missions done. Now protect the Core!	Missões cumpridas. Agora proteja o Núcleo!
+THE CORE: KEEP IT ALIVE	O NÚCLEO: MANTENHA-O VIVO
+DIE IS BACK: THROW AGAIN	O DADO VOLTOU: JOGUE DE NOVO
+AT THE BARRIER, THEY HIT THE CORE	NA BARREIRA, ELES ATACAM O NÚCLEO
+×2: DOUBLE POWER THIS THROW	×2: PODER EM DOBRO NESTE LANÇAMENTO
+×3: TRIPLE POWER THIS THROW	×3: PODER TRIPLO NESTE LANÇAMENTO
+STICKY: DIE STOPS WHERE IT LANDS	GRUDENTO: O DADO PARA ONDE CAI
+ECHO: FACE TRIGGERS TWICE	ECO: A FACE ATIVA DUAS VEZES
+HEAVY: HITS HARDER, KNOCKS FARTHER	PESADO: BATE MAIS FORTE, EMPURRA MAIS LONGE
+KILLS EARN SCRAP: SPEND IT HERE	ABATES DÃO SUCATA: GASTE AQUI
+HAZARD: SAME LEVELS, HARDER	PERIGO: MESMOS NÍVEIS, MAIS DIFÍCEIS
+UPGRADE: LEVEL UP ANY FACE	MELHORIA: SOBE O NÍVEL DE QUALQUER FACE
+REPAIR: HEALS THE CORE	REPARO: CURA O NÚCLEO
+II, III: A STRONGER FACE	II, III: UMA FACE MAIS FORTE
+SKIP: NO CARD THIS TIME	PULAR: SEM CARTA DESTA VEZ
+CRYSTALS BUY PERMANENT POWER	CRISTAIS COMPRAM PODER PERMANENTE
+FLUX BUYS PERMANENT FACES	FLUX COMPRA FACES PERMANENTES
+COME DAILY, GET REWARDS	VOLTE TODO DIA E GANHE PRÊMIOS
+COLLECT STARS, OPEN CHESTS	JUNTE ESTRELAS, ABRA BAÚS
+PICK A PLANET, BEAT YOUR RECORD	ESCOLHA UM PLANETA, BATA SEU RECORDE
+CRYSTALS: PERMANENT UPGRADES IN THE MARKET	CRISTAIS: MELHORIAS PERMANENTES NO MERCADO
+FLUX: PERMANENT FACES IN THE HANGAR, CONTINUE	FLUX: FACES PERMANENTES NO HANGAR, CONTINUAR
+FLUX: CONTINUE · PERMANENT FACES IN THE HANGAR AFTER THE FIRST BOSS	FLUX: CONTINUAR · FACES PERMANENTES NO HANGAR APÓS O PRIMEIRO CHEFE
+SCRAP: EARNED BY KILLS, SPENT THIS RUN	SUCATA: GANHA COM ABATES, GASTA NESTA PARTIDA
+COMMAND · {0}	COMANDO · {0}
+COMMAND · Well done. The base stands.	COMANDO · Muito bem. A base está de pé.
+Stop them before the barrier. Get stronger in the Market.	Pare-os antes da barreira. Fique mais forte no Mercado.
+{0} broke through: throw onto it and keep hitting.	{0} rompeu a linha: jogue em cima dele e continue batendo.
+{0} is fast: throw ahead of it.	{0} é rápido: jogue à frente dele.
+{0} blocks from the front: throw onto it.	{0} bloqueia de frente: jogue em cima dele.
+{0} shoots from range: hit it first.	{0} atira de longe: acerte-o primeiro.
+{0} explodes at the barrier: stop it early.	{0} explode na barreira: pare-o cedo.
+{0} splits when killed: finish the pieces.	{0} se divide ao morrer: acabe com os pedaços.
+{0} shields the others: break it first.	{0} protege os outros: quebre-o primeiro.
+{0} has a crystal shield: break it first.	{0} tem escudo de cristal: quebre-o primeiro.
+{0} walks in the wind: roll low at it.	{0} anda no vento: role baixo nele.
+{0} resists freeze: use damage faces.	{0} resiste a congelamento: use faces de dano.
+{0} hits hard: take it down first.	{0} bate forte: derrube-o primeiro.
+{0} reached the barrier: hit the crowd earlier.	{0} chegou à barreira: acerte o grupo mais cedo.
+Empty: fill it with a card.	Vazia: preencha com uma carta.
+Powers up your next throw.	Fortalece seu próximo lançamento.
+A big blast after a short fuse.	Uma grande explosão após um pavio curto.
+Zaps from enemy to enemy.	Dá choque de inimigo em inimigo.
+Opens a vent that blasts the area.	Abre uma fenda que explode a área.
+Blasts enemies where it lands.	Explode os inimigos onde cai.
+Freezes enemies in place.	Congela os inimigos no lugar.
+A wind lane that blows enemies back.	Uma faixa de vento que empurra os inimigos.
+An ice field that slows enemies.	Um campo de gelo que deixa os inimigos lentos.
+Pays for your Supply Drop.	Paga seus Suprimentos.
+Lifts enemies, then slams them down.	Levanta os inimigos e os joga no chão.
+A cloud that hurts over time.	Uma nuvem que causa dano com o tempo.
+Protects the Core for a few seconds.	Protege o Núcleo por alguns segundos.
+Buys time: pushes enemies back.	Ganha tempo: empurra os inimigos.
+Stays and shoots nearby enemies.	Fica e atira nos inimigos próximos.
+Two throws in one.	Dois lançamentos em um.
+Pulls enemies together for your next hit.	Junta os inimigos para o próximo golpe.
+HOW TO PLAY	COMO JOGAR
+THROW	LANÇAR
+Drag back from anywhere on the lower screen and let go. The longer the pull, the farther the die flies.	Puxe para trás de qualquer lugar da parte de baixo da tela e solte. Quanto maior a puxada, mais longe o dado voa.
+STEADY OR WILD	FIRME OU SELVAGEM
+Short pull: STEADY, the top face comes up. Long pull: WILD, it flies farther but the face is random.	Puxada curta: FIRME, sai a face de cima. Puxada longa: SELVAGEM, voa mais longe, mas a face é aleatória.
+FACES AND DRAFT	FACES E ESCOLHA
+After each wave, pick a card and put it on an empty face of a die. That face triggers when it lands on top.	Depois de cada onda, escolha uma carta e coloque-a numa face vazia de um dado. Essa face ativa quando cai virada para cima.
+MERGE	JUNTAR
+Put a face on the same face to level it up. II and III are stronger.	Coloque uma face sobre a mesma face para subir de nível. II e III são mais fortes.
+PADS	PLATAFORMAS
+Roll a die over a pad on the field: ×2 and ×3 power, Sticky stops, Echo repeats, Heavy hits harder.	Role um dado sobre uma plataforma no campo: poder ×2 e ×3, Grudento para, Eco repete, Pesado bate mais forte.
+Enemies that reach the barrier hit the Core. If the Core falls, the run is over. Hit them before they arrive.	Inimigos que chegam à barreira atacam o Núcleo. Se o Núcleo cair, a partida acaba. Acerte-os antes que cheguem.
+CRYSTALS, FLUX, SCRAP	CRISTAIS, FLUX, SUCATA
+Crystals: permanent upgrades in the Market. Flux: permanent faces in the Hangar. Scrap: Supply Drop during a run.	Cristais: melhorias permanentes no Mercado. Flux: faces permanentes no Hangar. Sucata: Suprimentos durante a partida.
+Each planet has a rule: ice, lava vents, low gravity, wind. Stars open chests; beat the boss to unlock Hazard.	Cada planeta tem uma regra: gelo, fendas de lava, baixa gravidade, vento. Estrelas abrem baús; vença o chefe para liberar o Perigo.
+
+# Sonsuz mod (49)
+ENDLESS	INFINITO
+Endless	Infinito
+The waves never end. How long can you hold?	As ondas nunca acabam. Até quando você aguenta?
+The waves never end. No rewards, only records: how far can you go?	As ondas nunca acabam. Sem prêmios, só recordes: até onde você chega?
+BEST: WAVE {0}	MELHOR: ONDA {0}
+{0} KILLS	{0} ABATES
+Best hit {0}  ·  Longest {1}	Melhor golpe {0}  ·  Mais longo {1}
+No record yet	Nenhum recorde ainda
+Reach {0} in the campaign	Chegue a {0} na campanha
+PLAY	JOGAR
+Endless  ·  Wave {0}	Infinito  ·  Onda {0}
+Best {0}	Melhor {0}
+NEW RECORD!	NOVO RECORDE!
+NEW RECORD: WAVE {0}	NOVO RECORDE: ONDA {0}
+NEW RECORD: {0} KILLS	NOVO RECORDE: {0} ABATES
+NEW RECORD: BEST HIT {0}	NOVO RECORDE: MELHOR GOLPE {0}
+NEW RECORD: TIME {0}	NOVO RECORDE: TEMPO {0}
+Wave {0}	Onda {0}
+Leaving ends the run; your record is kept.	Sair encerra a partida; seu recorde fica salvo.
+
+# Hangar anlatımı ve dalga sadeleştirme (51, K10 / K11)
+GOT IT	ENTENDI
+Permanent face	Face permanente
+A face you buy here is on your dice at the start of every level, in place of a blank face.	Uma face comprada aqui fica no seu dado no início de cada nível, no lugar de uma face vazia.
+Flux is rare	Flux é raro
+Flux comes from bosses, star chests, Daily and Market ads. A face costs 120; Continue costs Flux too. Pick a face you will use on many levels.	Flux vem de chefes, baús de estrelas, Diário e anúncios do Mercado. Uma face custa 120; Continuar também custa Flux. Escolha uma face que você vai usar em muitos níveis.
+Swap any time	Troque quando quiser
+You buy a face once. It sits on one die at a time; move it or remove it any time, for free.	Você compra uma face uma vez. Ela fica em um dado por vez; mova ou remova quando quiser, de graça.
+Buy a face in the Hangar with Flux: it starts on a die at every level. Flux is rare; move or remove the face any time, for free.	Compre uma face no Hangar com Flux: ela começa em um dado em todo nível. Flux é raro; mova ou remova a face quando quiser, de graça.
+
+# Yaş ve rıza (46, Adım 4; resmî metinler; 15.10: genel reklam + hukuki sebep)
+Your year of birth	Seu ano de nascimento
+Please enter a valid year.	Digite um ano válido.
+Privacy notice	Aviso de privacidade
+Data controller: Yemre Games\n\nThe game uses the Google AdMob service to display ads. For this purpose, your device's advertising ID, your approximate location derived from your IP address and information about your interactions with ads are collected automatically by Google and processed on servers outside your country in order to display and measure ads and to prevent abuse. Your game progress is stored only on your device.\n\nPersonalized ads are shown only if you have given your explicit consent; personalized ads are not shown to users under the age of 18. If you do not give your explicit consent, ads will continue to be shown in the game; however, these ads are selected on the basis of the content of the game and your approximate location rather than your interests, and your advertising ID is processed solely for the purposes of limiting how often ads are shown, aggregated reporting and preventing abuse.\n\nIf you give your explicit consent, information about how you play the game and crash reports are collected, together with app and device identifiers, through the Google Firebase services (Google Analytics for Firebase and Firebase Crashlytics) in order to improve the game and fix errors, and are processed on servers outside your country. This data is not collected from users under the age of 18 or from users who have not given their explicit consent. When the game starts, it downloads a file containing game settings (such as difficulty values) from our website; apart from the technical connection information required for any internet request (such as your IP address), no identifier is sent with this request.\n\nThe processing of personal data for personalized ads and for game improvement data is based on your explicit consent. The processing of personal data for non-personalized ads is based on our legitimate interest in sustaining the game, which is offered free of charge, through advertising revenue, pursuant to Article 5(2)(f) of the Turkish Personal Data Protection Law No. 6698 (the “Law”).\n\nYou may exercise your rights under applicable data protection law, including Article 11 of the Law, by writing to the e-mail address above. Further details are available in the Privacy Policy.	Controlador dos dados: Yemre Games\n\nO jogo usa o serviço Google AdMob para exibir anúncios. Para isso, o ID de publicidade do seu dispositivo, sua localização aproximada obtida a partir do seu endereço IP e informações sobre suas interações com os anúncios são coletados automaticamente pelo Google e tratados em servidores fora do seu país, para exibir e medir anúncios e evitar abusos. Seu progresso no jogo fica salvo apenas no seu dispositivo.\n\nAnúncios personalizados só são exibidos se você tiver dado seu consentimento explícito; anúncios personalizados não são exibidos para usuários menores de 18 anos. Se você não der seu consentimento explícito, os anúncios continuarão a ser exibidos no jogo; porém, esses anúncios são escolhidos com base no conteúdo do jogo e na sua localização aproximada, e não nos seus interesses, e o seu ID de publicidade é tratado apenas para limitar a frequência dos anúncios, gerar relatórios agregados e evitar abusos.\n\nSe você der seu consentimento explícito, informações sobre como você joga e relatórios de falhas são coletados, junto com identificadores do app e do dispositivo, por meio dos serviços Google Firebase (Google Analytics for Firebase e Firebase Crashlytics), para melhorar o jogo e corrigir erros, e são tratados em servidores fora do seu país. Esses dados não são coletados de usuários menores de 18 anos nem de usuários que não deram consentimento explícito. Ao iniciar, o jogo baixa do nosso site um arquivo com configurações do jogo (como valores de dificuldade); além das informações técnicas de conexão necessárias para qualquer solicitação pela internet (como seu endereço IP), nenhum identificador é enviado com essa solicitação.\n\nO tratamento de dados pessoais para anúncios personalizados e para dados de melhoria do jogo se baseia no seu consentimento explícito. O tratamento de dados pessoais para anúncios não personalizados se baseia no nosso interesse legítimo em manter o jogo, oferecido gratuitamente, por meio da receita de publicidade, nos termos do Artigo 5(2)(f) da Lei turca de Proteção de Dados Pessoais nº 6698 (a “Lei”).\n\nVocê pode exercer seus direitos previstos na legislação de proteção de dados aplicável, incluindo o Artigo 11 da Lei, escrevendo para o e-mail acima. Mais detalhes estão na Política de Privacidade.
+I HAVE READ THIS	LI E ENTENDI
+Personalized ads	Anúncios personalizados
+I CONSENT	EU CONSINTO
+I DO NOT CONSENT	EU NÃO CONSINTO
+PLEASE WAIT…	AGUARDE…
+AD PREFERENCES	PREFERÊNCIAS DE ANÚNCIOS
+Game improvement data	Dados de melhoria do jogo
+
+# Ödüllü reklamlar (46, Adım 5)
+INTERNET REQUIRED	PRECISA DE INTERNET
+LOADING AD…	CARREGANDO ANÚNCIO…
+NO AD RIGHT NOW, TRY AGAIN SOON	SEM ANÚNCIO AGORA, TENTE DE NOVO LOGO
+×2 CRYSTALS  +{0}	×2 CRISTAIS  +{0}
+Ad ×2	Anúncio ×2
+NEW CARDS	NOVAS CARTAS
+WATCH	VER
+Free with an ad  ·  {0}/{1} left today	Grátis com anúncio  ·  restam {0}/{1} hoje
+
+# Menüdeki karartmalı el (50, 15.10)
+DAILY REWARDS UNLOCKED	PRÊMIOS DIÁRIOS LIBERADOS
+
+# Lisanslar (57, Ayarlar)
+LICENSES	LICENÇAS
+
+# Kişiselleştirme (59, Hangar STYLE)
+FACES	FACES
+STYLE	ESTILO
+GOALS	METAS
+DICE SKINS	SKINS DE DADO
+For the selected dice	Para o dado selecionado
+THROW TRAILS	RASTROS DE LANÇAMENTO
+All dice	Todos os dados
+AIM LINE	LINHA DE MIRA
+FACE MASTERY	MAESTRIA DE FACES
+Use a face in runs, then master it with crystals. Looks only.	Use uma face nas partidas e depois domine-a com cristais. Só visual.
+DEFAULT	PADRÃO
+MASTERED	DOMINADO
+{0} is fully mastered	{0} totalmente dominada
+Use {0} {1} more times in runs	Use {0} mais {1} vezes nas partidas
+Master {0} (Hazard III boss)	Domine {0} (chefe do Perigo III)
+Complete {0} Daily Challenges	Complete {0} Desafios Diários
+Achievement reward	Prêmio de conquista
+You have {0} Flux and {1} crystals. Styles change looks only.	Você tem {0} Flux e {1} cristais. Estilos mudam só o visual.
+Ember	Brasa
+Frost	Geada
+Toxic	Tóxico
+Void	Vazio
+Gold	Ouro
+Obsidian	Obsidiana
+Moonstone	Pedra da Lua
+Magma	Magma
+Prism	Prisma
+Challenger	Desafiante
+Champion	Campeão
+Spark	Faísca
+Ion	Íon
+Plasma	Plasma
+Ghost	Fantasma
+Comet	Cometa
+Cyan	Ciano
+Lime	Lima
+Rose	Rosa
+
+# Günlük Meydan Okuma ve başarımlar (59)
+DAILY CHALLENGE	DESAFIO DIÁRIO
+REPLAY	JOGAR DE NOVO
+Done today.	Feito hoje.
+Streak {0} · Best {1}	Sequência {0} · Melhor {1}
+Defeat {0}'s boss to unlock	Derrote o chefe de {0} para liberar
+COMPLETE!	CONCLUÍDO!
+FAILED	FALHOU
+STREAK: {0} DAYS	SEQUÊNCIA: {0} DIAS
+CHALLENGES COMPLETED: {0}	DESAFIOS CONCLUÍDOS: {0}
+ALREADY COMPLETED TODAY	JÁ CONCLUÍDO HOJE
+ACHIEVEMENT: {0}	CONQUISTA: {0}
+NEW STYLE: {0}	NOVO ESTILO: {0}
+New challenge tomorrow.	Novo desafio amanhã.
+Try again. Today's challenge counts once you win.	Tente de novo. O desafio de hoje conta quando você vencer.
+Reward: {0}	Prêmio: {0}
+{0} of {1} achievements	{0} de {1} conquistas
+First Victory	Primeira Vitória
+Win a level	Vença um nível
+Moon Breaker	Quebra-Lua
+Defeat Home Moon's boss	Derrote o chefe da Lua Natal
+Conqueror	Conquistador
+Defeat all 5 planet bosses	Derrote os 5 chefes de planeta
+Star Collector	Colecionador de Estrelas
+Earn 60 stars	Ganhe 60 estrelas
+Star Master	Mestre das Estrelas
+Earn all 120 stars	Ganhe as 120 estrelas
+Into the Hazard	Rumo ao Perigo
+Clear a Hazard level	Vença um nível de Perigo
+Planet Master	Mestre do Planeta
+Master a planet (Hazard III boss)	Domine um planeta (chefe do Perigo III)
+Grand Master	Grão-Mestre
+Master all 5 planets	Domine os 5 planetas
+Exterminator	Exterminador
+Defeat 1,000 enemies	Derrote 1.000 inimigos
+Annihilator	Aniquilador
+Defeat 10,000 enemies	Derrote 10.000 inimigos
+Endurance	Resistência
+Reach wave 20 in Endless	Chegue à onda 20 no Infinito
+Unbreakable	Inquebrável
+Reach wave 40 in Endless	Chegue à onda 40 no Infinito
+Adept	Adepto
+Master a face	Domine uma face
+Virtuoso	Virtuose
+Fully master a face	Domine totalmente uma face
+Daily Fighter	Lutador Diário
+Complete 7 Daily Challenges	Complete 7 Desafios Diários
+On a Roll	Embalado
+Complete Daily Challenges 7 days in a row	Complete Desafios Diários 7 dias seguidos
+Collector	Colecionador
+Own 5 styles	Tenha 5 estilos
+Arsenal	Arsenal
+Own 8 permanent faces	Tenha 8 faces permanentes
+dice skin	skin de dado
+throw trail	rastro de lançamento
+aim line	linha de mira
+
+# Bildirimler (60)
+NOTIFICATIONS	NOTIFICAÇÕES
+Shall we let you know when your daily rewards are ready?	Quer que a gente avise quando seus prêmios diários estiverem prontos?
+At most once a day, never on days you play.	No máximo uma vez por dia, nunca nos dias em que você joga.
+YES	SIM
+NOT NOW	AGORA NÃO
+Daily rewards	Prêmios diários
+Daily rewards and your next goal, at most once a day.	Prêmios diários e sua próxima meta, no máximo uma vez por dia.
+Daily rewards are ready	Seus prêmios diários estão prontos
+Calendar reward, Daily Chest and Daily Challenge are waiting.	Prêmio do calendário, Baú Diário e Desafio Diário estão esperando.
+Calendar reward and Daily Chest are waiting.	Prêmio do calendário e Baú Diário estão esperando.
+New upgrade available	Nova melhoria disponível
+You have enough crystals for an upgrade. Power up your dice!	Você tem cristais para uma melhoria. Fortaleça seus dados!
+Your dice are ready	Seus dados estão prontos
+Back to the siege?	De volta ao cerco?
+Level {0} is waiting for you.	O nível {0} está esperando por você.
+The boss still stands: {0}	O chefe continua de pé: {0}
+Hazard levels and Endless records are waiting.	Níveis de Perigo e recordes do Infinito estão esperando.
+
+# Günlük sistem: yeni görevler, değiştirme, haftalık sandık (61)
+Win a Hazard level	Vença um nível de Perigo
+Defeat a boss	Derrote um chefe
+Trigger faces {0} times	Ative faces {0} vezes
+Win with a permanent face	Vença com uma face permanente
+Earn {0} crystals	Ganhe {0} cristais
+New task: {0}	Nova tarefa: {0}
+Weekly chest	Baú semanal
+Weekly chest: {0}	Baú semanal: {0}
+Last week's chest: +{0} crystals, +{1} Flux	Baú da semana passada: +{0} cristais, +{1} Flux
+Last week's chest: +{0} crystals	Baú da semana passada: +{0} cristais
+Last week's chest: +{0} Flux	Baú da semana passada: +{0} Flux
+
+# Market: yüz seviyeleri (64)
+{0}  LV {1}	{0}  NV {1}
+Face levels are permanent. Each boss raises the level cap.	Níveis de face são permanentes. Cada chefe aumenta o limite de nível.
+{0} to raise the level cap	{0} para aumentar o limite de nível
+Highest level cap reached	Limite de nível máximo alcançado
+{0} is already on this face	{0} já está nesta face
+Starts on the dice at level {0} (Market).	Começa no dado no nível {0} (Mercado).
+
+# Destek (64-C)
+RETRY WITH ASSIST  -{0}%	TENTAR COM AJUDA  -{0}%
+ASSIST ON: ENEMY HP -{0}%	AJUDA ATIVA: PV DOS INIMIGOS -{0}%
+
+# 65: nasıl oynanır + 1. seviye (birleştirme kalktı)
+FACE LEVELS	NÍVEIS DE FACE
+Upgrade your faces in the Market with crystals, from level 1 to 5. Each boss you beat raises the level cap.	Melhore suas faces no Mercado com cristais, do nível 1 ao 5. Cada chefe vencido aumenta o limite de nível.
+Throw your dice at the swarm. Fill blank faces with new ones.	Jogue seus dados no enxame. Preencha faces vazias com faces novas.
+
+# 65: sonsuz listesi
+No planet rule	Sem regra de planeta
+
+# 69: 1.1 (Market düğmesi, güncelleme kartı, videolu kart)
+RETRY LEVEL {0}	TENTAR NÍVEL {0} DE NOVO
+NEW VERSION	NOVA VERSÃO
+A new version of Dice Bastion is ready.	Uma nova versão de Dice Bastion está pronta.
+UPDATE	ATUALIZAR
+LATER	DEPOIS
+UPDATE READY	ATUALIZAÇÃO PRONTA
+Restart the game to finish the update.	Reinicie o jogo para concluir a atualização.
+UPDATE REQUIRED	ATUALIZAÇÃO NECESSÁRIA
+This version is no longer supported. Update to keep playing.	Esta versão não é mais suportada. Atualize para continuar jogando.
+SHORT PULL: STEADY  ·  THIS FACE	PUXADA CURTA: FIRME  ·  ESTA FACE
+LONG PULL: WILD  ·  RANDOM FACE	PUXADA LONGA: SELVAGEM  ·  FACE ALEATÓRIA
+
+# 71: rıza ekranları
+Welcome!	Bem-vindo!
+Year of birth	Ano de nascimento
+Dice Bastion is published by Yemre Games. The game is free and supported by ads; Google, which shows the ads, uses some device information for this.	Dice Bastion é publicado pela Yemre Games. O jogo é gratuito e mantido por anúncios; o Google, que exibe os anúncios, usa algumas informações do dispositivo para isso.
+Privacy notice ›	Aviso de privacidade ›
+Details ›	Detalhes ›
+Two quick questions	Duas perguntas rápidas
+One quick question	Uma pergunta rápida
+Should ads be picked based on your interests? If you say no, you will see the same number of ads, they just won't be picked for you. (Google uses your advertising ID for this; the data is processed outside your country.)	Os anúncios devem ser escolhidos com base nos seus interesses? Se disser não, você verá a mesma quantidade de anúncios, só que não escolhidos para você. (O Google usa seu ID de publicidade para isso; os dados são tratados fora do seu país.)
+Would you like to help us improve the game by sending gameplay statistics and crash reports to Google? (The data is processed outside your country.)	Quer nos ajudar a melhorar o jogo enviando estatísticas de jogo e relatórios de falhas ao Google? (Os dados são tratados fora do seu país.)
+You can change this at any time in Settings > Ad Preferences.	Você pode mudar isso a qualquer momento em Ajustes > Preferências de anúncios.
+NO	NÃO
+
+# 71: tutorial
+×2 POWER	PODER ×2
+×3 POWER	PODER ×3
+STICKY: STOPS WHERE IT LANDS	GRUDENTO: PARA ONDE CAI
+ECHO: FACE TWICE	ECO: FACE DUAS VEZES
+HEAVY: HITS HARDER	PESADO: BATE MAIS FORTE
+
+# 71: ekran efekti
+SCREEN FX	EFEITOS DE TELA
+
+# 72: video kartı
+THE DIE HITS ALL IN ITS PATH	O DADO ACERTA TUDO NO CAMINHO
+THE TOP FACE FIRES ITS POWER	A FACE DE CIMA SOLTA SEU PODER
+
+# 72: ipuçları
+Short pull: the die lands close and comes back sooner.	Puxada curta: o dado cai perto e volta mais rápido.
+Short pull keeps the top face. Long pull gives a random face.	Puxada curta mantém a face de cima. Puxada longa dá uma face aleatória.
+The die damages every enemy it hits on its way.	O dado causa dano a cada inimigo que atinge no caminho.
+Level up your faces in the Market's FACES tab to make them hit harder.	Melhore suas faces na aba FACES do Mercado para elas baterem mais forte.
+Roll over ×2 and ×3 pads to make that throw stronger.	Role o dado sobre as plataformas ×2 e ×3 para fortalecer esse lançamento.
+Lost a level? Buy permanent upgrades with crystals in the Market.	Perdeu uma fase? Compre melhorias permanentes com cristais no Mercado.
+
+# 72: eğitim
+TRAINING {0}/{1}	TREINO {0}/{1}
+Touch above the die, pull down and release. A long pull throws far.	Toque acima do dado, puxe para baixo e solte. A puxada longa joga longe.
+Long pull: the die flies far and the face is random.	Puxada longa: o dado voa longe e a face é aleatória.
+Robots at the Core! A short pull keeps the die close and keeps its top face.	Robôs no Núcleo! A puxada curta joga o dado perto e mantém a face de cima.
+Short pull: the top face stays the same.	Puxada curta: a face de cima continua a mesma.
+Now you! Stop the robots.	Sua vez! Pare os robôs.
+Training complete!	Treino concluído!
+Hold your finger down, pull down, then release.	Segure o dedo, puxe para baixo e depois solte.
+Pull further down for a long throw.	Puxe mais para baixo para um lançamento longo.
+Too far! Pull down just a little.	Longe demais! Puxe só um pouco para baixo.
+Aim at the robots: pull straight down.	Mire nos robôs: puxe reto para baixo.
+Throw near the robots with a short pull.	Jogue perto dos robôs com uma puxada curta.
+
+# 72: Level 1 adı
+First Contact	Primeiro Contato
+
+# 72: eğitim 2
+Pull down far, then release.	Puxe bem para baixo e solte.
+Short pull: the top face stays.	Puxada curta: a face de cima fica.
+The icon in the ring is the face you'll get.	O ícone no anel é a face que você vai tirar.
+
+# 73: Meta SDK
+Three quick questions	Três perguntas rápidas
+Can we share with Meta (Facebook, Instagram) that you installed and opened the game, so we can measure our ads there? (Meta uses your advertising ID; the data is processed outside your country.)	Podemos informar à Meta (Facebook, Instagram) que você instalou e abriu o jogo, para medirmos nossos anúncios lá? (A Meta usa seu ID de publicidade; os dados são tratados fora do seu país.)
+Meta: If you are 18 or older, outside the EEA, the UK and Switzerland, and you give your explicit consent, the Meta SDK sends information that you installed and opened the game, together with your advertising ID and device information, to Meta Platforms in order to measure and improve our ads on Facebook and Instagram; this data is processed on servers outside your country. The legal basis is your explicit consent. Without your consent the Meta SDK is not started and no data is sent to Meta. You may withdraw your consent at any time under Settings > Ad Preferences.	Meta: Se você tiver 18 anos ou mais, estiver fora do EEE, do Reino Unido e da Suíça e der seu consentimento explícito, o SDK da Meta envia à Meta Platforms a informação de que você instalou e abriu o jogo, junto com seu ID de publicidade e informações do dispositivo, para medir e melhorar nossos anúncios no Facebook e no Instagram; esses dados são tratados em servidores fora do seu país. A base legal é o seu consentimento explícito. Sem o seu consentimento, o SDK da Meta não é iniciado e nenhum dado é enviado à Meta. Você pode retirar seu consentimento a qualquer momento em Ajustes > Preferências de anúncios.
+
+# 73: rıza özeti
+Your choice	Sua escolha
+If you allow:	Se você permitir:
+Ads are picked based on your interests (Google)	Os anúncios são escolhidos com base nos seus interesses (Google)
+Gameplay statistics and crash reports are sent to help improve the game (Google)	Estatísticas de jogo e relatórios de erros são enviados para melhorar o jogo (Google)
+That you installed and opened the game is shared to measure our ads (Meta: Facebook, Instagram)	É compartilhado que você instalou e abriu o jogo, para medir nossos anúncios (Meta: Facebook, Instagram)
+Your advertising ID and device identifiers are used; the data is processed outside your country. If you say no, you see the same number of ads and the whole game stays open.	Seu ID de publicidade e identificadores do dispositivo são usados; os dados são processados fora do seu país. Se você recusar, verá a mesma quantidade de anúncios e o jogo inteiro continua liberado.
+ACCEPT ALL	ACEITAR TUDO
+REJECT ALL	RECUSAR TUDO
+Choose one by one ›	Escolher um por um ›
+
+# 73: Meta geri alma notu
+Sharing with Meta stops completely the next time you open the game.	O compartilhamento com a Meta para por completo na próxima vez que você abrir o jogo.
+
+# 75: 2.0
+Defeat the boss of {0}	Derrote o chefe de {0}
+Your Endless record is waiting.	Seu recorde no Infinito está esperando.
+Each planet has a rule: ice, lava vents, low gravity, wind. Stars open chests; beat the boss to reach the next planet.	Cada planeta tem uma regra: gelo, fendas de lava, baixa gravidade, vento. Estrelas abrem baús; derrote o chefe para chegar ao próximo planeta.
+Hard	Difícil
+Very hard	Muito difícil
+Extreme	Extremo
+Freeze {0} s, {1} m, then slow\n{2} damage	Congela {0} s, {1} m, depois desacelera\n{2} de dano
+Fills Overdrive by {0}%\nOverdrive: all six faces strike	Enche o Overdrive em {0}%\nOverdrive: as seis faces atacam
+OD	OD
+READY	PRONTO
+COMBO ×{0}	COMBO ×{0}
+MEGA COMBO ×{0}	MEGA COMBO ×{0}
+ULTRA ×{0}	ULTRA ×{0}
+DOUBLES!	DUPLA!
+TRIPLES!	TRINCA!
+Same face on two dice	A mesma face em dois dados
+Overdrive ready	Overdrive pronto
+OVERDRIVE READY	OVERDRIVE PRONTO
+Your next die calls an orbital strike	Seu próximo dado chama um ataque orbital
+ORBITAL STRIKE	ATAQUE ORBITAL
+OVERDRIVE READY! Throw: the mothership strikes.	OVERDRIVE PRONTO! Lance: a nave-mãe ataca.
+Defeat robots to fill the bar again.	Derrote robôs para encher a barra de novo.
+COMMANDER	COMANDANTE
+Robots are landing on our moon! Stop them before they reach the Core.	Robôs estão pousando na nossa lua! Pare-os antes que cheguem ao Núcleo.
+Good shot! Up close, you choose the face.	Bom arremesso! De perto, você escolhe a face.
+The mothership is in orbit. When the bar is full, call it down!	A nave-mãe está em órbita. Quando a barra encher, chame-a!
+Here they come. Hold the line, Cadet!	Lá vêm eles. Segure a linha, cadete!
+Well done, Cadet. The Core is yours to defend.	Muito bem, cadete. Defender o Núcleo é com você.
+OVERDRIVE	OVERDRIVE
+Defeat robots to fill the bar on the left. When it is full, your next die calls an orbital strike: all six faces hit from the sky.	Derrote robôs para encher a barra à esquerda. Quando encher, seu próximo dado chama um ataque orbital: as seis faces atingem do céu.
+DOUBLES AND COMBOS	DUPLAS E COMBOS
+Two dice showing the same face: DOUBLES, that face strikes twice. Many robots at once: COMBO, and the bar fills faster.	Dois dados com a mesma face: DUPLA, essa face ataca duas vezes. Muitos robôs de uma vez: COMBO, e a barra enche mais rápido.
+Clear level {0}	Conclua a fase {0}
+Aurora	Aurora
+Cinder	Brasa
+Quartz	Quartzo
+Thunder	Trovão
+
+# 75: eğitim yeniden (Design Session #6)
+Pull down a little, then release.	Puxe um pouco para baixo e solte.
+Again! A different face.	De novo! Outra face.
+Again, far away!	De novo, bem longe!
+Far away, the die rolls. Any face can come!	Longe, o dado rola. Qualquer face pode sair!
+Good shot!	Bom arremesso!
+BOUGHT!	COMPRADO!
+REPLAY TUTORIAL	REPETIR TUTORIAL
+
+# 75: STYLE kalktı, sekme MASTERY (2.2)
+MASTERY	MAESTRIA
+You have {0} crystals. Mastery changes looks only.	Você tem {0} cristais. A maestria só muda o visual.
+
+# 75: yenilgide ne kadar yaklaşıldı (3.4)
+BOSS: {0}% HP LEFT	CHEFE: {0}% DE VIDA
+FINAL WAVE · {0} ROBOTS LEFT	ÚLTIMA ONDA · FALTAM {0} ROBÔS
+
+# 75: sıradaki ödül ve yarının ödülü (4.1)
+NEXT · LEVEL {0}	PRÓXIMO · NÍVEL {0}
+LEVELS LEFT: {0}	NÍVEIS RESTANTES: {0}
+EXTRA DIE	DADO EXTRA
+NEW PLANET: {0}	NOVO PLANETA: {0}
+Tomorrow: {0}	Amanhã: {0}
+NEXT: {0}	PRÓXIMO: {0}
+
+# 75: bildirimde sıradaki ödül (4.3)
+Next reward: {0}	Próxima recompensa: {0}
+
+# 75: Ayarlar başlıkları (4.5)
+SOUND AND FEEL	SOM E SENSAÇÃO
+GAME	JOGO
+PRIVACY	PRIVACIDADE
+
+# 75: Hangar yuva seviyesi ve ara ödüller (4.4)
+HANGAR SLOT LV {0}	ESPAÇO DO HANGAR NV {0}
+HANGAR SLOT LV {0} UNLOCKED	ESPAÇO DO HANGAR NV {0} LIBERADO
++{0} CRYSTALS	+{0} CRISTAIS
+SLOT LV {0}/{1}	ESPAÇO NV {0}/{1}
+NEXT: FACE +{0} LEVEL	PRÓXIMO: FACE +{0} NÍVEL
+FACE +{0} LEVEL	FACE +{0} NÍVEL
+Clear LEVEL {0} to unlock slot level {1}	Conclua o NÍVEL {0} para liberar o espaço nível {1}
+Starts on the dice at level {0} (Market {1} + slot {2}).	Começa no dado no nível {0} (Mercado {1} + espaço {2}).
+
+# 75: sandık açılış ekranı (4.9)
+TAP TO OPEN	TOQUE PARA ABRIR
+COLLECT	COLETAR
+STAR CHEST	BAÚ DE ESTRELAS
+FIRST CHEST	PRIMEIRO BAÚ
+WEEKLY CHEST	BAÚ SEMANAL
+OPENED!	ABERTO!
+TRY IT TODAY	EXPERIMENTE HOJE
+FACE UPGRADE	MELHORIA DE FACE
+CRYSTALS + FACE UPGRADE	CRISTAIS + MELHORIA DE FACE
+
+# 75: Market sadeleştirme (4.8)
+Level up your faces in the Market's FACE LEVELS tab to make them hit harder.	Melhore suas faces na aba NÍVEIS DE FACE do Mercado para elas baterem mais forte.
+
+# 75: Nasıl Oynanır güncellemesi (6.1)
+Buy a face in the Hangar with Flux: it starts on a die at every level. Upgrade the slot with Flux and the face starts at a higher level. Move or remove it any time, for free.	Compre uma face no Hangar com Flux: ela começa em um dado em todo nível. Melhore o espaço com Flux e ela começa mais alta. Mova ou remova de graça, quando quiser.
+Upgrade your faces in the Market with crystals, from level 1 to 5. Star chests give free levels too. Each boss you beat raises the level cap.	Melhore suas faces no Mercado com cristais, do nível 1 ao 5. Baús de estrelas também dão níveis grátis. Cada chefe vencido aumenta o limite de nível.

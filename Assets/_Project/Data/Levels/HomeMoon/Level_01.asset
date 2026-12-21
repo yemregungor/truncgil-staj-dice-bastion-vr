@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0daf21c8f1a3209439bc04f1e396832c, type: 3}
+  m_Name: Level_01
+  m_EditorClassIdentifier: DiceSiege.Runtime::DiceSiege.Data.LevelConfig
+  id: home_moon_01
+  kind: 0
+  featureName: First Contact
+  featureText: Throw your dice at the swarm. Fill blank faces with new ones.
+  introEnemy: {fileID: 11400000, guid: e257ada3e95289646adeccc45ccfb2bb, type: 2}
+  difficulty: 0.8
+  enemyHpScale: 1
+  enemySpeedScale: 1
+  rules: []
+  sections:
+  - roster:
+    - enemy: {fileID: 11400000, guid: e257ada3e95289646adeccc45ccfb2bb, type: 2}
+      weight: 1
+    waves:
+    - kind: 0
+      budget: 20
+      enemies: []
+      elites: []
+      groupScale: 1
+      speedScale: 0
+    - kind: 0
+      budget: 32
+      enemies: []
+      elites: []
+      groupScale: 1
+      speedScale: 0
+    - kind: 2
+      budget: 56
+      enemies: []
+      elites:
+      - {fileID: 11400000, guid: 4f147e5b8f006bf43bcfc7ff48188c84, type: 2}
+      groupScale: 1.2
+      speedScale: 0
+  layoutPrefab: {fileID: 0}
+  enemyLaneHalfWidth: 0
+  unlockFaces:
+  - {fileID: 11400000, guid: d21666e68885c4f4790d4eba08f0129a, type: 2}
+  unlockItems: []
+  unlocksShop: 0
+  firstClearCrystals: 25
+  crystalWaves: 3
+  star3HpFraction: 0.8
+  star2HpFraction: 0.4

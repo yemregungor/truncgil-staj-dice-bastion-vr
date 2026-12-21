@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0b02c47b6b78cef44867bbf00b89999a, type: 3}
+  m_Name: Env_CrystalRock
+  m_EditorClassIdentifier: DiceSiege.Runtime::DiceSiege.Data.ArenaEnvironment
+  prefab: {fileID: 2061805462929356925, guid: 088143a1a00ad6f4284e50c92a988432, type: 3}
+  lightColor: {r: 0.88, g: 0.9, b: 1, a: 1}
+  lightIntensity: 1.05
+  lightEuler: {x: 55, y: 30, z: 0}
+  ambientColor: {r: 0.19, g: 0.17, b: 0.26, a: 1}
+  cameraBackground: {r: 0.04, g: 0.03, b: 0.07, a: 1}

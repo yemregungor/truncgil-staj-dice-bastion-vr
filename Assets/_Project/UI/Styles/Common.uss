@@ -1,0 +1,517 @@
+/* Ortak stil. 21 (Design Session #21, K1 "A · Engine Console"): Olasılık Motoru'nun konsolu — koyu yarı saydam paneller,
+   kesik (pahlı) sol üst / sağ alt köşe, ince kehribar çizgi ve sol üstte kehribar işaret; kehribar ana düğme; Chakra Petch.
+   USS'te degrade, gölge ve kesik köşe olmadığı için paneller ve düğmeler 9-dilim doku (UI/Sprites, Tools/ArtPipeline/ui_sprites.py).
+   Birimler panel pikseli: referans 1080 x 1920, genişliğe göre ölçeklenir (PanelSettings_Main).
+   32: ölçek modu Expand: 9:16'dan uzun telefonlarda genişlik 1080 (eskisi gibi), tablette (3:4) yükseklik 1920 ve alan yana genişler
+   (önce tablette yükseklik 1440'a iniyor, draft / özet / harita üst üste biniyordu). Redmi Note 10'da 1 px ≈ 0.38 dp:
+   yazı en az 32 px (≈ 12 sp), dokunulan her şey en az 126 px (≈ 48 dp). USS'te text-transform yok: büyük harf metnin kendisinde. */
+
+:root {
+    --amber: rgb(240, 162, 28);
+    --amber-hi: rgb(255, 186, 60);
+    --line: rgba(240, 162, 28, 0.55);
+    --panel: rgba(11, 14, 21, 0.92);
+    --ink: rgb(26, 15, 0);
+    --text: rgb(238, 241, 247);
+    --dim: rgb(154, 164, 184);
+    --violet: rgb(162, 89, 255);
+    --teal: rgb(95, 211, 234);
+    --crystal: rgb(95, 211, 234);
+    --scrap: rgb(233, 177, 74);
+    /* 21: paletten (Tools/ArtPipeline palette v1) durum ve seviye renkleri */
+    --gold: rgb(241, 194, 30);      /* Gold 8: Lv3, bölüm ödülü */
+    --hull: rgb(139, 147, 155);     /* Hull 7: Lv1 */
+    --hull-hi: rgb(221, 223, 225);  /* Hull 13: Lv2, "tamam" çizgisi, değiştirme hedefi */
+    --copper: rgb(198, 113, 65);    /* Copper 9: POWER, can yarıda */
+    --steel: rgb(103, 155, 185);    /* Steel 9: FACE kartı */
+    --item: rgb(92, 183, 190);      /* Teal 9: ITEM kartı, eşya yuvası */
+    --blank: rgb(74, 78, 83);       /* Hull 2: boş yüz / boş yuva */
+
+    /* eski adlar (diğer USS dosyaları) */
+    --color-dim: rgba(5, 7, 12, 0.92);   /* 32: 0.84 doğrusal renk uzayında gözle ~%55 karartıyordu; 0.92 ≈ %69 (Daily 0.96) */
+    --color-panel: rgba(11, 14, 21, 0.92);
+    --color-panel-light: rgb(42, 47, 58);
+    --color-text: rgb(238, 241, 247);
+    --color-text-dim: rgb(154, 164, 184);
+    --color-accent: rgb(240, 162, 28);
+    --color-ok: rgb(240, 162, 28);      /* 21: kehribar (çekirdek enerjisi; eskiden yeşil) */
+    --color-bad: rgb(255, 110, 96);
+    --color-primary: rgb(240, 162, 28);
+    --color-bronze: rgb(139, 147, 155);
+    --color-silver: rgb(221, 223, 225);
+    --color-gold: rgb(241, 194, 30);
+
+    -unity-font-definition: url("../Fonts/FA_ChakraPetch.asset");
+}
+
+/* tam ekran katman */
+.screen {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    -unity-font-definition: url("../Fonts/FA_ChakraPetch.asset");
+}
+
+/* güvenli alan iç boşluğu koddan verilir (UiSafeArea) */
+.safe {
+    flex-grow: 1;
+}
+
+/* ---------------------------------------------------------------- panel (9-dilim) */
+
+.panel {
+    background-color: rgba(0, 0, 0, 0);
+    background-image: url("../Sprites/T_UI_Panel.png");
+    -unity-slice-left: 40;
+    -unity-slice-top: 40;
+    -unity-slice-right: 40;
+    -unity-slice-bottom: 40;
+    border-width: 0;
+    border-radius: 0;
+}
+
+.panel--selected {
+    background-image: url("../Sprites/T_UI_PanelSel.png");
+}
+
+.panel--ok {
+    background-image: url("../Sprites/T_UI_PanelOk.png");
+}
+
+.panel--dim {
+    background-image: url("../Sprites/T_UI_PanelDim.png");
+}
+
+.panel--solid {
+    background-image: url("../Sprites/T_UI_PanelSolid.png");
+}
+
+/* ---------------------------------------------------------------- düğmeler */
+
+.button {
+    height: 126px;
+    min-width: 250px;
+    margin: 0 12px;
+    padding: 0 32px;
+    border-width: 0;
+    border-radius: 0;
+    font-size: 46px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    letter-spacing: 3px;
+    color: var(--amber);
+    background-color: rgba(0, 0, 0, 0);
+    background-image: url("../Sprites/T_UI_BtnGhost.png");
+    -unity-slice-left: 30;
+    -unity-slice-top: 30;
+    -unity-slice-right: 30;
+    -unity-slice-bottom: 30;
+    transition-property: scale, opacity;
+    transition-duration: 0.08s;
+}
+
+.button:hover {
+    background-color: rgba(0, 0, 0, 0);
+}
+
+.button:active {
+    scale: 0.96 0.96;
+    background-image: url("../Sprites/T_UI_BtnGhostDown.png");
+}
+
+.button:disabled {
+    opacity: 0.35;
+}
+
+.button--primary,
+.button--primary:hover {
+    color: var(--ink);
+    background-image: url("../Sprites/T_UI_BtnPrimary.png");
+}
+
+.button--primary:active {
+    background-image: url("../Sprites/T_UI_BtnPrimaryDown.png");
+}
+
+.button--off,
+.button--off:hover,
+.button--off:active {
+    color: rgb(125, 133, 151);
+    background-image: url("../Sprites/T_UI_BtnOff.png");
+}
+
+/* ---------------------------------------------------------------- çip (sayaç) */
+
+.chip {
+    flex-direction: row;
+    align-items: center;
+    height: 100px;
+    padding: 0 30px 0 20px;
+    background-image: url("../Sprites/T_UI_Chip.png");
+    -unity-slice-left: 30;
+    -unity-slice-top: 30;
+    -unity-slice-right: 30;
+    -unity-slice-bottom: 30;
+}
+
+.chip__icon {
+    width: 62px;
+    height: 62px;
+    margin-right: 12px;
+}
+
+.chip__text {
+    font-size: 50px;
+    -unity-font-style: bold;
+    color: var(--text);
+}
+
+/* ---------------------------------------------------------------- yazı */
+
+.label-caps {
+    font-size: 32px;
+    -unity-font-style: bold;
+    letter-spacing: 5px;
+    color: var(--amber);
+}
+
+/* varsayılan temanın düğme renkleri (hover / basılı) dokunun köşelerinden görünmesin */
+.button:hover:enabled,
+.button:active:enabled,
+.nav__tab:hover:enabled,
+.nav__tab:active:enabled,
+.market__tab:hover:enabled,
+.market__tab:active:enabled {
+    background-color: rgba(0, 0, 0, 0);
+}
+
+/* ---------------------------------------------------------------- 30: ilk açılış (FtueOverlay) */
+
+.ftue-layer {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    -unity-font-definition: url("../Fonts/FA_ChakraPetch.asset");
+}
+
+.ftue-hand {
+    position: absolute;
+    background-image: url("../Icons/Hud/T_Icon_Hand.png");
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.ftue-callout {
+    position: absolute;
+    max-width: 960px;   /* 50: en çok 6 kelime; sığmazsa iki satır */
+    padding: 12px 28px 14px 28px;
+    background-color: rgba(11, 14, 21, 0.94);
+    border-width: 4px;
+    border-color: var(--amber);
+    border-radius: 0;
+}
+
+.ftue-callout__text {
+    font-size: 40px;
+    -unity-font-style: bold;
+    letter-spacing: 2px;
+    color: var(--text);
+    -unity-text-align: middle-center;
+    white-space: normal;   /* 50: 4 → 6 kelime; kutu en çok 960 px, sonra alt satır */
+}
+
+/* hedefi gösteren ok: kutunun altında (ya da üstünde) 45° dönmüş kare */
+.ftue-callout__arrow {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    bottom: -19px;
+    background-color: rgba(11, 14, 21, 0.94);
+    border-right-width: 4px;
+    border-bottom-width: 4px;
+    border-color: var(--amber);
+    rotate: 45deg;
+}
+
+.ftue-callout--below .ftue-callout__arrow {
+    bottom: auto;
+    top: -19px;
+    rotate: 225deg;
+}
+
+.ftue-new {
+    position: absolute;
+    top: -10px;
+    right: -6px;
+    padding: 2px 12px;
+    font-size: 32px;
+    -unity-font-style: bold;
+    letter-spacing: 1px;
+    color: var(--ink);
+    background-color: var(--amber);
+    border-radius: 6px;
+}
+
+/* 32: öğenin kendi sayaç rozeti varsa (DAILY: kırmızı sayı sağ üstte) NEW alt köşeye */
+.ftue-new--low {
+    top: auto;
+    bottom: -12px;
+}
+
+/* 50 (15.10): karartma: ekran kararır, hedef aydınlıkta (çevresinde nabız atan halka); dışarı dokununca kapanır */
+.ftue-spot {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+}
+
+.ftue-spot__dim {
+    position: absolute;
+    background-color: rgba(4, 6, 12, 0.86);   /* doğrusal renk uzayında 0.74 gözle ~%45 karartıyordu; 0.86 ~%65 */
+}
+
+.ftue-spot__ring {
+    position: absolute;
+    border-width: 6px;
+    border-color: var(--amber);
+    border-radius: 22px;
+}
+
+/* ---------------------------------------------------------------- 50: Komuta paneli (görev satırı + Komuta'nın sesi) */
+
+.ftue-cmd {
+    position: absolute;
+    left: 64px;
+    right: 64px;
+    padding: 12px 30px 16px 30px;
+    align-items: center;
+    background-color: rgba(11, 14, 21, 0.82);
+    border-left-width: 10px;
+    border-color: var(--amber);
+}
+
+.ftue-cmd__head {
+    font-size: 30px;
+    -unity-font-style: bold;
+    letter-spacing: 5px;
+    color: var(--amber);
+    -unity-text-align: middle-center;
+}
+
+.ftue-cmd__text {
+    margin-top: 2px;
+    font-size: 42px;
+    -unity-font-style: bold;
+    letter-spacing: 1px;
+    color: var(--text);
+    -unity-text-align: middle-center;
+    white-space: normal;
+}
+
+.ftue-cmd--say {
+    border-color: var(--teal);
+}
+
+.ftue-cmd--say .ftue-cmd__head {
+    color: var(--teal);
+}
+
+.ftue-cmd--done {
+    border-color: var(--gold);
+}
+
+.ftue-cmd--done .ftue-cmd__head {
+    color: var(--gold);
+}
+
+/* ---------------------------------------------------------------- 75 (4.9): sandık açılış ekranı (ChestReveal) */
+/* Görseller oyunun hattından: Blender sandık (Tools/ArtPipeline/ui_chest.py), efekt dokuları (VFX/Textures). */
+
+.chest-reveal {
+    -unity-font-definition: url("../Fonts/FA_ChakraPetch.asset");
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(6, 8, 18);
+    opacity: 1;
+}
+
+.chest-reveal__title {
+    margin-bottom: 10px;
+    font-size: 60px;
+    -unity-font-style: bold;
+    letter-spacing: 6px;
+    -unity-text-align: middle-center;
+    color: var(--amber-hi);
+}
+
+.chest-reveal__stage {
+    width: 600px;
+    height: 600px;
+    flex-shrink: 0;
+}
+
+.chest-reveal__glow,
+.chest-reveal__rays,
+.chest-reveal__ring,
+.chest-reveal__img,
+.chest-reveal__flash {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.chest-reveal__glow {
+    left: 40px;
+    top: 60px;
+    right: 40px;
+    bottom: 20px;
+    background-image: url("../../VFX/Textures/T_Fx_Soft.png");   /* oyunun basamaklı altıgen ışığı */
+    -unity-background-image-tint-color: rgba(255, 150, 30, 0.32);
+    opacity: 0.35;
+}
+
+.chest-reveal__rays {
+    left: -220px;
+    top: -220px;
+    right: -220px;
+    bottom: -220px;
+    background-image: url("../../VFX/Textures/T_Fx_Glint.png");   /* dört kollu parıltı, yavaş döner */
+    -unity-background-image-tint-color: rgba(255, 205, 110, 0.55);
+    opacity: 0;
+}
+
+.chest-reveal__ring {
+    background-image: url("../../VFX/Textures/T_Fx_CutRing.png");
+    -unity-background-image-tint-color: rgb(255, 200, 90);
+    opacity: 0;
+}
+
+.chest-reveal__img {
+    background-image: url("../Sprites/T_UI_Chest_Closed.png");
+}
+
+.chest-reveal__img--half {
+    background-image: url("../Sprites/T_UI_Chest_Half.png");
+}
+
+.chest-reveal__img--open {
+    background-image: url("../Sprites/T_UI_Chest_Open.png");
+}
+
+.chest-reveal__flash {
+    position: absolute;
+    background-color: rgb(255, 236, 190);
+}
+
+.chest-reveal__row {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-end;
+    min-height: 300px;
+    margin-top: -40px;
+    padding: 0 24px;
+}
+
+.chest-reveal__card {
+    width: 230px;
+    min-height: 220px;
+    margin: 10px 12px;
+    padding: 18px 10px;
+    align-items: center;
+    justify-content: center;
+    border-width: 3px;
+    border-radius: 22px;
+    border-color: rgba(255, 186, 60, 0.55);
+    background-color: rgba(18, 20, 34, 0.96);
+}
+
+.chest-reveal__card--big {
+    width: 290px;
+    border-width: 4px;
+    border-color: var(--amber-hi);
+    background-color: rgba(48, 34, 10, 0.97);
+}
+
+.chest-reveal__icon {
+    width: 96px;
+    height: 96px;
+}
+
+.chest-reveal__value {
+    margin-top: 10px;
+    font-size: 56px;
+    -unity-font-style: bold;
+    color: rgb(255, 255, 255);
+}
+
+.chest-reveal__caption {
+    margin-bottom: 8px;
+    font-size: 24px;
+    -unity-font-style: bold;
+    letter-spacing: 2px;
+    -unity-text-align: middle-center;
+    white-space: normal;
+    color: var(--amber-hi);
+}
+
+.chest-reveal__tile {
+    width: 128px;
+    height: 128px;
+    padding: 12px;
+    background-image: url("../Sprites/T_UI_Tile.png");
+    -unity-slice-left: 24;
+    -unity-slice-top: 24;
+    -unity-slice-right: 24;
+    -unity-slice-bottom: 24;
+}
+
+.chest-reveal__face {
+    flex-grow: 1;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.chest-reveal__name {
+    margin-top: 8px;
+    font-size: 28px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    white-space: normal;
+    color: rgb(255, 255, 255);
+}
+
+.chest-reveal__levels {
+    margin-top: 6px;
+    font-size: 40px;
+    -unity-font-style: bold;
+    color: var(--amber-hi);
+}
+
+.chest-reveal__hint {
+    margin-top: 20px;
+    font-size: 36px;
+    -unity-font-style: bold;
+    letter-spacing: 4px;
+    color: rgb(220, 226, 240);
+}
+
+.chest-reveal__collect {
+    width: 520px;
+    height: 130px;
+    margin-top: 30px;
+    font-size: 52px;
+    letter-spacing: 6px;
+}

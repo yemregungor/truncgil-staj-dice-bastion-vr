@@ -1,0 +1,888 @@
+0	AJUSTES
+1	MÚSICA
+2	EFECTOS
+3	VIBRACIÓN
+4	IDIOMA
+5	VOLVER A MOSTRAR CONSEJOS
+6	POLÍTICA DE PRIVACIDAD
+7	CERRAR
+8	SÍ
+9	NO
+10	Los consejos volverán a aparecer.
+11	Versión {0}
+12	Sonidos: Kenney (CC0) · Fuente: Chakra Petch (OFL)
+13	{0}%
+14	PAUSA
+15	CONTINUAR
+16	REINICIAR
+17	NIVEL {0}
+18	Sin efecto\nSolo daño de impacto
+19	Siguiente dado lanzado ×{0}\nImpacto y cara, se acumula
+20	{0} de daño tras {1} s\n{2} m, golpea voladores
+21	Golpea {0} veces, {1} cada una\nSalta al más cercano, golpea voladores
+22	La grieta entra en erupción tras {0} s, {1} m\n{2} de daño + quemadura, empuja\nLanza dados cercanos
+23	{0} de daño, {1} m\n+{2}% contra congelados
+24	Congela {0} s, {1} m\n{2} de daño
+25	Congela {0} s, {1} m\n{2} de daño, no a voladores
+26	Carril de viento durante {0} s, {1} x {2} m\nEmpuja a los enemigos dentro\n{3} de daño
+27	Hielo durante {0} s, {1} m\nEnemigos encima {2}% más lentos\n{3} de daño
+28	+{0} de chatarra por enemigo golpeado\n{1} de daño, {2} m
+29	Eleva enemigos {0} s, {1} m\nNo pueden moverse\n{2} de daño al caer
+30	{0} de daño/s durante {1} s\nNube de {2} m
+31	{0} de daño/s durante {1} s\nNube de {2} m, no a voladores
+32	+{0} de escudo del núcleo\nBloquea daño, se desvanece en segundos
+33	{0} de daño, {1} m\nEmpuja {2} m
+34	{0} disparos × {1} en {2} s\nEl dado se queda, golpea voladores
+35	Se divide en {0} minidados\nCada uno: cara aleatoria de este dado, {1}% de poder
+36	Atrae enemigos\n{0} m, {1} s, el dado se queda
+37	Atrae enemigos de tierra\n{0} m, {1} s, el dado se queda
+38	Resultado vacío:\n{0} de daño, {1} m
+39	{0}% de probabilidad:\nel resultado se activa dos veces
+40	Recoge mejoras\ndesde +{0} m más lejos
+41	Lanzamientos firmes\n+{0}% de alcance
+42	Daño de impacto x{0}\nRetroceso +{1}%
+43	Mejora
+44	Reparación
+45	DADO NUEVO
+46	TIENDA
+47	OLEADA GIGANTE SUPERADA  ·  GRAN PREMIO
+48	OLEADA {0} SUPERADA
+49	Cara para el dado {0}
+50	Coloca tu carta
+51	Elige una carta
+52	CARA
+53	MEJORA
+54	OBJETO
+55	REPARAR
+56	+{0} nivel a una cara\nHasta nivel III
+57	+{0} PV del núcleo
+58	Toca primero una carta
+59	La mejora va en una cara
+60	Las caras van en una cara del dado
+61	{0} ya está al nivel máximo
+62	La cara vacía no se puede mejorar
+63	El dado {0} ya tiene {1}
+64	Los dos huecos de objeto están llenos. Suelta sobre un objeto para reemplazarlo.
+65	COLOCADO
+66	EN DADO x{0}
+67	NUEVO
+68	NÚCLEO {0:0}/{1:0}
+69	Suelta la mejora en una cara. Ámbar = puede subir de nivel.
+70	Toca una cara para mejorarla. Ámbar = puede subir de nivel.
+71	Suelta {0} en un dado. ¿Huecos llenos? Elige un objeto para reemplazar.
+72	Toca un dado para {0}. ¿Huecos llenos? Elige un objeto para reemplazar.
+73	Suelta {0} en una cara. Ámbar = sube de nivel.
+74	Toca una cara para {0}. Ámbar = sube de nivel.
+75	{0} sube a {1} en el dado {2}.
+76	vacía
+77	{0} reemplaza a {1} en el dado {2}.
+78	{0} va en el dado {1}.
+79	El núcleo recupera {0:0} PV, hasta {1:0}/{2:0}.
+80	Arrastra una carta al dado {0}, o toca una carta y luego una cara.
+81	Arrastra la carta a un dado, o tócala y luego una cara.
+82	Arrastra una carta a un dado, o toca una carta y luego un objetivo.
+83	Cristales: {0}
+84	NÚCLEO PERDIDO
+85	{0} SUPERADO
+86	NIVEL {0} SUPERADO
+87	VICTORIA
+88	¡{0} SUPERADO!
+89	¡NUEVO RÉCORD!
+90	¡+{0} DADO! {1} DADOS EN MANO
+91	CARA NUEVA: {0}
+92	OBJETO NUEVO: {0}
+93	SUMINISTROS DESBLOQUEADOS
+94	¡{0} DOMINADO!
+95	+{0} FLUX  ·  HANGAR DESBLOQUEADO
+96	HANGAR DESBLOQUEADO
+97	DIARIO DESBLOQUEADO
+98	¡{0} DESBLOQUEADO!
+99	NIVEL {0} DESBLOQUEADO
+100	{0} DESBLOQUEADO
+101	Las {0} oleadas
+102	Oleada {0}/{1}
+103	3 estrellas: termina con {0}%+ de vida del núcleo
+104	MERCADO
+105	SIGUIENTE NIVEL
+106	Oleadas alcanzadas ({0})
+107	Victoria
+108	Primera victoria
+109	Estrella nueva
+110	Estrellas nuevas ({0})
+111	Primera victoria en Peligro
+112	Primera victoria: {0}
+113	Mejoras +{0}%
+114	NIVEL {0}  ·  OLEADA {1}/{2}
+115	NIVEL {0}  ·  OLEADA {1}
+116	Tienes {0} Flux
+117	SE ACERCA EL JEFE
+118	ATAQUE FINAL
+119	OLEADA GIGANTE
+120	OLEADA {0}
+121	OLEADA GIGANTE SUPERADA
+122	+{0} FLUX
+123	¿SALIR DEL JUEGO?
+124	Tu progreso está guardado.
+125	SEGUIR JUGANDO
+126	SALIR
+127	ABRIR COFRE
+128	PLANETA {0}
+129	PRÓXIMAMENTE
+130	PRONTO
+131	PLANETA {0}  ·  DOMINADO
+132	SIN REGLA DE PLANETA
+133	Derrota al jefe de {0} para desbloquear
+134	Derrota al jefe del planeta anterior para desbloquear
+135	CERRADO
+136	ABRIR COFRE  +{0}  +{1} FLUX
+137	ABRIR COFRE  +{0}
+138	Próximo cofre con {0} estrellas
+139	Todos los cofres abiertos
+140	<b>Nuevo: {0}</b>
+141	PRIMERA VICTORIA  +{0} FLUX  ·  JEFE +{1}
+142	NORMAL
+143	ÉLITE
+144	JEFE
+145	HANGAR
+146	PLANETAS
+147	Derrota al jefe de {0} para conseguir el dado {1}
+148	El dado {0} aún no está en tu mano
+149	Supera el NIVEL {0} para desbloquear {1}
+150	{0} está bloqueado
+151	No tienes suficiente Flux
+152	VACÍO
+153	DADO {0}  ·  {1}
+154	DADO {0}  ·  HUECO VACÍO
+155	Empieza en el dado con nivel 1.
+156	Elige una cara abajo. Reemplaza una cara vacía del dado {0} al inicio de cada nivel.
+157	Tienes {0} Flux. Una cara se compra una vez y va en un dado a la vez.
+158	EN {0}
+159	NV {0}
+160	EQUIPADO
+161	EQUIPAR
+162	Enemigos +{0}%
+163	PV enemigos +{0}%
+164	+{0} PV tras cada oleada
+165	Empieza con {0} de escudo
+166	Los dados vuelven un {0}% más rápido
+167	+{0} de daño de impacto
+168	+{0} dado en mano
+169	+{0}% de chatarra
+170	+{0} carta a elegir
+171	{0} carta de cara gratis en la tienda por partida
+172	+{0}% de cristales
+173	Lanzamientos firmes +{0}% de alcance
+174	Vuelve un {0}% más rápido
+175	+{0}% de poder de caras
+176	Alcance firme +{0} m
+177	Empieza la partida con {0} de chatarra
+178	DADOS
+179	NÚCLEO
+180	ATRÁS
+181	Derrota al jefe de {0}
+182	No tienes suficientes cristales
+183	{0} para desbloquear el rango {1}
+184	Rango máximo alcanzado
+185	Primero necesitas {0}
+186	otra mejora
+187	RANGO {0} / {1}
+188	Siguiente rango: {0}
+189	Todos los rangos abiertos
+190	DADO
+191	Cada dado tiene sus propias mejoras. Elige un dado arriba.
+192	Las mejoras son permanentes. Cada jefe abre un nuevo rango.
+193	{0}\nSiguiente: {1}
+194	MÁX
+195	RANGO {0}
+196	DÍA {0}
+197	Día {0}: {1}
+198	Todas las tareas hechas: {0}
+199	Cofre diario: {0}
+200	+{0} cristales, +{1} Flux
+201	+{0} cristales
+202	+{0} Flux
+203	TOMA
+204	HECHO
+205	IR
+206	Completa las {0} tareas
+207	COFRE DIARIO
+208	COFRE ABIERTO
+209	{0} y una cara para probar en tu próximo nivel
+210	{0} estaba en tu primer nivel de hoy. Vuelve mañana.
+211	¡Prueba {0} en tu próximo nivel!
+212	Vuelve mañana.
+213	VER ANUNCIO
+214	ABRIR
+215	Nuevo día en {0} h {1} min
+216	Nuevo día en {0} min
+217	Juega {0} niveles
+218	Gana {0} niveles
+219	Derrota a {0} enemigos
+220	Consigue {0} estrellas
+221	Gana un nivel con 3 estrellas
+222	Supera {0} oleadas
+223	Compra {0} mejora en el Mercado
+224	No tienes suficiente chatarra
+225	El núcleo tiene la vida completa
+226	Toca un precio para comprar. Los precios suben con cada compra.
+227	LLENO
+228	GRATIS
+229	Cara
+230	+{0}%
+231	Poder de dados
+232	AHORA +{0}%
+233	ESTA PARTIDA
+234	+{0}% de daño\nImpacto y caras
+235	PODER
+236	JEFE: {0}
+237	NUEVO ENEMIGO: {0}
+238	Oleada 1 en {0}
+239	¡JEFE!
+240	¡OLEADA GIGANTE!
+241	Nivel {0}
+242	{0}  ·  Jefe
+243	{0}  ·  Ataque final
+244	{0}  ·  Oleada {1}/{2}
+245	PREPÁRATE
+246	JEFE EN {0}
+247	ATAQUE FINAL EN {0}
+248	OLEADA GIGANTE EN {0}
+249	Siguiente oleada en {0}
+250	CAPARAZÓN
+251	DADO {0} TRAGADO
+252	DADO {0} ROBADO
+253	{0} s
+254	FIRME  ·  ESTA CARA
+255	SALVAJE  ·  CARA ALEATORIA
+256	RUEDA POR ENCIMA
+257	IGUALES = SUBE DE NIVEL
+258	LLENA UNA CARA VACÍA
+259	JUGAR NIVEL {0}
+260	NUEVO: PELIGRO
+261	ARRASTRA AL HUECO DE OBJETO
+262	LAS BAJAS DAN CHATARRA
+263	SEGUNDA OPORTUNIDAD
+264	PLANETA 1
+265	LANZAR
+266	NÚCLEO CAÍDO
+267	Sigue desde esta oleada: el núcleo vuelve al 50% y se eliminan los enemigos del muro.
+268	CONTINUAR
+269	RENDIRSE
+270	DIARIO
+271	CALENDARIO DE ACCESO
+272	TAREAS DE HOY
+273	DESHACER
+274	SALTAR
+275	CANCELAR
+276	EMPIEZA MÁS ARRIBA, LANZA MÁS LEJOS
+277	CARAS PERMANENTES
+278	Una cara por dado
+279	HUECO VACÍO
+280	QUITAR
+281	EMPEZAR
+282	SUMINISTROS
+283	Alcanzado
+284	Bajas
+285	Mejor golpe
+286	Tiempo
+287	SIGUIENTE PLANETA
+288	REINTENTAR
+289	MEJORAS PERMANENTES
+290	OLEADA 1 SUPERADA
+291	OLEADA 2
+292	Oleada 1 en 3
+293	Sector 1
+294	Las 9 oleadas
+295	Núcleo Agrietado: el núcleo empieza al 75%
+296	Solo 2 cartas a elegir
+297	Élites ×2
+298	Los enemigos tienen un 30% más de PV
+299	Los enemigos van un 20% más rápido
+300	Última Defensa: Ataque final ×2
+301	Botín Escaso: chatarra -25%
+302	Blindados: daño de impacto -30%
+303	Sin mejoras
+304	Prisas: 5 s entre oleadas
+305	Dados Pesados: vuelven un 30% más lento
+306	Precios de tienda +25%
+307	Manos Temblorosas: alcance firme menor
+308	Baja gravedad: los dados vuelan más tiempo y más lejos
+309	Hielo: los dados se deslizan más
+310	Carriles de viento: el viento arrastra los dados
+311	Grietas de lava: las erupciones queman enemigos y lanzan dados
+312	BAJA GRAVEDAD: LANZA MÁS SUAVE
+313	HIELO: LOS DADOS SE DESLIZAN MÁS
+314	EL VIENTO EMPUJA LOS DADOS EN EL AIRE
+315	LAS GRIETAS LANZAN TUS DADOS
+316	JEFE: LANZA ENCIMA DE ÉL
+317	JEFE: USA CARAS DE ÁREA
+318	ROMPE SU ESCUDO
+319	GOLPÉALO PRIMERO
+320	RESISTE LA CONGELACIÓN
+321	RUEDA BAJO HACIA ÉL
+322	EXPLOTA EN LA BARRERA
+323	LAS GRIETAS NO LO QUEMAN
+324	RÓMPELO PRIMERO
+325	LANZA POR DELANTE
+326	SE DIVIDE AL MORIR
+327	LANZA ENCIMA DE ÉL
+328	GOLPÉALO FUERA DEL VIENTO
+329	Baja Gravedad
+330	Prismas
+331	Élite de Cristal
+332	Estrecho
+333	Campo de Cristal
+334	Jefe
+335	Hielo Fino
+336	Muros de Hielo
+337	Élite Congelada
+338	Deslizamiento
+339	Congelados
+340	Ventisca
+341	Entrenamiento
+342	Carga Saqueadora
+343	Muro de Tanques
+344	Caza de Élites
+345	Rebote
+346	Ataque Aéreo
+347	Asedio
+348	Brisa
+349	Vientos Cruzados
+350	Élite de la Tormenta
+351	Viento a Favor
+352	Tempestad
+353	Suelo Ardiente
+354	Grieta
+355	Élite Ígnea
+356	Basalto
+357	Caldera
+358	Baja gravedad: los dados vuelan más tiempo y más lejos, y los enemigos salen despedidos más lejos. Lanza más suave.
+359	Los guardianes protegen con escudo a los enemigos cercanos. Rómpelos primero.
+360	Los prismas de cristal rebotan tus dados con fuerza. Haz carambolas con ellos.
+361	Cada oleada gigante trae el doble de élites.
+362	Un pasillo estrecho entre muros de cristal. Haz rebotar tus dados por él.
+363	Los soldados de cristal llevan su propio escudo. Rómpelo y luego al soldado.
+364	Todo a la vez, en un campo de cristales.
+365	La máquina de asedio de cristal flota sobre la roca. Derríbala.
+366	En el hielo los dados se deslizan más. Lanza más suave sobre el hielo.
+367	Los insectos blindados se rompen en esquirlas al morir. Usa daño de área.
+368	Bloques de hielo bordean los lados. Haz carambolas con tus dados.
+369	Un pasillo estrecho de hielo. Desliza tus dados hacia el enjambre.
+370	Los soldados helados ignoran la congelación.
+371	Todo a la vez, en el hielo más resbaladizo.
+372	La máquina de asedio helada guarda la luna. Derríbala.
+373	Lanza tus dados al enjambre. Llena caras vacías y une las iguales.
+374	Los saqueadores zigzaguean rápido. Lanza por delante de ellos.
+375	Los tanques escudo bloquean disparos de frente. Lanza los dados encima de ellos.
+376	Bloques de rebote estrechan el pasillo. Haz carambolas con ellos.
+377	Los mensajeros voladores se detienen y disparan desde lejos. Derríbalos primero.
+378	Todos atacan a la vez.
+379	La máquina de asedio del enjambre ha llegado. Derríbala.
+380	Los carriles de viento empujan los dados en el aire. Mira las flechas o rueda bajo con lanzamientos firmes.
+381	Los caminantes del viento soplan los dados en el aire. Rueda bajo o usa caras de área.
+382	Dos carriles de viento soplan en sentidos opuestos. Curva tus dados hacia el enjambre.
+383	Un viento a favor en el centro lleva tus dados lejos. Lanza más suave en él.
+384	Los mensajeros de la tormenta vuelan con el viento. Atrápalos fuera de los carriles.
+385	Todo a la vez. El carril central tiene ráfagas: espera la calma.
+386	La máquina de asedio de la tormenta cabalga el vendaval. Derríbala.
+387	Las grietas de lava entran en erupción por turnos. Queman enemigos y lanzan tus dados.
+388	Sabuesos rápidos e ignífugos. Mátalos antes de la barrera: allí explotan.
+389	Una línea de grietas divide el campo. Retén al enjambre sobre ella.
+390	Columnas de basalto bordean los lados. Haz carambolas con tus dados.
+391	Los saqueadores ígneos cruzan las grietas sin daño.
+392	Todo a la vez, en el cráter más ardiente.
+393	La máquina de asedio ígnea surge del cráter. Derríbala.
+394	PV del Núcleo
+395	Buscacristales
+396	Impacto
+397	Poder
+398	Recarga
+399	Firmeza
+400	Cuarta Carta
+401	Cara Gratis
+402	Chatarrero
+403	Ventaja Inicial
+404	Escudo Inicial
+405	Cura por Oleada
+406	Luna Natal
+407	LUNA NATAL
+408	Luna Helada
+409	Mundo Volcánico
+410	Roca de Cristal
+411	Gigante Tormenta
+412	Gólem de Chatarra
+413	Fauces Glaciales
+414	Coloso de Ceniza
+415	Titán Prismático
+416	El Apostador
+417	Soldado
+418	Soldado de Élite
+419	Saqueador
+420	Tanque Escudo
+421	Tanque Escudo de Élite
+422	Mensajero Volador
+423	Soldado Helado
+424	Astillador
+425	Esquirla
+426	Sabueso de Magma
+427	Saqueador Ígneo
+428	Soldado de Cristal
+429	Guardián Prismático
+430	Caminante del Viento
+431	Mensajero de la Tormenta
+432	Reptador de Chatarra
+433	Vacía
+434	Explosión Plasma
+435	Crionova
+436	Rayo en Cadena
+437	Onda Expansiva
+438	Bomba de Fusión
+439	Nube Ácida
+440	Escudo
+441	Torreta
+442	Gemelo
+443	Vórtice
+444	Sobrecarga
+445	Reciclaje
+446	Glaciar
+447	Erupción
+448	Levitación
+449	Vendaval
+450	Lastre
+451	Pulso Firme
+452	Imán
+453	Eco de la Suerte
+454	Chispa Vacía
+455	CHI
+456	ECO
+457	IMÁ
+458	FIR
+459	LAS
+460	Eco
+461	Pesado
+462	Pegajoso
+463	×2
+464	×3
+465	Normal
+466	Peligro
+467	Astilladores
+468	Sabuesos de Magma
+469	Saqueadores Ígneos
+470	Guardianes Prismáticos
+471	Caminantes del Viento
+472	Mensajeros de la Tormenta
+473	MANDO
+474	¡HECHO!
+475	SIGUIENTE
+476	¡DEFIENDE!
+477	El Núcleo
+478	Los dados
+479	Nuestro último puesto. El enjambre está a las puertas.
+480	El corazón de nuestra base. Si cae el Núcleo, cae la base.
+481	Nuestra única arma. Lánzalos, aplasta al enjambre, potencia sus caras.
+482	EL NÚCLEO
+483	TUS DADOS
+484	El enjambre llegó a {0}. ¡Aguanta la línea!
+485	MISIÓN {0}/{1}
+486	MISIÓN
+487	Tirón corto: lanzamiento FIRME
+488	Tirón largo: lanzamiento SALVAJE
+489	Empieza más arriba, lanza lejos
+490	Pon una cara nueva en tu dado
+491	Une caras iguales para subirlas de nivel
+492	Rueda un dado sobre una plataforma
+493	Destruye un Tanque Escudo
+494	Misiones cumplidas. ¡Ahora protege el Núcleo!
+495	EL NÚCLEO: MANTENLO VIVO
+496	EL DADO VOLVIÓ: LANZA OTRA VEZ
+497	EN LA BARRERA, GOLPEAN AL NÚCLEO
+498	×2: DOBLE PODER EN ESTE LANZAMIENTO
+499	×3: TRIPLE PODER EN ESTE LANZAMIENTO
+500	PEGAJOSO: EL DADO SE QUEDA DONDE CAE
+501	ECO: LA CARA SE ACTIVA DOS VECES
+502	PESADO: GOLPEA MÁS FUERTE, EMPUJA MÁS LEJOS
+503	LAS BAJAS DAN CHATARRA: GÁSTALA AQUÍ
+504	PELIGRO: MISMOS NIVELES, MÁS DIFÍCILES
+505	MEJORA: SUBE DE NIVEL CUALQUIER CARA
+506	REPARAR: CURA EL NÚCLEO
+507	II, III: UNA CARA MÁS FUERTE
+508	SALTAR: SIN CARTA ESTA VEZ
+509	LOS CRISTALES COMPRAN PODER PERMANENTE
+510	EL FLUX COMPRA CARAS PERMANENTES
+511	VUELVE CADA DÍA Y GANA PREMIOS
+512	REÚNE ESTRELLAS, ABRE COFRES
+513	ELIGE UN PLANETA, SUPERA TU RÉCORD
+514	CRISTALES: MEJORAS PERMANENTES EN EL MERCADO
+515	FLUX: CARAS PERMANENTES EN EL HANGAR, CONTINUAR
+516	FLUX: CONTINUAR · CARAS PERMANENTES EN EL HANGAR TRAS EL PRIMER JEFE
+517	CHATARRA: SE GANA CON BAJAS, SE GASTA EN ESTA PARTIDA
+518	MANDO · {0}
+519	MANDO · Bien hecho. La base resiste.
+520	Detenlos antes de la barrera. Hazte más fuerte en el Mercado.
+521	{0} ha pasado: lanza encima de él y sigue golpeando.
+522	{0} es rápido: lanza por delante de él.
+523	{0} bloquea de frente: lanza encima de él.
+524	{0} dispara desde lejos: golpéalo primero.
+525	{0} explota en la barrera: detenlo pronto.
+526	{0} se divide al morir: acaba con los trozos.
+527	{0} protege a los demás: rómpelo primero.
+528	{0} tiene escudo de cristal: rómpelo primero.
+529	{0} camina con el viento: rueda bajo hacia él.
+530	{0} resiste la congelación: usa caras de daño.
+531	{0} golpea fuerte: derríbalo primero.
+532	{0} llegó a la barrera: golpea al grupo antes.
+533	Vacía: llénala con una carta.
+534	Potencia tu siguiente lanzamiento.
+535	Una gran explosión tras una mecha corta.
+536	Salta de enemigo en enemigo.
+537	Abre una grieta que hace estallar la zona.
+538	Hace estallar a los enemigos donde cae.
+539	Congela a los enemigos en su sitio.
+540	Un carril de viento que empuja a los enemigos.
+541	Un campo de hielo que frena a los enemigos.
+542	Paga tus Suministros.
+543	Eleva a los enemigos y luego los estrella.
+544	Una nube que daña con el tiempo.
+545	Protege el Núcleo unos segundos.
+546	Gana tiempo: empuja a los enemigos.
+547	Se queda y dispara a los enemigos cercanos.
+548	Dos lanzamientos en uno.
+549	Junta a los enemigos para tu próximo golpe.
+550	CÓMO JUGAR
+551	LANZAR
+552	Tira hacia atrás desde cualquier punto de la parte baja de la pantalla y suelta. Cuanto más largo el tirón, más lejos vuela el dado.
+553	FIRME O SALVAJE
+554	Tirón corto: FIRME, sale la cara de arriba. Tirón largo: SALVAJE, vuela más lejos pero la cara es aleatoria.
+555	CARAS Y ELECCIÓN
+556	Tras cada oleada, elige una carta y ponla en una cara vacía de un dado. Esa cara se activa cuando cae hacia arriba.
+557	UNIR
+558	Pon una cara sobre la misma cara para subirla de nivel. II y III son más fuertes.
+559	PLATAFORMAS
+560	Rueda un dado sobre una plataforma del campo: poder ×2 y ×3, Pegajoso lo detiene, Eco repite, Pesado golpea más fuerte.
+561	Los enemigos que llegan a la barrera golpean el Núcleo. Si cae el Núcleo, la partida termina. Golpéalos antes de que lleguen.
+562	CRISTALES, FLUX, CHATARRA
+563	Cristales: mejoras permanentes en el Mercado. Flux: caras permanentes en el Hangar. Chatarra: Suministros durante la partida.
+564	Cada planeta tiene una regla: hielo, grietas de lava, baja gravedad, viento. Las estrellas abren cofres; vence al jefe para desbloquear Peligro.
+565	INFINITO
+566	Infinito
+567	Las oleadas nunca terminan. ¿Cuánto aguantarás?
+568	Las oleadas nunca terminan. Sin premios, solo récords: ¿hasta dónde llegarás?
+569	MEJOR: OLEADA {0}
+570	{0} BAJAS
+571	Mejor golpe {0}  ·  Más largo {1}
+572	Aún no hay récord
+573	Llega a {0} en la campaña
+574	JUGAR
+575	Infinito  ·  Oleada {0}
+576	Mejor {0}
+577	¡NUEVO RÉCORD!
+578	NUEVO RÉCORD: OLEADA {0}
+579	NUEVO RÉCORD: {0} BAJAS
+580	NUEVO RÉCORD: MEJOR GOLPE {0}
+581	NUEVO RÉCORD: TIEMPO {0}
+582	Oleada {0}
+583	Salir termina la partida; tu récord se guarda.
+584	ENTENDIDO
+585	Cara permanente
+586	Una cara comprada aquí está en tu dado al inicio de cada nivel, en lugar de una cara vacía.
+587	El Flux es escaso
+588	El Flux sale de jefes, cofres de estrellas, el Diario y anuncios del Mercado. Una cara cuesta 120; Continuar también cuesta Flux. Elige una cara que vayas a usar en muchos niveles.
+589	Cámbiala cuando quieras
+590	Compras una cara una vez. Va en un dado a la vez; muévela o quítala cuando quieras, gratis.
+591	Compra una cara en el Hangar con Flux: empieza en un dado en cada nivel. El Flux es escaso; mueve o quita la cara cuando quieras, gratis.
+592	Tu año de nacimiento
+594	Introduce un año válido.
+595	Aviso de privacidad
+596	Responsable del tratamiento: Yemre Games\n\nEl juego usa el servicio Google AdMob para mostrar anuncios. Con este fin, Google recoge automáticamente el ID de publicidad de su dispositivo, su ubicación aproximada obtenida a partir de su dirección IP e información sobre sus interacciones con los anuncios, y los trata en servidores fuera de su país para mostrar y medir anuncios y prevenir abusos. Su progreso en el juego se guarda solo en su dispositivo.\n\nLos anuncios personalizados solo se muestran si usted ha dado su consentimiento explícito; no se muestran anuncios personalizados a usuarios menores de 18 años. Si no da su consentimiento explícito, el juego seguirá mostrando anuncios; sin embargo, estos se seleccionan en función del contenido del juego y de su ubicación aproximada, no de sus intereses, y su ID de publicidad se trata únicamente para limitar la frecuencia de los anuncios, elaborar informes agregados y prevenir abusos.\n\nSi da su consentimiento explícito, se recoge información sobre cómo juega e informes de errores, junto con identificadores de la app y del dispositivo, a través de los servicios Google Firebase (Google Analytics for Firebase y Firebase Crashlytics) para mejorar el juego y corregir errores, y se trata en servidores fuera de su país. Estos datos no se recogen de usuarios menores de 18 años ni de usuarios que no han dado su consentimiento explícito. Al iniciarse, el juego descarga de nuestro sitio web un archivo con ajustes del juego (como valores de dificultad); aparte de la información técnica de conexión necesaria para cualquier solicitud por internet (como su dirección IP), no se envía ningún identificador con esta solicitud.\n\nEl tratamiento de datos personales para anuncios personalizados y para datos de mejora del juego se basa en su consentimiento explícito. El tratamiento de datos personales para anuncios no personalizados se basa en nuestro interés legítimo en mantener el juego, que se ofrece gratis, mediante los ingresos por publicidad, conforme al artículo 5(2)(f) de la Ley turca de Protección de Datos Personales n.º 6698 (la «Ley»).\n\nPuede ejercer sus derechos según la normativa de protección de datos aplicable, incluido el artículo 11 de la Ley, escribiendo a la dirección de correo electrónico indicada arriba. Encontrará más detalles en la Política de privacidad.
+597	LO HE LEÍDO
+598	Anuncios personalizados
+600	DOY MI CONSENTIMIENTO
+601	NO DOY MI CONSENTIMIENTO
+602	ESPERA…
+603	PREFERENCIAS DE ANUNCIOS
+604	Datos para mejorar el juego
+606	SE NECESITA INTERNET
+607	CARGANDO ANUNCIO…
+608	NO HAY ANUNCIO AHORA, PRUEBA LUEGO
+609	×2 CRISTALES  +{0}
+610	Anuncio ×2
+611	CARTAS NUEVAS
+612	VER
+613	Gratis con un anuncio  ·  quedan {0}/{1} hoy
+614	PREMIOS DIARIOS DESBLOQUEADOS
+615	LICENCIAS
+616	CARAS
+617	ESTILO
+618	METAS
+619	ASPECTOS DE DADO
+620	Para el dado elegido
+621	ESTELAS DE LANZAMIENTO
+622	Todos los dados
+623	LÍNEA DE MIRA
+624	MAESTRÍA DE CARAS
+625	Usa una cara en partidas y luego domínala con cristales. Solo estética.
+626	PREDETERMINADO
+627	DOMINADO
+628	{0} está totalmente dominada
+629	Usa {0} {1} veces más en partidas
+630	Domina {0} (jefe de Peligro III)
+631	Completa {0} desafíos diarios
+632	Premio de logro
+633	Tienes {0} Flux y {1} cristales. Los estilos solo cambian el aspecto.
+634	Brasa
+635	Escarcha
+636	Tóxico
+637	Vacío
+638	Oro
+639	Obsidiana
+640	Piedra Lunar
+641	Magma
+642	Prisma
+643	Retador
+644	Campeón
+645	Chispa
+646	Ion
+647	Plasma
+648	Fantasma
+649	Cometa
+650	Cian
+651	Lima
+652	Rosa
+653	DESAFÍO DIARIO
+654	REPETIR
+655	Hecho hoy.
+656	Racha {0} · Mejor {1}
+657	Derrota al jefe de {0} para desbloquear
+658	¡COMPLETADO!
+659	FALLIDO
+660	RACHA: {0} DÍAS
+661	DESAFÍOS COMPLETADOS: {0}
+662	YA COMPLETADO HOY
+663	LOGRO: {0}
+664	ESTILO NUEVO: {0}
+665	Nuevo desafío mañana.
+666	Inténtalo de nuevo. El desafío de hoy cuenta cuando ganes.
+667	Premio: {0}
+668	{0} de {1} logros
+669	Primera Victoria
+670	Gana un nivel
+671	Rompelunas
+672	Derrota al jefe de Luna Natal
+673	Conquistador
+674	Derrota a los 5 jefes de planeta
+675	Coleccionista de Estrellas
+676	Consigue 60 estrellas
+677	Maestro de Estrellas
+678	Consigue las 120 estrellas
+679	Hacia el Peligro
+680	Supera un nivel de Peligro
+681	Maestro del Planeta
+682	Domina un planeta (jefe de Peligro III)
+683	Gran Maestro
+684	Domina los 5 planetas
+685	Exterminador
+686	Derrota a 1000 enemigos
+687	Aniquilador
+688	Derrota a 10 000 enemigos
+689	Resistencia
+690	Llega a la oleada 20 en Infinito
+691	Inquebrantable
+692	Llega a la oleada 40 en Infinito
+693	Adepto
+694	Domina una cara
+695	Virtuoso
+696	Domina totalmente una cara
+697	Luchador Diario
+698	Completa 7 desafíos diarios
+699	En Racha
+700	Completa desafíos diarios 7 días seguidos
+701	Coleccionista
+702	Ten 5 estilos
+703	Arsenal
+704	Ten 8 caras permanentes
+705	aspecto de dado
+706	estela de lanzamiento
+707	línea de mira
+708	NOTIFICACIONES
+709	¿Te avisamos cuando tus premios diarios estén listos?
+710	Como mucho una vez al día, nunca los días que juegas.
+711	SÍ
+712	AHORA NO
+713	Premios diarios
+714	Premios diarios y tu próxima meta, como mucho una vez al día.
+715	Tus premios diarios están listos
+716	Te esperan el premio del calendario, el cofre diario y el desafío diario.
+717	Te esperan el premio del calendario y el cofre diario.
+718	Nueva mejora disponible
+719	Tienes cristales para una mejora. ¡Potencia tus dados!
+720	Tus dados están listos
+721	¿Vuelves al asedio?
+722	El nivel {0} te espera.
+723	El jefe sigue en pie: {0}
+724	Te esperan niveles de Peligro y récords del Infinito.
+725	Gana un nivel de Peligro
+726	Derrota a un jefe
+727	Activa caras {0} veces
+728	Gana con una cara permanente
+729	Consigue {0} cristales
+730	Nueva tarea: {0}
+731	Cofre semanal
+732	Cofre semanal: {0}
+733	Cofre de la semana pasada: +{0} cristales, +{1} Flux
+734	Cofre de la semana pasada: +{0} cristales
+735	Cofre de la semana pasada: +{0} Flux
+736	{0}  NV {1}
+737	Los niveles de cara son permanentes. Cada jefe sube el límite de nivel.
+738	{0} para subir el límite de nivel
+739	Límite de nivel máximo alcanzado
+740	{0} ya está en esta cara
+741	Empieza en el dado con nivel {0} (Mercado).
+742	REINTENTAR CON AYUDA  -{0}%
+743	AYUDA ACTIVA: PV ENEMIGOS -{0}%
+744	NIVELES DE CARA
+745	Mejora tus caras en el Mercado con cristales, del nivel 1 al 5. Cada jefe que vences sube el límite de nivel.
+746	Lanza tus dados al enjambre. Llena las caras vacías con caras nuevas.
+747	Sin regla de planeta
+748	REINTENTAR NIVEL {0}
+749	NUEVA VERSIÓN
+750	Hay una nueva versión de Dice Bastion lista.
+751	ACTUALIZAR
+752	MÁS TARDE
+753	ACTUALIZACIÓN LISTA
+754	Reinicia el juego para terminar la actualización.
+755	ACTUALIZACIÓN NECESARIA
+756	Esta versión ya no es compatible. Actualiza para seguir jugando.
+757	TIRÓN CORTO: FIRME  ·  ESTA CARA
+758	TIRÓN LARGO: SALVAJE  ·  CARA ALEATORIA
+759	¡Bienvenido!
+760	Año de nacimiento
+761	Dice Bastion lo publica Yemre Games. El juego es gratis y se mantiene con anuncios; Google, que muestra los anuncios, usa algo de información del dispositivo para ello.
+762	Aviso de privacidad ›
+763	Detalles ›
+764	Dos preguntas rápidas
+765	Una pregunta rápida
+766	¿Quieres que los anuncios se elijan según tus intereses? Si dices que no, verás la misma cantidad de anuncios, solo que no elegidos para ti. (Google usa tu ID de publicidad para esto; los datos se tratan fuera de tu país.)
+767	¿Quieres ayudarnos a mejorar el juego enviando estadísticas de juego e informes de errores a Google? (Los datos se tratan fuera de tu país.)
+768	Puedes cambiarlo cuando quieras en Ajustes > Preferencias de anuncios.
+769	NO
+770	PODER ×2
+771	PODER ×3
+772	PEGAJOSO: SE QUEDA DONDE CAE
+773	ECO: CARA DOS VECES
+774	PESADO: GOLPEA MÁS FUERTE
+775	FX DE PANTALLA
+776	EL DADO GOLPEA TODO A SU PASO
+777	LA CARA DE ARRIBA DESATA SU PODER
+778	Tirón corto: el dado cae cerca y vuelve antes.
+779	El tirón corto mantiene la cara de arriba. El largo da una cara aleatoria.
+780	El dado daña a cada enemigo que golpea en su camino.
+781	Mejora tus caras en la pestaña CARAS del Mercado para que golpeen más fuerte.
+782	Rueda el dado sobre las plataformas ×2 y ×3 para potenciar ese lanzamiento.
+783	¿Perdiste un nivel? Compra mejoras permanentes con cristales en el Mercado.
+784	ENTRENAMIENTO {0}/{1}
+785	Toca encima del dado, tira hacia abajo y suelta. El tirón largo lanza lejos.
+786	Tirón largo: el dado vuela lejos y la cara es aleatoria.
+787	¡Robots en el Núcleo! El tirón corto lanza el dado cerca y mantiene la cara de arriba.
+788	Tirón corto: la cara de arriba sigue igual.
+789	¡Te toca! Detén a los robots.
+790	¡Entrenamiento completado!
+791	Mantén el dedo, tira hacia abajo y luego suelta.
+792	Tira más hacia abajo para un lanzamiento largo.
+793	¡Demasiado! Tira solo un poco hacia abajo.
+794	Apunta a los robots: tira recto hacia abajo.
+795	Lanza cerca de los robots con un tirón corto.
+796	Primer Contacto
+797	Tira lejos hacia abajo y suelta.
+798	Tirón corto: la cara de arriba se queda.
+799	El icono del anillo es la cara que saldrá.
+800	Tres preguntas rápidas
+801	¿Podemos compartir con Meta (Facebook, Instagram) que instalaste y abriste el juego, para medir nuestros anuncios allí? (Meta usa tu ID de publicidad; los datos se tratan fuera de tu país.)
+802	Meta: Si tiene 18 años o más, se encuentra fuera del EEE, el Reino Unido y Suiza y da su consentimiento explícito, el SDK de Meta envía a Meta Platforms la información de que instaló y abrió el juego, junto con su ID de publicidad y datos del dispositivo, para medir y mejorar nuestros anuncios en Facebook e Instagram; estos datos se tratan en servidores fuera de su país. La base jurídica es su consentimiento explícito. Sin su consentimiento, el SDK de Meta no se inicia y no se envía ningún dato a Meta. Puede retirar su consentimiento en cualquier momento en Ajustes > Preferencias de anuncios.
+803	Tu elección
+804	Si lo permites:
+805	Los anuncios se eligen según tus intereses (Google)
+806	Se envían estadísticas de juego e informes de errores para mejorar el juego (Google)
+807	Se comparte que instalaste y abriste el juego para medir nuestros anuncios (Meta: Facebook, Instagram)
+808	Se usan tu ID de publicidad e identificadores del dispositivo; los datos se procesan fuera de tu país. Si dices que no, verás la misma cantidad de anuncios y todo el juego sigue disponible.
+809	ACEPTAR TODO
+810	RECHAZAR TODO
+811	Elegir uno por uno ›
+812	El envío de datos a Meta se detiene por completo la próxima vez que abras el juego.
+813	Derrota al jefe de {0}
+814	Tu récord en Infinito te espera.
+815	Cada planeta tiene una regla: hielo, chimeneas de lava, baja gravedad, viento. Las estrellas abren cofres; derrota al jefe para llegar al siguiente planeta.
+816	Difícil
+817	Muy difícil
+818	Extremo
+819	Congela {0} s, {1} m, luego ralentiza\n{2} de daño
+820	Llena Overdrive un {0} %\nOverdrive: las seis caras atacan
+821	OD
+822	LISTO
+823	COMBO ×{0}
+824	MEGA COMBO ×{0}
+825	ULTRA ×{0}
+826	¡DOBLES!
+827	¡TRIPLES!
+828	La misma cara en dos dados
+829	Overdrive listo
+830	OVERDRIVE LISTO
+831	Tu próximo dado llama un ataque orbital
+832	ATAQUE ORBITAL
+833	¡OVERDRIVE LISTO! Lanza: la nave nodriza ataca.
+834	Derrota robots para volver a llenar la barra.
+835	COMANDANTE
+836	¡Los robots aterrizan en nuestra luna! Detenlos antes de que lleguen al Núcleo.
+837	¡Buen tiro! De cerca, tú eliges la cara.
+838	La nave nodriza está en órbita. ¡Cuando la barra esté llena, llámala!
+839	Ahí vienen. ¡Mantén la línea, cadete!
+840	Bien hecho, cadete. Defender el Núcleo es tu misión.
+841	OVERDRIVE
+842	Derrota robots para llenar la barra de la izquierda. Cuando esté llena, tu próximo dado llama un ataque orbital: las seis caras golpean desde el cielo.
+843	DOBLES Y COMBOS
+844	Dos dados con la misma cara: DOBLES, esa cara ataca dos veces. Muchos robots a la vez: COMBO, y la barra se llena más rápido.
+845	Supera el nivel {0}
+846	Aurora
+847	Ceniza
+848	Cuarzo
+849	Trueno
+850	Tira un poco hacia abajo y suelta.
+851	¡Otra vez! Otra cara.
+852	¡Otra vez, lejos!
+853	Lejos, el dado rueda. ¡Puede salir cualquier cara!
+854	¡Buen tiro!
+855	¡COMPRADO!
+856	REPETIR TUTORIAL
+857	MAESTRÍA
+858	Tienes {0} cristales. La maestría solo cambia el aspecto.
+859	JEFE: {0}% DE VIDA
+860	ÚLTIMA OLEADA · QUEDAN {0} ROBOTS
+861	SIGUIENTE · NIVEL {0}
+862	NIVELES RESTANTES: {0}
+863	DADO EXTRA
+864	NUEVO PLANETA: {0}
+865	Mañana: {0}
+866	SIGUIENTE: {0}
+867	Próxima recompensa: {0}
+868	SONIDO Y SENSACIÓN
+869	JUEGO
+870	PRIVACIDAD
+871	HUECO DEL HANGAR NV {0}
+872	HUECO DEL HANGAR NV {0} DESBLOQUEADO
+873	+{0} CRISTALES
+874	HUECO NV {0}/{1}
+875	SIGUIENTE: CARA +{0} NIVEL
+876	CARA +{0} NIVEL
+877	Supera el NIVEL {0} para desbloquear el hueco nivel {1}
+878	Empieza en el dado con nivel {0} (Mercado {1} + hueco {2}).
+879	TOCA PARA ABRIR
+880	RECOGER
+881	COFRE DE ESTRELLAS
+882	PRIMER COFRE
+883	COFRE SEMANAL
+884	¡ABIERTO!
+885	PRUÉBALA HOY
+886	MEJORA DE CARA
+887	CRISTALES + MEJORA DE CARA
+888	Mejora tus caras en la pestaña NIVELES DE CARA del Mercado para que golpeen más fuerte.
+889	Compra una cara en el Hangar con Flux: empieza en un dado en cada nivel. Mejora el hueco con Flux y empezará más alta. Muévela o quítala gratis cuando quieras.
+890	Mejora tus caras en el Mercado con cristales, del nivel 1 al 5. Los cofres de estrellas también dan niveles gratis. Cada jefe que vences sube el límite de nivel.

@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 97cccbf0b5a8d5248bdbeb4a77e8e081, type: 3}
+  m_Name: Face_Levitate
+  m_EditorClassIdentifier: DiceSiege.Runtime::DiceSiege.Data.Faces.LevitateFace
+  id: levitate
+  displayName: Levitate
+  blurb: Lifts enemies, then slams them down.
+  color: {r: 0.4, g: 0.95, b: 0.8, a: 1}
+  faceMaterial: {fileID: 2100000, guid: ab4f534944b418942aaa22c922d0bcf3, type: 2}
+  icon: {fileID: 2800000, guid: f7ccae89ed78b654693c70a249ef8a96, type: 3}
+  cue: {fileID: 11400000, guid: 5d5de3915ef95024d8ff73088076ad06, type: 2}
+  sky: 4
+  basePower: 20
+  levelMultipliers:
+  - 0.75
+  - 1
+  - 1.3
+  - 1.65
+  - 2
+  draftWeight: 1
+  radius: 2.2
+  duration: 2.5
+  height: 1.2
+  landCue: {fileID: 11400000, guid: 3cea4281c2b4c82458ca6207efb7bb2b, type: 2}
+  hoverCue: {fileID: 11400000, guid: 72150a66019dd9145895a45e9b75e11d, type: 2}

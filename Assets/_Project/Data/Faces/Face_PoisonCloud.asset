@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 067d273c2b695584d9443c254c5233bf, type: 3}
+  m_Name: Face_PoisonCloud
+  m_EditorClassIdentifier: DiceSiege.Runtime::DiceSiege.Data.Faces.PoisonCloudFace
+  id: poison_cloud
+  displayName: Acid Cloud
+  blurb: A cloud that hurts over time.
+  color: {r: 0.542, g: 0.868, b: 0.132, a: 1}
+  faceMaterial: {fileID: 2100000, guid: 96ebf7931a5321b468ebd550520a13fc, type: 2}
+  icon: {fileID: 2800000, guid: b0b07ef233574004386dc397246ad015, type: 3}
+  cue: {fileID: 11400000, guid: f396cabee8a45144bb3782b50472f1b1, type: 2}
+  basePower: 6
+  levelMultipliers:
+  - 0.75
+  - 1
+  - 1.3
+  - 1.65
+  - 2
+  draftWeight: 1
+  radius: 3
+  duration: 5
+  tick: 0.5
+  hitsFlying: 1
+  loopCue: {fileID: 11400000, guid: df0a62ae83947b1489e675fdf426174b, type: 2}
