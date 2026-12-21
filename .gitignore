@@ -74,13 +74,30 @@ crashlytics-build.properties
 /[Aa]ssets/[Ss]treamingAssets/aa.meta
 /[Aa]ssets/[Ss]treamingAssets/aa/*
 
-# Dice Bastion VR: depoya girmeyenler
-# Mobil sürümün iç belgeleri ve sanat kaynakları (Blender, konsept, ses arşivleri); build için gerekmez
+# Dice Bastion VR: kept out of the repository
+# Internal mobile documents and art sources (Blender, concepts, audio archives); not needed for the build
 /_mobile-docs/
 /ArtSource/
-# Editör / IDE dosyaları
+
+# Editor / IDE files
 .vscode/
+.idea/
 *.slnx
-# Python önbelleği (Tools/ içindeki üretim scriptleri)
+
+# Python cache and virtual environments (scripts under Tools/)
 __pycache__/
 *.pyc
+.venv/
+
+# Secrets and Android signing
+*.keystore
+*.jks
+keystore.properties
+local.properties
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini

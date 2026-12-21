@@ -16,7 +16,7 @@ This project is developed during an internship at Trunçgil Teknoloji.
 | World-space UI | ⏳ Planned |
 | Performance (72 FPS on Meta Quest 3) and VRC checklist | ⏳ Planned |
 
-The detailed plan is in [`IMPLEMENTATION_PLAN.md`](IMPLEMENTATION_PLAN.md) and the architecture in [`docs/architecture.md`](docs/architecture.md) (both added after the first design session).
+The detailed plan (`IMPLEMENTATION_PLAN.md`) and the architecture (`docs/architecture.md`) will be added after the first design session.
 
 ## Target platform
 
@@ -46,7 +46,7 @@ Each split is a separate `refactor/…` pull request, so the history shows every
 
 ```
 Assets/_Project/        Game content (scripts, scenes, prefabs, UI, audio, VFX)
-  Scripts/              Runtime code (assembly: DiceSiege.Runtime)
+  Scripts/              Runtime code (assembly: DiceSiege.Runtime, name kept from the mobile project)
   Scenes/               Boot.unity → Main.unity
 Packages/               Unity package manifest
 ProjectSettings/        Unity project settings
