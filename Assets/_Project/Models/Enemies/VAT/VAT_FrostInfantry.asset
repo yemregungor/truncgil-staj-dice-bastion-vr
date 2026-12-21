@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 79661c6306581d946aac6f49c0327b6d, type: 3}
+  m_Name: VAT_FrostInfantry
+  m_EditorClassIdentifier: DiceSiege.Runtime::DiceSiege.Data.VatAnimation
+  mesh: {fileID: 4300000, guid: 0c759a09c9c3866459b397142b2d7f61, type: 2}
+  material: {fileID: 2100000, guid: 8aeaeffaaa3907a4aa43b55972d7e398, type: 2}
+  positions: {fileID: 2800000, guid: a6dc07ce404223e498cd307c5f024e7a, type: 2}
+  normals: {fileID: 2800000, guid: 092735d4cd2d9584a8ca5850dad4d1c9, type: 2}
+  clips:
+  - name: Walk
+    startRow: 0
+    frames: 24
+    fps: 30
+    loop: 1
+  - name: Attack
+    startRow: 24
+    frames: 30
+    fps: 30
+    loop: 1
+  - name: Hit
+    startRow: 54
+    frames: 13
+    fps: 30
+    loop: 0
+  - name: Death
+    startRow: 67
+    frames: 37
+    fps: 30
+    loop: 0

@@ -1,0 +1,5 @@
+# id	volume	pitchMin	pitchMax	maxVoices	stealOldest	cooldown	priority	group	clips	note
+WaveStart	0.85	1.000	1.000	1	1	0.500	40	Sfx	WaveStart_00.wav	beste: tom ikilisi + Dm akor darbesi
+WaveClear	0.80	1.000	1.000	1	1	0.500	50	Sfx	WaveClear_00.wav	beste: F majör yükselen arp + çan
+Victory	1.00	1.000	1.000	1	1	1.000	10	Music	Victory_00.wav	beste: Bb → C → D majör fanfar
+Defeat	1.00	1.000	1.000	1	1	1.000	10	Music	Defeat_00.wav	beste: Dm → Bb → Gm → A, kapanan filtre

@@ -1,0 +1,38 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <!-- Koşu sonu özeti (12, 3b). Yıldızlar / taç koddan (summary-badge); 14: kristal kırılımı koddan (summary-crystals). Stiller: Menu.uss -->
+    <ui:VisualElement name="summary" class="screen menu">
+        <ui:VisualElement name="summary-safe" class="safe menu__center">
+            <ui:VisualElement class="menu__panel">
+                <ui:Label name="summary-title" class="menu__title summary__title" text="VICTORY" />
+                <ui:Label name="summary-arena" class="menu__subtitle" text="Home Moon" />
+                <ui:VisualElement name="summary-badge" class="summary__badge" />
+                <ui:Label name="summary-note" class="summary__note" text="NEW BEST!" />
+                <ui:VisualElement class="summary__stats">
+                    <ui:VisualElement class="summary__row summary__row--wide">
+                        <ui:Label class="summary__key" text="Reached" />
+                        <ui:Label name="summary-reached" class="summary__value" text="All 9 waves" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="summary__row">
+                        <ui:Label class="summary__key" text="Kills" />
+                        <ui:Label name="summary-kills" class="summary__value" text="0" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="summary__row">
+                        <ui:Label class="summary__key" text="Best hit" />
+                        <ui:Label name="summary-hit" class="summary__value" text="0" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="summary__row">
+                        <ui:Label class="summary__key" text="Time" />
+                        <ui:Label name="summary-time" class="summary__value" text="0:00" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement name="summary-crystals" class="summary__crystals" />
+                <ui:Label name="summary-hint" class="summary__hint" text="" />
+                <ui:VisualElement class="menu__buttons">
+                    <ui:Button name="summary-next" class="button button--primary menu__button" text="NEXT PLANET" />
+                    <ui:Button name="summary-retry" class="button menu__button" text="RETRY" />
+                    <ui:Button name="summary-arenas" class="button menu__button" text="PLANETS" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

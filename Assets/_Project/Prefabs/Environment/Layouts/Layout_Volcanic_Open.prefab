@@ -1,0 +1,161 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &2112868258570462613
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4344120194322041734}
+  - component: {fileID: 8801475085195651817}
+  m_Layer: 0
+  m_Name: Vent_2
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4344120194322041734
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2112868258570462613}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 2.2, y: 0, z: 15.5}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7919848775549056335}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8801475085195651817
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2112868258570462613}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 048f58d4cad39404bab5d3ed0a4e91e2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DiceSiege.Runtime::DiceSiege.Combat.LavaVent
+  radius: 0.9
+  idleTime: 4
+  warningTime: 1
+  eruptTime: 1.5
+  phaseOffset: 3.25
+  damagePerSecond: 15
+  damageTick: 0.25
+  hitsFlying: 1
+  launchUp: 6
+  keepHorizontal: 0.4
+  launchForward: 0.5
+  launchSpin: 12
+  material: {fileID: 2100000, guid: 987603011e018c64cb746748d5ac8def, type: 2}
+  eruptCue: {fileID: 11400000, guid: d587797cc07141b4db6cd0e5a29c6652, type: 2}
+  rockColor: {r: 0.1, g: 0.08, b: 0.08, a: 0.95}
+  idleColor: {r: 0.55, g: 0.12, b: 0.04, a: 0.95}
+  warnColor: {r: 1, g: 0.38, b: 0.06, a: 1}
+  eruptColor: {r: 1, g: 0.82, b: 0.32, a: 1}
+  lift: 0.012
+--- !u!1 &2716486511254628207
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7919848775549056335}
+  m_Layer: 0
+  m_Name: Layout_Volcanic_Open
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7919848775549056335
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2716486511254628207}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 3917920891515574339}
+  - {fileID: 4344120194322041734}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &4600744374974413737
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3917920891515574339}
+  - component: {fileID: 213052689452580110}
+  m_Layer: 0
+  m_Name: Vent_1
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3917920891515574339
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4600744374974413737}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -2, y: 0, z: 9.5}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7919848775549056335}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &213052689452580110
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4600744374974413737}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 048f58d4cad39404bab5d3ed0a4e91e2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DiceSiege.Runtime::DiceSiege.Combat.LavaVent
+  radius: 0.9
+  idleTime: 4
+  warningTime: 1
+  eruptTime: 1.5
+  phaseOffset: 0
+  damagePerSecond: 15
+  damageTick: 0.25
+  hitsFlying: 1
+  launchUp: 6
+  keepHorizontal: 0.4
+  launchForward: 0.5
+  launchSpin: 12
+  material: {fileID: 2100000, guid: 987603011e018c64cb746748d5ac8def, type: 2}
+  eruptCue: {fileID: 11400000, guid: d587797cc07141b4db6cd0e5a29c6652, type: 2}
+  rockColor: {r: 0.1, g: 0.08, b: 0.08, a: 0.95}
+  idleColor: {r: 0.55, g: 0.12, b: 0.04, a: 0.95}
+  warnColor: {r: 1, g: 0.38, b: 0.06, a: 1}
+  eruptColor: {r: 1, g: 0.82, b: 0.32, a: 1}
+  lift: 0.012

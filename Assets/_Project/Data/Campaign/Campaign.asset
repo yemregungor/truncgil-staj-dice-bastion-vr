@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f9bf1f68203d72e49b8cb7bbc7b64735, type: 3}
+  m_Name: Campaign
+  m_EditorClassIdentifier: DiceSiege.Runtime::DiceSiege.Data.CampaignConfig
+  planets:
+  - {fileID: 11400000, guid: 2ffe3bca36bd84243840bf2cdbcf513a, type: 2}
+  - {fileID: 11400000, guid: 4065b26a31173f54baa86ffe706f7a53, type: 2}
+  - {fileID: 11400000, guid: e60e657dfb0735e488324b24c1259799, type: 2}
+  - {fileID: 11400000, guid: d674a1cba5f62bb4697dcab852f7d739, type: 2}
+  - {fileID: 11400000, guid: 3c5f12514f8e97b42a80928a784825f3, type: 2}
+  upcoming: []
+  starChests:
+  - stars: 8
+    crystals: 50
+    flux: 0
+  - stars: 16
+    crystals: 100
+    flux: 0
+  - stars: 24
+    crystals: 200
+    flux: 40

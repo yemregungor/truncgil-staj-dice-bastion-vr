@@ -1,0 +1,22 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <!-- Draft ekranı (07; 11: karışık kartlar). Kartlar ve zar açılımları DraftScreen'de koddan kurulur. Stiller: Theme_Main.tss → Draft.uss -->
+    <ui:VisualElement name="draft" class="screen draft">
+        <ui:VisualElement name="draft-safe" class="safe">
+            <ui:VisualElement class="draft__content">
+                <ui:VisualElement class="draft__header">
+                    <ui:Label name="draft-wave" class="draft__wave" text="WAVE 1 CLEARED" />
+                    <ui:Label name="draft-title" class="draft__title" text="Pick a card" />
+                </ui:VisualElement>
+                <ui:VisualElement name="draft-cards" class="draft__cards" />
+                <ui:Label name="draft-hint" class="draft__hint" text="" />
+                <ui:VisualElement name="draft-dice" class="draft__dice" />
+                <ui:VisualElement class="draft__buttons">
+                    <ui:Button name="draft-undo" class="button" text="UNDO" />
+                    <ui:Button name="draft-skip" class="button" text="SKIP" />
+                    <ui:Button name="draft-continue" class="button button--primary" text="CONTINUE" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="draft-ghost" class="draft__ghost" picking-mode="Ignore" />
+    </ui:VisualElement>
+</ui:UXML>

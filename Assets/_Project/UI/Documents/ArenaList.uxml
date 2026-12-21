@@ -1,0 +1,75 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <!-- Ana ekran (12, 3b: arena listesi; 21, Design Session #21: A · Engine Console). Üstte başlık + kristal, ortada içerik
+         (Planets: yıldız haritası + seçili gezegenin paneli; Market: UpgradesScreen'in gövdesi buraya taşınır), altta çubuk
+         (K3: Market · Planets; 28: · Hangar, HangarScreen'in gövdesi; Flux çipi ve HANGAR ilk Flux'la görünür; üstte DAILY düğmesi + rozet, K10;
+         33: başlığın solunda Ayarlar dişlisi; 49: alt çubukta ENDLESS sekmesi, gövdesi koddan). Gezegen düğümleri ve rota koddan
+         (ArenaListScreen). Stiller: Menu.uss -->
+    <ui:VisualElement name="arenas" class="screen home">
+        <ui:VisualElement class="home__bg" picking-mode="Ignore" />
+        <ui:VisualElement name="arenas-safe" class="safe home__safe" picking-mode="Ignore">
+            <ui:VisualElement class="home__top" picking-mode="Ignore">
+                <ui:VisualElement class="home__lead" picking-mode="Ignore">
+                    <ui:Button name="home-settings" class="home__gear">
+                        <ui:VisualElement class="home__gear-face" picking-mode="Ignore">
+                            <ui:VisualElement class="icon icon--gear home__gear-icon" picking-mode="Ignore" />
+                        </ui:VisualElement>
+                    </ui:Button>
+                    <ui:Label name="home-title" class="home__title" text="PLANETS" picking-mode="Ignore" />
+                </ui:VisualElement>
+                <ui:VisualElement class="home__chips" picking-mode="Ignore">
+                    <ui:Button name="home-daily" class="home__daily">
+                        <ui:VisualElement class="home__daily-face" picking-mode="Ignore">
+                            <ui:VisualElement class="icon icon--daily home__daily-icon" picking-mode="Ignore" />
+                            <ui:Label name="home-daily-badge" class="home__badge" text="" picking-mode="Ignore" />
+                        </ui:VisualElement>
+                    </ui:Button>
+                    <ui:VisualElement name="arenas-flux" class="chip home__flux" picking-mode="Ignore">
+                        <ui:VisualElement class="icon icon--flux chip__icon" picking-mode="Ignore" />
+                        <ui:Label name="arenas-flux-text" class="chip__text" text="0" picking-mode="Ignore" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="arenas-crystals" class="chip home__crystals" picking-mode="Ignore">
+                        <ui:VisualElement class="icon icon--crystal chip__icon" picking-mode="Ignore" />
+                        <ui:Label name="arenas-crystal-text" class="chip__text" text="0" picking-mode="Ignore" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="home-content" class="home__content" picking-mode="Ignore">
+                <ui:VisualElement name="planets" class="planets" picking-mode="Ignore">
+                    <ui:VisualElement name="planets-map" class="planets__map" picking-mode="Ignore" />
+                    <ui:VisualElement name="planets-sheet" class="panel planets__sheet">
+                        <ui:Label name="sheet-kicker" class="label-caps" text="PLANET 1" />
+                        <ui:VisualElement class="sheet__head">
+                            <ui:Label name="sheet-name" class="sheet__name" text="HOME MOON" />
+                            <ui:VisualElement name="sheet-stars" class="sheet__stars" />
+                        </ui:VisualElement>
+                        <ui:VisualElement class="sheet__info">
+                            <ui:Label name="sheet-rule" class="sheet__rule" text="" />
+                            <ui:Label name="sheet-best" class="sheet__best" text="" />
+                        </ui:VisualElement>
+                        <ui:VisualElement class="sheet__buttons">
+                            <ui:Button name="sheet-launch" class="button button--primary sheet__launch" text="LAUNCH" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="home-nav" class="nav">
+                <ui:Button name="nav-market" class="nav__tab">
+                    <ui:VisualElement class="icon icon--market nav__icon" picking-mode="Ignore" />
+                    <ui:Label class="nav__label" text="MARKET" picking-mode="Ignore" />
+                </ui:Button>
+                <ui:Button name="nav-planets" class="nav__tab nav__tab--on">
+                    <ui:VisualElement class="icon icon--planet nav__icon" picking-mode="Ignore" />
+                    <ui:Label class="nav__label" text="PLANETS" picking-mode="Ignore" />
+                </ui:Button>
+                <ui:Button name="nav-endless" class="nav__tab">
+                    <ui:VisualElement class="icon icon--endless nav__icon" picking-mode="Ignore" />
+                    <ui:Label class="nav__label" text="ENDLESS" picking-mode="Ignore" />
+                </ui:Button>
+                <ui:Button name="nav-hangar" class="nav__tab">
+                    <ui:VisualElement class="icon icon--hangar nav__icon" picking-mode="Ignore" />
+                    <ui:Label class="nav__label" text="HANGAR" picking-mode="Ignore" />
+                </ui:Button>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67b2dceea7b6b2a43bb7aba2701c6c89, type: 3}
+  m_Name: Face_Shockwave
+  m_EditorClassIdentifier: DiceSiege.Runtime::DiceSiege.Data.Faces.ShockwaveFace
+  id: shockwave
+  displayName: Shockwave
+  blurb: 'Buys time: pushes enemies back.'
+  color: {r: 0.098, g: 0.272, b: 0.797, a: 1}
+  faceMaterial: {fileID: 2100000, guid: ecfa0022ae1e19540ab538d073869786, type: 2}
+  icon: {fileID: 2800000, guid: a96bdca34c28f2148b48984de25e1c2d, type: 3}
+  cue: {fileID: 11400000, guid: ad296c8e679d51b4ca958466d1c4474e, type: 2}
+  sky: 7
+  basePower: 10
+  levelMultipliers:
+  - 0.75
+  - 1
+  - 1.3
+  - 1.65
+  - 2
+  draftWeight: 1
+  radius: 3.5
+  pushDistance: 3
+  backBias: 0.5
+  pushDuration: 0.35
+  pushHop: 0.3

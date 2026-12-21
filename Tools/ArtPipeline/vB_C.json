@@ -1,0 +1,124 @@
+{
+ "out": "/home/claude/videoB/vB_C.mp4",
+ "work": "/home/claude/videoB/wC",
+ "segments": [
+  {
+   "src": "/home/claude/videoB/v3_level1_01.mp4",
+   "a": 0.42,
+   "b": 2.3,
+   "events": "/home/claude/videoB/ev_l1.json",
+   "captions": [
+    {
+     "text": "LEVEL 1 → LEVEL 40",
+     "style": "white",
+     "size": 76,
+     "y": 420,
+     "t0": -0.15
+    },
+    {
+     "text": "LEVEL 1",
+     "style": "big",
+     "size": 140,
+     "y": 540,
+     "t0": -0.15
+    }
+   ]
+  },
+  {
+   "src": "/home/claude/videoB/v3_level40_02.mp4",
+   "a": 0.15,
+   "b": 5.6,
+   "slow": [
+    4.45,
+    5.15,
+    0.5
+   ],
+   "flash": [
+    4.63
+   ],
+   "zoom": [
+    4.63,
+    1.15,
+    [
+     450,
+     1050
+    ]
+   ],
+   "events": "/home/claude/videoB/ev_l40.json",
+   "captions": [
+    {
+     "text": "LEVEL 40",
+     "style": "big",
+     "size": 150,
+     "y": 420,
+     "t0": -0.15,
+     "color": [
+      255,
+      90,
+      70,
+      255
+     ]
+    }
+   ]
+  },
+  {
+   "src": "/home/claude/videoB/v3_level40_02.mp4",
+   "a": 5.6,
+   "b": 8.6,
+   "card": {
+    "t0": 0.2,
+    "lines": [
+     [
+      "DICE BASTION",
+      "/home/claude/videoB/ChakraPetch-Bold.ttf",
+      116,
+      [
+       255,
+       255,
+       255,
+       255
+      ],
+      22
+     ],
+     [
+      "Dice roguelite tower defense",
+      "/home/claude/videoB/ChakraPetch-SemiBold.ttf",
+      48,
+      [
+       220,
+       225,
+       240,
+       255
+      ],
+      30
+     ]
+    ],
+    "button": "PLAY FREE",
+    "button_y": 1100
+   },
+   "captions": [
+    {
+     "text": "Search \"Dice Bastion\" on Google Play",
+     "style": "white",
+     "size": 46,
+     "y": 1290,
+     "t0": 0.6
+    }
+   ]
+  }
+ ],
+ "transitions": [
+  {
+   "type": "fade",
+   "dur": 0.05
+  },
+  {
+   "type": "fade",
+   "dur": 0.1
+  }
+ ],
+ "reuse": [
+  1,
+  2
+ ]
+}

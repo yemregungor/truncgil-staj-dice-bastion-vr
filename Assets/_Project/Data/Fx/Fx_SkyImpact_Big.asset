@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eede59aba6ea91d4f8408021c4ac6d9e, type: 3}
+  m_Name: Fx_SkyImpact_Big
+  m_EditorClassIdentifier: DiceSiege.Runtime::DiceSiege.Data.FxCue
+  particles: {fileID: 2674833482941396023, guid: 5b12a8690d1e85542b58533c9935714a, type: 3}
+  scaleMode: 1
+  scale: 1
+  tint: 1
+  height: 0.05
+  ring: 0
+  ringScale: 1
+  sound: -1
+  gain: 0.8
+  pitch: {x: 0.9, y: 1.05}
+  shake: 0
+  shakeDuration: 0.18
+  screenStrength: 0
+  screenColor: {r: 1, g: 1, b: 1, a: 1}
+  screenTime: 0.3
+  screenCooldown: 4
+  delay: 0

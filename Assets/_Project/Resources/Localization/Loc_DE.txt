@@ -1,0 +1,1001 @@
+# DiceSiege — Almanca tablo (71, 1.2 madde 4). Satır: İngilizce<TAB>DE; \n = satır sonu.
+# Bu dosya Tools/Localization/tr_de.txt'den üretilir (build_lang.py); elle düzenlenirse kaynak da güncellenmeli.
+# Tabloda olmayan anahtar İngilizce görünür.
+
+# Ayarlar (33)
+SETTINGS	OPTIONEN
+MUSIC	MUSIK
+EFFECTS	EFFEKTE
+VIBRATION	VIBRATION
+LANGUAGE	SPRACHE
+SHOW TIPS AGAIN	TIPPS WIEDER ZEIGEN
+PRIVACY POLICY	DATENSCHUTZERKLÄRUNG
+CLOSE	SCHLIESSEN
+ON	AN
+OFF	AUS
+Tips will show again.	Tipps werden wieder angezeigt.
+Version {0}	Version {0}
+Sounds: Kenney (CC0) · Font: Chakra Petch (OFL)	Sounds: Kenney (CC0) · Schrift: Chakra Petch (OFL)
+{0}%	{0} %
+
+# Duraklatma
+PAUSED	PAUSE
+RESUME	WEITER
+RESTART	NEUSTART
+LEVEL {0}	LEVEL {0}
+
+# Yüz ve eşya açıklamaları
+No effect\nImpact damage only	Kein Effekt\nNur Aufprallschaden
+Next thrown dice ×{0}\nImpact and face, stacks	Nächster Wurf ×{0}\nAufprall und Seite, stapelbar
+{0} damage after {1} s\n{2} m, hits flyers	{0} Schaden nach {1} s\n{2} m, trifft Flieger
+Hits {0} times, {1} each\nJumps to nearest, hits flyers	Trifft {0}-mal, je {1}\nSpringt zum nächsten, trifft Flieger
+Vent erupts after {0} s, {1} m\n{2} damage + burn, pushes back\nLaunches nearby dice	Schlot bricht nach {0} s aus, {1} m\n{2} Schaden + Brand, stößt zurück\nSchleudert Würfel in der Nähe
+{0} damage, {1} m\n+{2}% vs frozen	{0} Schaden, {1} m\n+{2} % gegen Gefrorene
+Freeze {0} s, {1} m\n{2} damage	Friert {0} s ein, {1} m\n{2} Schaden
+Freeze {0} s, {1} m\n{2} damage, not flyers	Friert {0} s ein, {1} m\n{2} Schaden, keine Flieger
+Gale lane for {0} s, {1} x {2} m\nEnemies in it are blown back\n{3} damage	Windbahn für {0} s, {1} x {2} m\nWeht Gegner darin zurück\n{3} Schaden
+Ice patch for {0} s, {1} m\nEnemies on it {2}% slower\n{3} damage	Eisfläche für {0} s, {1} m\nGegner darauf {2} % langsamer\n{3} Schaden
++{0} scrap per enemy hit\n{1} damage, {2} m	+{0} Schrott pro getroffenem Gegner\n{1} Schaden, {2} m
+Lifts enemies for {0} s, {1} m\nThey can't move\n{2} damage on landing	Hebt Gegner {0} s an, {1} m\nSie können sich nicht bewegen\n{2} Schaden bei der Landung
+{0} damage/s for {1} s\n{2} m cloud	{0} Schaden/s für {1} s\n{2}-m-Wolke
+{0} damage/s for {1} s\n{2} m cloud, not flyers	{0} Schaden/s für {1} s\n{2}-m-Wolke, keine Flieger
++{0} core shield\nBlocks damage, fades in a few seconds	+{0} Kernschild\nBlockt Schaden, vergeht nach ein paar Sekunden
+{0} damage, {1} m\nPushes back {2} m	{0} Schaden, {1} m\nStößt {2} m zurück
+{0} shots × {1} in {2} s\nDie stays, hits flyers	{0} Schüsse × {1} in {2} s\nWürfel bleibt, trifft Flieger
+Splits into {0} mini dice\nEach: random face of this dice, {1}% power	Teilt sich in {0} Mini-Würfel\nJeder: zufällige Seite dieses Würfels, {1} % Kraft
+Pulls enemies in\n{0} m, {1} s, dice stays	Zieht Gegner heran\n{0} m, {1} s, Würfel bleibt
+Pulls ground enemies in\n{0} m, {1} s, dice stays	Zieht Bodengegner heran\n{0} m, {1} s, Würfel bleibt
+Blank result:\n{0} damage, {1} m	Leeres Ergebnis:\n{0} Schaden, {1} m
+{0}% chance:\nresult triggers twice	{0} % Chance:\nErgebnis wirkt doppelt
+Picks up buffs\nfrom +{0} m further	Sammelt Boni\naus +{0} m Entfernung
+Steady throws\n+{0}% reach	Ruhige Würfe\n+{0} % Reichweite
+Impact damage x{0}\nKnockback +{1}%	Aufprallschaden x{0}\nRückstoß +{1} %
+
+# Draft
+Upgrade	Verbesserung
+Repair	Reparatur
+NEW DICE	NEUER WÜRFEL
+SHOP	LADEN
+HUGE WAVE CLEARED  ·  BIG REWARD	RIESENWELLE ABGEWEHRT  ·  GROSSE BELOHNUNG
+WAVE {0} CLEARED	WELLE {0} ABGEWEHRT
+Pick a face for dice {0}	Seite für Würfel {0}
+Place your card	Platziere deine Karte
+Pick a card	Wähle eine Karte
+FACE	SEITE
+UPGRADE	VERBESSERUNG
+ITEM	GEGENSTAND
+REPAIR	REPARATUR
++{0} level to a face\nUp to level III	+{0} Stufe für eine Seite\nBis Stufe III
++{0} core HP	+{0} Kern-LP
+Tap a card first	Tippe zuerst eine Karte an
+Upgrade goes on a face	Verbesserung kommt auf eine Seite
+Faces go on a dice face	Seiten kommen auf eine Würfelseite
+{0} is already max level	{0} ist schon auf Höchststufe
+Blank can't be upgraded	Leere Seiten lassen sich nicht verbessern
+Dice {0} already has {1}	Würfel {0} hat schon {1}
+Both item slots are full. Drop on an item to replace it.	Beide Gegenstandsplätze sind voll. Zieh auf einen Gegenstand, um ihn zu ersetzen.
+PLACED	PLATZIERT
+ON DICE x{0}	AUF WÜRFEL x{0}
+NEW	NEU
+CORE {0:0}/{1:0}	KERN {0:0}/{1:0}
+Drop Upgrade on a face. Amber = can level up.	Zieh die Verbesserung auf eine Seite. Bernstein = kann aufsteigen.
+Tap a face to upgrade. Amber = can level up.	Tippe eine Seite zum Verbessern an. Bernstein = kann aufsteigen.
+Drop {0} on a dice. Both slots full? Pick an item to replace.	Zieh {0} auf einen Würfel. Plätze voll? Wähle einen Gegenstand zum Ersetzen.
+Tap a dice for {0}. Both slots full? Pick an item to replace.	Tippe einen Würfel für {0} an. Plätze voll? Wähle einen Gegenstand zum Ersetzen.
+Drop {0} on a face. Amber = level up.	Zieh {0} auf eine Seite. Bernstein = steigt auf.
+Tap a face for {0}. Amber = level up.	Tippe eine Seite für {0} an. Bernstein = steigt auf.
+{0} levels up to {1} on dice {2}.	{0} steigt auf {1} auf Würfel {2}.
+empty	leer
+{0} replaces {1} on dice {2}.	{0} ersetzt {1} auf Würfel {2}.
+{0} goes on dice {1}.	{0} kommt auf Würfel {1}.
+Core heals {0:0} HP, to {1:0}/{2:0}.	Kern heilt {0:0} LP, auf {1:0}/{2:0}.
+Drag a card onto dice {0}, or tap a card, then a face.	Zieh eine Karte auf Würfel {0} oder tippe eine Karte und dann eine Seite an.
+Drag the card onto a dice, or tap it, then a face.	Zieh die Karte auf einen Würfel oder tippe sie und dann eine Seite an.
+Drag a card onto a dice, or tap a card, then a target.	Zieh eine Karte auf einen Würfel oder tippe eine Karte und dann ein Ziel an.
+
+# Koşu sonu, devam, hazırlık
+Crystals: {0}	Kristalle: {0}
+CORE LOST	KERN VERLOREN
+{0} CLEARED	{0} GESCHAFFT
+LEVEL {0} CLEARED	LEVEL {0} GESCHAFFT
+VICTORY	SIEG
+{0} CLEARED!	{0} GESCHAFFT!
+NEW BEST!	NEUE BESTLEISTUNG!
++{0} DICE! {1} DICE IN HAND	+{0} WÜRFEL! {1} WÜRFEL IN DER HAND
+NEW FACE: {0}	NEUE SEITE: {0}
+NEW ITEM: {0}	NEUER GEGENSTAND: {0}
+SUPPLY DROP UNLOCKED	NACHSCHUB FREIGESCHALTET
+{0} MASTERED!	{0} GEMEISTERT!
++{0} FLUX  ·  HANGAR UNLOCKED	+{0} FLUX  ·  HANGAR FREIGESCHALTET
+HANGAR UNLOCKED	HANGAR FREIGESCHALTET
+DAILY UNLOCKED	TÄGLICH FREIGESCHALTET
+{0} UNLOCKED!	{0} FREIGESCHALTET!
+LEVEL {0} UNLOCKED	LEVEL {0} FREIGESCHALTET
+{0} UNLOCKED	{0} FREIGESCHALTET
+All {0} waves	Alle {0} Wellen
+Wave {0}/{1}	Welle {0}/{1}
+3 stars: finish with {0}%+ core health	3 Sterne: Beende mit {0} %+ Kern-LP
+MARKET	MARKT
+NEXT LEVEL	NÄCHSTES LEVEL
+Waves reached ({0})	Erreichte Wellen ({0})
+Victory	Sieg
+First clear	Erster Abschluss
+New star	Neuer Stern
+New stars ({0})	Neue Sterne ({0})
+Hazard first clear	Erster Gefahr-Abschluss
+{0} first clear	Erster Abschluss: {0}
+Upgrades +{0}%	Verbesserungen +{0} %
+LEVEL {0}  ·  WAVE {1}/{2}	LEVEL {0}  ·  WELLE {1}/{2}
+LEVEL {0}  ·  WAVE {1}	LEVEL {0}  ·  WELLE {1}
+You have {0} Flux	Du hast {0} Flux
+BOSS INCOMING	BOSS NAHT
+FINAL ASSAULT	ENDANGRIFF
+HUGE WAVE	RIESENWELLE
+WAVE {0}	WELLE {0}
+HUGE WAVE CLEARED	RIESENWELLE ABGEWEHRT
++{0} FLUX	+{0} FLUX
+
+# Ana ekran, Hangar, Market düğümleri
+QUIT GAME?	SPIEL BEENDEN?
+Your progress is saved.	Dein Fortschritt ist gespeichert.
+KEEP PLAYING	WEITERSPIELEN
+QUIT	BEENDEN
+OPEN CHEST	TRUHE ÖFFNEN
+PLANET {0}	PLANET {0}
+COMING SOON	DEMNÄCHST
+SOON	BALD
+PLANET {0}  ·  MASTERED	PLANET {0}  ·  GEMEISTERT
+NO PLANET RULE	KEINE PLANETENREGEL
+Defeat the {0} boss to unlock	Besiege den Boss von {0} zum Freischalten
+Defeat the previous planet boss to unlock	Besiege den Boss des vorigen Planeten zum Freischalten
+LOCKED	GESPERRT
+OPEN CHEST  +{0}  +{1} FLUX	TRUHE ÖFFNEN  +{0}  +{1} FLUX
+OPEN CHEST  +{0}	TRUHE ÖFFNEN  +{0}
+Next chest at {0} stars	Nächste Truhe bei {0} Sternen
+All chests opened	Alle Truhen geöffnet
+<b>New: {0}</b>	<b>Neu: {0}</b>
+FIRST CLEAR  +{0} FLUX  ·  BOSS +{1}	ERSTER ABSCHLUSS  +{0} FLUX  ·  BOSS +{1}
+NORMAL	NORMAL
+ELITE	ELITE
+BOSS	BOSS
+HANGAR	HANGAR
+PLANETS	PLANETEN
+Defeat {0}'s boss to get dice {1}	Besiege den Boss von {0}, um Würfel {1} zu bekommen
+Dice {0} is not in your hand yet	Würfel {0} ist noch nicht in deiner Hand
+Clear LEVEL {0} to unlock {1}	Schaffe LEVEL {0}, um {1} freizuschalten
+{0} is locked	{0} ist gesperrt
+Not enough Flux	Nicht genug Flux
+EMPTY	LEER
+DICE {0}  ·  {1}	WÜRFEL {0}  ·  {1}
+DICE {0}  ·  EMPTY SLOT	WÜRFEL {0}  ·  LEERER PLATZ
+Starts on the dice at level 1.	Startet auf dem Würfel mit Stufe 1.
+Pick a face below. It replaces a Blank on dice {0} at the start of every level.	Wähle unten eine Seite. Sie ersetzt zu Beginn jedes Levels eine leere Seite auf Würfel {0}.
+You have {0} Flux. A face is bought once and fits one dice at a time.	Du hast {0} Flux. Eine Seite wird einmal gekauft und sitzt immer auf einem Würfel.
+ON {0}	AUF {0}
+LV {0}	ST. {0}
+EQUIPPED	AKTIV
+EQUIP	AUSRÜSTEN
+Enemies +{0}%	Gegner +{0} %
+Enemy HP +{0}%	Gegner-LP +{0} %
++{0} HP after each wave	+{0} LP nach jeder Welle
+Start with {0} shield	Start mit {0} Schild
+Dice return {0}% faster	Würfel kommen {0} % schneller zurück
++{0} impact damage	+{0} Aufprallschaden
++{0} dice in hand	+{0} Würfel in der Hand
++{0}% scrap	+{0} % Schrott
++{0} draft card	+{0} Karte zur Wahl
+{0} free shop face card per run	{0} gratis Seitenkarte im Laden pro Runde
++{0}% crystals	+{0} % Kristalle
+Steady throws +{0}% reach	Ruhige Würfe +{0} % Reichweite
+Returns {0}% faster	Kommt {0} % schneller zurück
++{0}% face power	+{0} % Seitenkraft
+Steady reach +{0} m	Ruhige Reichweite +{0} m
+Start runs with {0} scrap	Starte Runden mit {0} Schrott
+
+# Market, Daily, Supply Drop
+DICE	WÜRFEL
+CORE	KERN
+BACK	ZURÜCK
+Defeat {0}'s boss	Besiege den Boss von {0}
+Not enough crystals	Nicht genug Kristalle
+{0} to unlock tier {1}	{0}, um Stufe {1} freizuschalten
+Highest tier reached	Höchste Stufe erreicht
+Needs {0} first	Zuerst nötig: {0}
+another upgrade	eine andere Verbesserung
+TIER {0} / {1}	STUFE {0} / {1}
+Next tier: {0}	Nächste Stufe: {0}
+All tiers open	Alle Stufen offen
+DIE	WÜRFEL
+Each dice has its own upgrades. Pick a dice above.	Jeder Würfel hat eigene Verbesserungen. Wähle oben einen Würfel.
+Upgrades are permanent. Each boss opens a new tier.	Verbesserungen sind dauerhaft. Jeder Boss öffnet eine neue Stufe.
+{0}\nNext: {1}	{0}\nNächste: {1}
+MAX	MAX
+TIER {0}	STUFE {0}
+DAY {0}	TAG {0}
+Day {0}: {1}	Tag {0}: {1}
+All tasks done: {0}	Alle Aufgaben erledigt: {0}
+Daily Chest: {0}	Tagestruhe: {0}
++{0} crystals, +{1} Flux	+{0} Kristalle, +{1} Flux
++{0} crystals	+{0} Kristalle
++{0} Flux	+{0} Flux
+CLAIM	HOLEN
+DONE	ERLEDIGT
+GO	LOS
+Complete all {0} tasks	Erledige alle {0} Aufgaben
+DAILY CHEST	TAGESTRUHE
+CHEST OPENED	TRUHE GEÖFFNET
+{0} and a face to try on your next level	{0} und eine Seite zum Testen im nächsten Level
+{0} was on your first level today. Come back tomorrow.	{0} war heute in deinem ersten Level. Komm morgen wieder.
+Try {0} on your next level!	Teste {0} im nächsten Level!
+Come back tomorrow.	Komm morgen wieder.
+WATCH AD	WERBUNG ANSEHEN
+OPEN	ÖFFNEN
+New day in {0}h {1}m	Neuer Tag in {0} Std. {1} Min.
+New day in {0}m	Neuer Tag in {0} Min.
+Play {0} levels	Spiele {0} Level
+Win {0} levels	Gewinne {0} Level
+Defeat {0} enemies	Besiege {0} Gegner
+Earn {0} stars	Sammle {0} Sterne
+Win a level with 3 stars	Gewinne ein Level mit 3 Sternen
+Clear {0} waves	Wehre {0} Wellen ab
+Buy {0} Market upgrade	Kaufe {0} Markt-Verbesserung
+Not enough scrap	Nicht genug Schrott
+Core is at full health	Der Kern ist voll geheilt
+Tap a price to buy. Prices rise with each purchase.	Tippe einen Preis zum Kaufen an. Preise steigen mit jedem Kauf.
+FULL	VOLL
+FREE	GRATIS
+Face	Seite
++{0}%	+{0} %
+Dice power	Würfelkraft
+NOW +{0}%	JETZT +{0} %
+THIS RUN	DIESE RUNDE
++{0}% damage\nImpact and faces	+{0} % Schaden\nAufprall und Seiten
+
+# Supply Drop
+POWER	KRAFT
+
+# HUD
+BOSS: {0}	BOSS: {0}
+NEW ENEMY: {0}	NEUER GEGNER: {0}
+Wave 1 in {0}	Welle 1 in {0}
+BOSS!	BOSS!
+HUGE WAVE!	RIESENWELLE!
+Level {0}	Level {0}
+{0}  ·  Boss	{0}  ·  Boss
+{0}  ·  Final Assault	{0}  ·  Endangriff
+{0}  ·  Wave {1}/{2}	{0}  ·  Welle {1}/{2}
+GET READY	MACH DICH BEREIT
+BOSS INCOMING in {0}	BOSS IN {0}
+FINAL ASSAULT in {0}	ENDANGRIFF IN {0}
+HUGE WAVE INCOMING in {0}	RIESENWELLE IN {0}
+Next wave in {0}	Nächste Welle in {0}
+SHELL	PANZER
+DICE {0} SWALLOWED	WÜRFEL {0} VERSCHLUCKT
+DICE {0} STOLEN	WÜRFEL {0} GESTOHLEN
+{0} s	{0} s
+
+# İlk açılış işaretleri
+STEADY  ·  THIS FACE	RUHIG  ·  DIESE SEITE
+WILD  ·  RANDOM FACE	WILD  ·  ZUFÄLLIGE SEITE
+ROLL THROUGH IT	ROLL DRÜBER
+MATCH = LEVEL UP	GLEICHE = AUFSTIEG
+FILL A BLANK FACE	FÜLLE EINE LEERE SEITE
+PLAY LEVEL {0}	LEVEL {0} SPIELEN
+NEW: HAZARD	NEU: GEFAHR
+DRAG TO ITEM SLOT	AUF DEN GEGENSTANDSPLATZ ZIEHEN
+KILLS EARN SCRAP	ABSCHÜSSE BRINGEN SCHROTT
+SECOND CHANCE	ZWEITE CHANCE
+
+# UXML sabit metinleri
+PLANET 1	PLANET 1
+LAUNCH	STARTEN
+CORE DOWN	KERN GEFALLEN
+Keep going from this wave: core back to 50%, enemies at the wall cleared.	Mach ab dieser Welle weiter: Kern wieder auf 50 %, Gegner an der Mauer beseitigt.
+CONTINUE	WEITER
+GIVE UP	AUFGEBEN
+DAILY	TÄGLICH
+LOGIN CALENDAR	LOGIN-KALENDER
+TODAY'S TASKS	HEUTIGE AUFGABEN
+UNDO	RÜCKGÄNGIG
+SKIP	ÜBERSPRINGEN
+CANCEL	ABBRECHEN
+START HIGHER, THROW FARTHER	HÖHER STARTEN, WEITER WERFEN
+PERMANENT FACES	DAUERHAFTE SEITEN
+One face per dice	Eine Seite pro Würfel
+EMPTY SLOT	LEERER PLATZ
+REMOVE	ENTFERNEN
+START	START
+SUPPLY DROP	NACHSCHUB
+Reached	Erreicht
+Kills	Abschüsse
+Best hit	Bester Treffer
+Time	Zeit
+NEXT PLANET	NÄCHSTER PLANET
+RETRY	NOCHMAL
+PERMANENT UPGRADES	DAUERHAFTE VERBESSERUNGEN
+WAVE 1 CLEARED	WELLE 1 ABGEWEHRT
+WAVE 2	WELLE 2
+Wave 1 in 3	Welle 1 in 3
+Sector 1	Sektor 1
+All 9 waves	Alle 9 Wellen
+
+# Kurallar (Hazard, gezegen, seviye)
+Cracked Core: Core starts at 75%	Rissiger Kern: Kern startet mit 75 %
+Only 2 cards in drafts	Nur 2 Karten zur Wahl
+Elites ×2	Eliten ×2
+Enemies have 30% more HP	Gegner haben 30 % mehr LP
+Enemies move 20% faster	Gegner sind 20 % schneller
+Last Stand: Final Assault ×2	Letztes Gefecht: Endangriff ×2
+Lean Haul: Scrap -25%	Magere Beute: Schrott -25 %
+Armored: Impact damage -30%	Gepanzert: Aufprallschaden -30 %
+No buffs	Keine Boni
+Rushed: 5 s between waves	Eile: 5 s zwischen Wellen
+Heavy Dice: Dice return 30% slower	Schwere Würfel: kommen 30 % langsamer zurück
+Shop prices +25%	Ladenpreise +25 %
+Shaky Hands: Shorter Steady reach	Zitternde Hände: kürzere ruhige Reichweite
+Low gravity: dice fly longer and further	Niedrige Schwerkraft: Würfel fliegen länger und weiter
+Ice: dice slide further	Eis: Würfel rutschen weiter
+Wind lanes: dice drift with the wind	Windbahnen: Würfel treiben mit dem Wind
+Lava vents: eruptions burn enemies and launch dice	Lavaschlote: Ausbrüche verbrennen Gegner und schleudern Würfel
+
+# Tek seferlik işaretler (varlıklar)
+LOW GRAVITY: THROW SOFTER	NIEDRIGE SCHWERKRAFT: SANFTER WERFEN
+ICE: DICE SLIDE FURTHER	EIS: WÜRFEL RUTSCHEN WEITER
+WIND PUSHES FLYING DICE	WIND TREIBT FLIEGENDE WÜRFEL
+VENTS LAUNCH YOUR DICE	SCHLOTE SCHLEUDERN DEINE WÜRFEL
+BOSS: THROW ONTO IT	BOSS: WIRF AUF IHN
+BOSS: USE AREA FACES	BOSS: NUTZE FLÄCHENSEITEN
+BREAK ITS SHIELD	BRICH SEINEN SCHILD
+HIT IT FIRST	TRIFF IHN ZUERST
+RESISTS FREEZE	RESISTENT GEGEN FROST
+ROLL LOW AT IT	ROLL FLACH AUF IHN
+EXPLODES AT THE BARRIER	EXPLODIERT AN DER BARRIERE
+VENTS DON'T BURN IT	SCHLOTE VERBRENNEN IHN NICHT
+BREAK IT FIRST	ZERSTÖR IHN ZUERST
+LEAD YOUR THROW	WIRF VOR IHN
+SPLITS WHEN KILLED	TEILT SICH BEIM TOD
+THROW ONTO IT	WIRF AUF IHN
+HIT IT OUTSIDE WIND	TRIFF IHN AUSSERHALB DES WINDES
+
+# Seviye adları ve tanıtımları (varlıklar)
+Low Gravity	Niedrige Schwerkraft
+Prisms	Prismen
+Crystal Elites	Kristallelite
+Narrow	Engpass
+Crystal Field	Kristallfeld
+Boss	Boss
+Thin Ice	Dünnes Eis
+Ice Walls	Eiswände
+Frozen Elites	Frostelite
+Glide	Gleiten
+Frostbitten	Erfroren
+Whiteout	Schneesturm
+Training	Training
+Raider Rush	Plündereransturm
+Tank Wall	Panzerwand
+Elite Hunt	Elitejagd
+Ricochet	Querschläger
+Air Raid	Luftangriff
+Siege	Belagerung
+Breeze	Brise
+Crosswinds	Seitenwind
+Storm Elites	Sturmelite
+Tailwind	Rückenwind
+Tempest	Unwetter
+Hot Ground	Heißer Boden
+Rift	Riss
+Molten Elites	Glutelite
+Basalt	Basalt
+Caldera	Caldera
+Low gravity: dice fly longer and further, enemies get knocked further. Throw softer.	Niedrige Schwerkraft: Würfel fliegen länger und weiter, Gegner werden weiter weggestoßen. Wirf sanfter.
+Wardens shield the enemies around them. Break them first.	Wächter schützen Gegner um sich herum mit Schilden. Zerstöre sie zuerst.
+Crystal prisms bounce your dice hard. Bank your throws off them.	Kristallprismen lassen deine Würfel hart abprallen. Spiel über Bande.
+Every big wave brings twice the elites.	Jede Riesenwelle bringt doppelt so viele Eliten.
+A narrow lane between crystal walls. Bounce your dice along it.	Eine enge Bahn zwischen Kristallwänden. Lass deine Würfel daran entlangprallen.
+Crystal Infantry carry their own shield. Break it, then the soldier.	Kristallinfanteristen tragen eigene Schilde. Brich den Schild, dann den Soldaten.
+Everything at once, in a field of crystals.	Alles auf einmal, in einem Kristallfeld.
+The crystal siege engine floats over the rock. Bring it down.	Die Kristall-Belagerungsmaschine schwebt über dem Fels. Hol sie runter.
+Ice makes dice slide further. Throw softer on ice.	Auf Eis rutschen Würfel weiter. Wirf auf Eis sanfter.
+Armored bugs split into shards when they die. Hit them with area damage.	Gepanzerte Käfer zerfallen beim Tod in Splitter. Triff sie mit Flächenschaden.
+Ice blocks line the edges. Bank your dice off them.	Eisblöcke säumen die Ränder. Spiel deine Würfel über Bande.
+A narrow lane of ice. Slide your dice into the swarm.	Eine enge Eisbahn. Lass deine Würfel in den Schwarm rutschen.
+Frost Infantry shrug off freezing.	Frostinfanteristen lässt Frost kalt.
+Everything at once, on the iciest ground.	Alles auf einmal, auf dem glattesten Eis.
+The frozen siege engine guards the moon. Bring it down.	Die gefrorene Belagerungsmaschine bewacht den Mond. Hol sie runter.
+Throw your dice at the swarm. Fill blank faces and merge matching ones.	Wirf deine Würfel auf den Schwarm. Fülle leere Seiten und vereine gleiche.
+Raiders zigzag fast. Lead your throws.	Plünderer laufen schnell im Zickzack. Wirf vor sie.
+Shield Tanks block shots from the front. Throw dice onto them.	Schildpanzer blocken Schüsse von vorn. Wirf die Würfel auf sie drauf.
+Bounce blocks narrow the lane. Bank your throws off them.	Prallblöcke verengen die Bahn. Spiel über Bande.
+Flying Couriers stop and shoot from range. Take them down first.	Flugkuriere halten an und schießen aus der Ferne. Hol sie zuerst runter.
+Everything attacks at once.	Alles greift gleichzeitig an.
+The swarm's siege engine is here. Bring it down.	Die Belagerungsmaschine des Schwarms ist da. Hol sie runter.
+Wind lanes push dice in the air. Watch the arrows, or roll low with Steady throws.	Windbahnen treiben Würfel in der Luft. Achte auf die Pfeile oder roll flach mit ruhigen Würfen.
+Gale Walkers blow flying dice away. Roll low, or hit them with area faces.	Sturmläufer blasen fliegende Würfel weg. Roll flach oder nutze Flächenseiten.
+Two wind lanes blow in opposite directions. Curve your dice into the swarm.	Zwei Windbahnen wehen in entgegengesetzte Richtungen. Lenk deine Würfel in den Schwarm.
+A tailwind down the middle carries your dice far. Throw softer in it.	Rückenwind in der Mitte trägt deine Würfel weit. Wirf darin sanfter.
+Storm Couriers ride the wind. Catch them outside the wind lanes.	Sturmkuriere reiten den Wind. Erwisch sie außerhalb der Windbahnen.
+Everything at once. The middle lane gusts: wait for the calm.	Alles auf einmal. Die mittlere Bahn hat Böen: warte auf die Flaute.
+The storm siege engine rides the gale. Bring it down.	Die Sturm-Belagerungsmaschine reitet auf der Böe. Hol sie runter.
+Lava vents erupt in turns. Erupting vents burn enemies and launch your dice.	Lavaschlote brechen abwechselnd aus. Ausbrüche verbrennen Gegner und schleudern deine Würfel.
+Fast fireproof hounds. Kill them before they reach the barrier: they explode.	Schnelle, feuerfeste Hunde. Töte sie vor der Barriere: dort explodieren sie.
+A line of vents splits the field. Hold the swarm on it.	Eine Reihe Schlote teilt das Feld. Halte den Schwarm darauf fest.
+Basalt columns line the edges. Bank your dice off them.	Basaltsäulen säumen die Ränder. Spiel deine Würfel über Bande.
+Molten Raiders walk through the vents unharmed.	Glutplünderer laufen unverletzt durch die Schlote.
+Everything at once, in the hottest crater.	Alles auf einmal, im heißesten Krater.
+The molten siege engine rises from the crater. Bring it down.	Die glühende Belagerungsmaschine steigt aus dem Krater. Hol sie runter.
+
+# Market yükseltme adları (varlıklar)
+Core HP	Kern-LP
+Crystal Finder	Kristallsucher
+Impact	Aufprall
+Power	Kraft
+Recharge	Aufladen
+Steady	Ruhe
+Fourth Card	Vierte Karte
+Free Face Card	Gratis-Seite
+Scavenger	Sammler
+Head Start	Vorsprung
+Start Shield	Startschild
+Wave Repair	Wellenreparatur
+
+# Daily görevleri (varlık)
+
+# Özel isimler (48 · 15: Türkçede her şey Türkçe; 33'ün K7'si geri alındı)
+Home Moon	Heimatmond
+HOME MOON	HEIMATMOND
+Frost Moon	Frostmond
+Volcanic World	Vulkanwelt
+Crystal Rock	Kristallfels
+Storm Giant	Sturmriese
+Scrap Golem	Schrottgolem
+Glacier Maw	Gletscherschlund
+Cinder Colossus	Aschekoloss
+Prism Titan	Prismatitan
+The Gambler	Der Spieler
+Infantry	Infanterist
+Elite Infantry	Elite-Infanterist
+Raider	Plünderer
+Shield Tank	Schildpanzer
+Elite Shield Tank	Elite-Schildpanzer
+Flying Courier	Flugkurier
+Frost Infantry	Frostinfanterist
+Shardback	Splitterrücken
+Shard	Splitter
+Magma Hound	Magmahund
+Molten Raider	Glutplünderer
+Crystal Infantry	Kristallinfanterist
+Prism Warden	Prismawächter
+Gale Walker	Sturmläufer
+Storm Courier	Sturmkurier
+Scrap Crawler	Schrottkriecher
+Blank	Leer
+Plasma Blast	Plasma-Schlag
+Cryo Nova	Kryonova
+Chain Lightning	Kettenblitz
+Shockwave	Druckwelle
+Fusion Bomb	Fusions-Bombe
+Acid Cloud	Säurewolke
+Shield	Schild
+Turret	Geschütz
+Twin	Zwilling
+Vortex	Wirbel
+Overcharge	Überladung
+Salvage	Bergung
+Glacier	Gletscher
+Eruption	Ausbruch
+Levitate	Schweben
+Gale	Sturmböe
+Weighted	Gewicht
+Steady Grip	Fester Griff
+Magnet	Magnet
+Lucky Echo	Glücksecho
+Blank Spark	Leerfunke
+SPK	FNK
+ECH	ECH
+MAG	MAG
+STD	GRF
+WGT	GEW
+Echo	Echo
+Heavy	Schwer
+Sticky	Klebrig
+×2	×2
+×3	×3
+Normal	Normal
+Hazard	Gefahr
+Shardbacks	Splitterrücken
+Magma Hounds	Magmahunde
+Molten Raiders	Glutplünderer
+Prism Wardens	Prismawächter
+Gale Walkers	Sturmläufer
+Storm Couriers	Sturmkuriere
+
+# Tutorial (50)
+COMMAND	KOMMANDO
+DONE!	GESCHAFFT!
+NEXT	WEITER
+DEFEND!	VERTEIDIGE!
+The Core	Der Kern
+The dice	Die Würfel
+Our last outpost. The swarm is at the gate.	Unser letzter Außenposten. Der Schwarm steht vor dem Tor.
+The heart of our base. If the Core falls, the base falls.	Das Herz unserer Basis. Fällt der Kern, fällt die Basis.
+Our only weapon. Throw them, crush the swarm, power up their faces.	Unsere einzige Waffe. Wirf sie, zerschmettere den Schwarm, stärke ihre Seiten.
+THE CORE	DER KERN
+YOUR DICE	DEINE WÜRFEL
+The swarm reached {0}. Hold the line!	Der Schwarm hat {0} erreicht. Halte die Stellung!
+MISSION {0}/{1}	MISSION {0}/{1}
+MISSION	MISSION
+Short pull: STEADY throw	Kurz ziehen: RUHIGER Wurf
+Long pull: WILD throw	Lang ziehen: WILDER Wurf
+Start higher, throw far	Höher starten, weit werfen
+Put a new face on your die	Setz eine neue Seite auf deinen Würfel
+Match a face to level it up	Kombiniere gleiche Seiten zum Aufsteigen
+Roll a die over a pad	Roll einen Würfel über ein Feld
+Destroy a Shield Tank	Zerstöre einen Schildpanzer
+Missions done. Now protect the Core!	Missionen erfüllt. Jetzt beschütze den Kern!
+THE CORE: KEEP IT ALIVE	DER KERN: HALTE IHN AM LEBEN
+DIE IS BACK: THROW AGAIN	WÜRFEL IST ZURÜCK: WIRF ERNEUT
+AT THE BARRIER, THEY HIT THE CORE	AN DER BARRIERE GREIFEN SIE DEN KERN AN
+×2: DOUBLE POWER THIS THROW	×2: DOPPELTE KRAFT FÜR DIESEN WURF
+×3: TRIPLE POWER THIS THROW	×3: DREIFACHE KRAFT FÜR DIESEN WURF
+STICKY: DIE STOPS WHERE IT LANDS	KLEBRIG: WÜRFEL STOPPT, WO ER LANDET
+ECHO: FACE TRIGGERS TWICE	ECHO: SEITE WIRKT DOPPELT
+HEAVY: HITS HARDER, KNOCKS FARTHER	SCHWER: TRIFFT HÄRTER, STÖSST WEITER
+KILLS EARN SCRAP: SPEND IT HERE	ABSCHÜSSE BRINGEN SCHROTT: GIB IHN HIER AUS
+HAZARD: SAME LEVELS, HARDER	GEFAHR: GLEICHE LEVEL, SCHWERER
+UPGRADE: LEVEL UP ANY FACE	VERBESSERUNG: HEBT JEDE SEITE AN
+REPAIR: HEALS THE CORE	REPARATUR: HEILT DEN KERN
+II, III: A STRONGER FACE	II, III: EINE STÄRKERE SEITE
+SKIP: NO CARD THIS TIME	ÜBERSPRINGEN: DIESMAL KEINE KARTE
+CRYSTALS BUY PERMANENT POWER	KRISTALLE KAUFEN DAUERHAFTE KRAFT
+FLUX BUYS PERMANENT FACES	FLUX KAUFT DAUERHAFTE SEITEN
+COME DAILY, GET REWARDS	KOMM TÄGLICH, HOL DIR BELOHNUNGEN
+COLLECT STARS, OPEN CHESTS	SAMMLE STERNE, ÖFFNE TRUHEN
+PICK A PLANET, BEAT YOUR RECORD	WÄHLE EINEN PLANETEN, SCHLAG DEINEN REKORD
+CRYSTALS: PERMANENT UPGRADES IN THE MARKET	KRISTALLE: DAUERHAFTE VERBESSERUNGEN IM MARKT
+FLUX: PERMANENT FACES IN THE HANGAR, CONTINUE	FLUX: DAUERHAFTE SEITEN IM HANGAR, WEITERSPIELEN
+FLUX: CONTINUE · PERMANENT FACES IN THE HANGAR AFTER THE FIRST BOSS	FLUX: WEITERSPIELEN · DAUERHAFTE SEITEN IM HANGAR NACH DEM ERSTEN BOSS
+SCRAP: EARNED BY KILLS, SPENT THIS RUN	SCHROTT: DURCH ABSCHÜSSE, AUSGEGEBEN IN DIESER RUNDE
+COMMAND · {0}	KOMMANDO · {0}
+COMMAND · Well done. The base stands.	KOMMANDO · Gut gemacht. Die Basis steht.
+Stop them before the barrier. Get stronger in the Market.	Stopp sie vor der Barriere. Werde stärker im Markt.
+{0} broke through: throw onto it and keep hitting.	{0} ist durchgebrochen: Wirf auf ihn und triff weiter.
+{0} is fast: throw ahead of it.	{0} ist schnell: Wirf vor ihn.
+{0} blocks from the front: throw onto it.	{0} blockt von vorn: Wirf auf ihn drauf.
+{0} shoots from range: hit it first.	{0} schießt aus der Ferne: Triff ihn zuerst.
+{0} explodes at the barrier: stop it early.	{0} explodiert an der Barriere: Stopp ihn früh.
+{0} splits when killed: finish the pieces.	{0} teilt sich beim Tod: Erledige die Teile.
+{0} shields the others: break it first.	{0} schützt die anderen: Zerstör ihn zuerst.
+{0} has a crystal shield: break it first.	{0} hat einen Kristallschild: Brich ihn zuerst.
+{0} walks in the wind: roll low at it.	{0} läuft im Wind: Roll flach auf ihn.
+{0} resists freeze: use damage faces.	{0} widersteht Frost: Nutze Schadensseiten.
+{0} hits hard: take it down first.	{0} trifft hart: Schalte ihn zuerst aus.
+{0} reached the barrier: hit the crowd earlier.	{0} hat die Barriere erreicht: Triff die Menge früher.
+Empty: fill it with a card.	Leer: Fülle sie mit einer Karte.
+Powers up your next throw.	Verstärkt deinen nächsten Wurf.
+A big blast after a short fuse.	Eine große Explosion nach kurzer Zündschnur.
+Zaps from enemy to enemy.	Springt von Gegner zu Gegner.
+Opens a vent that blasts the area.	Öffnet einen Schlot, der den Bereich sprengt.
+Blasts enemies where it lands.	Sprengt Gegner, wo er landet.
+Freezes enemies in place.	Friert Gegner an Ort und Stelle ein.
+A wind lane that blows enemies back.	Eine Windbahn, die Gegner zurückweht.
+An ice field that slows enemies.	Ein Eisfeld, das Gegner verlangsamt.
+Pays for your Supply Drop.	Bezahlt deinen Nachschub.
+Lifts enemies, then slams them down.	Hebt Gegner an und schmettert sie nieder.
+A cloud that hurts over time.	Eine Wolke, die mit der Zeit Schaden macht.
+Protects the Core for a few seconds.	Schützt den Kern ein paar Sekunden lang.
+Buys time: pushes enemies back.	Verschafft Zeit: stößt Gegner zurück.
+Stays and shoots nearby enemies.	Bleibt und schießt auf Gegner in der Nähe.
+Two throws in one.	Zwei Würfe in einem.
+Pulls enemies together for your next hit.	Zieht Gegner für deinen nächsten Treffer zusammen.
+HOW TO PLAY	SO WIRD GESPIELT
+THROW	WERFEN
+Drag back from anywhere on the lower screen and let go. The longer the pull, the farther the die flies.	Zieh irgendwo im unteren Bildschirm zurück und lass los. Je länger du ziehst, desto weiter fliegt der Würfel.
+STEADY OR WILD	RUHIG ODER WILD
+Short pull: STEADY, the top face comes up. Long pull: WILD, it flies farther but the face is random.	Kurz ziehen: RUHIG, die obere Seite kommt. Lang ziehen: WILD, fliegt weiter, aber die Seite ist zufällig.
+FACES AND DRAFT	SEITEN UND KARTENWAHL
+After each wave, pick a card and put it on an empty face of a die. That face triggers when it lands on top.	Wähle nach jeder Welle eine Karte und setz sie auf eine leere Seite eines Würfels. Diese Seite wirkt, wenn sie oben landet.
+MERGE	VEREINEN
+Put a face on the same face to level it up. II and III are stronger.	Setz eine Seite auf die gleiche Seite, um sie aufzuwerten. II und III sind stärker.
+PADS	FELDER
+Roll a die over a pad on the field: ×2 and ×3 power, Sticky stops, Echo repeats, Heavy hits harder.	Roll einen Würfel über ein Feld: ×2 und ×3 Kraft, Klebrig stoppt, Echo wiederholt, Schwer trifft härter.
+Enemies that reach the barrier hit the Core. If the Core falls, the run is over. Hit them before they arrive.	Gegner an der Barriere greifen den Kern an. Fällt der Kern, ist die Runde vorbei. Triff sie, bevor sie ankommen.
+CRYSTALS, FLUX, SCRAP	KRISTALLE, FLUX, SCHROTT
+Crystals: permanent upgrades in the Market. Flux: permanent faces in the Hangar. Scrap: Supply Drop during a run.	Kristalle: dauerhafte Verbesserungen im Markt. Flux: dauerhafte Seiten im Hangar. Schrott: Nachschub während der Runde.
+Each planet has a rule: ice, lava vents, low gravity, wind. Stars open chests; beat the boss to unlock Hazard.	Jeder Planet hat eine Regel: Eis, Lavaschlote, niedrige Schwerkraft, Wind. Sterne öffnen Truhen; besiege den Boss, um Gefahr freizuschalten.
+
+# Sonsuz mod (49)
+ENDLESS	ENDLOS
+Endless	Endlos
+The waves never end. How long can you hold?	Die Wellen enden nie. Wie lange hältst du durch?
+The waves never end. No rewards, only records: how far can you go?	Die Wellen enden nie. Keine Belohnungen, nur Rekorde: Wie weit kommst du?
+BEST: WAVE {0}	BESTWERT: WELLE {0}
+{0} KILLS	{0} ABSCHÜSSE
+Best hit {0}  ·  Longest {1}	Bester Treffer {0}  ·  Längste {1}
+No record yet	Noch kein Rekord
+Reach {0} in the campaign	Erreiche {0} in der Kampagne
+PLAY	SPIELEN
+Endless  ·  Wave {0}	Endlos  ·  Welle {0}
+Best {0}	Bestwert {0}
+NEW RECORD!	NEUER REKORD!
+NEW RECORD: WAVE {0}	NEUER REKORD: WELLE {0}
+NEW RECORD: {0} KILLS	NEUER REKORD: {0} ABSCHÜSSE
+NEW RECORD: BEST HIT {0}	NEUER REKORD: BESTER TREFFER {0}
+NEW RECORD: TIME {0}	NEUER REKORD: ZEIT {0}
+Wave {0}	Welle {0}
+Leaving ends the run; your record is kept.	Verlassen beendet die Runde; dein Rekord bleibt.
+
+# Hangar anlatımı ve dalga sadeleştirme (51, K10 / K11)
+GOT IT	VERSTANDEN
+Permanent face	Dauerhafte Seite
+A face you buy here is on your dice at the start of every level, in place of a blank face.	Eine hier gekaufte Seite ist zu Beginn jedes Levels auf deinem Würfel, anstelle einer leeren Seite.
+Flux is rare	Flux ist selten
+Flux comes from bosses, star chests, Daily and Market ads. A face costs 120; Continue costs Flux too. Pick a face you will use on many levels.	Flux gibt es von Bossen, Sternentruhen, Täglich und Markt-Werbung. Eine Seite kostet 120; Weiterspielen kostet auch Flux. Wähle eine Seite, die du in vielen Levels nutzt.
+Swap any time	Jederzeit tauschen
+You buy a face once. It sits on one die at a time; move it or remove it any time, for free.	Du kaufst eine Seite einmal. Sie sitzt immer auf einem Würfel; verschieb oder entfern sie jederzeit, kostenlos.
+Buy a face in the Hangar with Flux: it starts on a die at every level. Flux is rare; move or remove the face any time, for free.	Kauf eine Seite im Hangar mit Flux: Sie startet in jedem Level auf einem Würfel. Flux ist selten; verschieb oder entfern die Seite jederzeit, kostenlos.
+
+# Yaş ve rıza (46, Adım 4; resmî metinler; 15.10: genel reklam + hukuki sebep)
+Your year of birth	Dein Geburtsjahr
+Please enter a valid year.	Bitte gib ein gültiges Jahr ein.
+Privacy notice	Datenschutzhinweis
+Data controller: Yemre Games\n\nThe game uses the Google AdMob service to display ads. For this purpose, your device's advertising ID, your approximate location derived from your IP address and information about your interactions with ads are collected automatically by Google and processed on servers outside your country in order to display and measure ads and to prevent abuse. Your game progress is stored only on your device.\n\nPersonalized ads are shown only if you have given your explicit consent; personalized ads are not shown to users under the age of 18. If you do not give your explicit consent, ads will continue to be shown in the game; however, these ads are selected on the basis of the content of the game and your approximate location rather than your interests, and your advertising ID is processed solely for the purposes of limiting how often ads are shown, aggregated reporting and preventing abuse.\n\nIf you give your explicit consent, information about how you play the game and crash reports are collected, together with app and device identifiers, through the Google Firebase services (Google Analytics for Firebase and Firebase Crashlytics) in order to improve the game and fix errors, and are processed on servers outside your country. This data is not collected from users under the age of 18 or from users who have not given their explicit consent. When the game starts, it downloads a file containing game settings (such as difficulty values) from our website; apart from the technical connection information required for any internet request (such as your IP address), no identifier is sent with this request.\n\nThe processing of personal data for personalized ads and for game improvement data is based on your explicit consent. The processing of personal data for non-personalized ads is based on our legitimate interest in sustaining the game, which is offered free of charge, through advertising revenue, pursuant to Article 5(2)(f) of the Turkish Personal Data Protection Law No. 6698 (the “Law”).\n\nYou may exercise your rights under applicable data protection law, including Article 11 of the Law, by writing to the e-mail address above. Further details are available in the Privacy Policy.	Verantwortlicher: Yemre Games\n\nDas Spiel nutzt den Dienst Google AdMob, um Werbung anzuzeigen. Dazu werden die Werbe-ID Ihres Geräts, Ihr aus Ihrer IP-Adresse abgeleiteter ungefährer Standort und Informationen über Ihre Interaktionen mit Werbung automatisch von Google erhoben und auf Servern außerhalb Ihres Landes verarbeitet, um Werbung anzuzeigen und zu messen und Missbrauch zu verhindern. Ihr Spielfortschritt wird nur auf Ihrem Gerät gespeichert.\n\nPersonalisierte Werbung wird nur angezeigt, wenn Sie Ihre ausdrückliche Einwilligung gegeben haben; Nutzern unter 18 Jahren wird keine personalisierte Werbung angezeigt. Wenn Sie keine ausdrückliche Einwilligung geben, wird im Spiel weiterhin Werbung angezeigt; diese wird jedoch anhand des Spielinhalts und Ihres ungefähren Standorts statt Ihrer Interessen ausgewählt, und Ihre Werbe-ID wird nur verarbeitet, um die Häufigkeit der Werbung zu begrenzen, zusammengefasste Berichte zu erstellen und Missbrauch zu verhindern.\n\nWenn Sie Ihre ausdrückliche Einwilligung geben, werden Informationen darüber, wie Sie spielen, und Absturzberichte zusammen mit App- und Gerätekennungen über die Dienste von Google Firebase (Google Analytics for Firebase und Firebase Crashlytics) erhoben, um das Spiel zu verbessern und Fehler zu beheben, und auf Servern außerhalb Ihres Landes verarbeitet. Diese Daten werden nicht von Nutzern unter 18 Jahren und nicht von Nutzern ohne ausdrückliche Einwilligung erhoben. Beim Start lädt das Spiel eine Datei mit Spieleinstellungen (etwa Schwierigkeitswerten) von unserer Website herunter; außer den technischen Verbindungsdaten, die für jede Internetanfrage nötig sind (etwa Ihre IP-Adresse), wird mit dieser Anfrage keine Kennung gesendet.\n\nDie Verarbeitung personenbezogener Daten für personalisierte Werbung und für Daten zur Spielverbesserung beruht auf Ihrer ausdrücklichen Einwilligung. Die Verarbeitung personenbezogener Daten für nicht personalisierte Werbung beruht auf unserem berechtigten Interesse, das kostenlos angebotene Spiel über Werbeeinnahmen zu erhalten, gemäß Artikel 5 Abs. 2 Buchst. f des türkischen Gesetzes Nr. 6698 zum Schutz personenbezogener Daten (das „Gesetz“).\n\nSie können Ihre Rechte nach dem geltenden Datenschutzrecht, einschließlich Artikel 11 des Gesetzes, ausüben, indem Sie an die oben genannte E-Mail-Adresse schreiben. Weitere Einzelheiten finden Sie in der Datenschutzerklärung.
+I HAVE READ THIS	ICH HABE ES GELESEN
+Personalized ads	Personalisierte Werbung
+I CONSENT	ICH WILLIGE EIN
+I DO NOT CONSENT	ICH WILLIGE NICHT EIN
+PLEASE WAIT…	BITTE WARTEN…
+AD PREFERENCES	WERBEEINSTELLUNGEN
+Game improvement data	Daten zur Spielverbesserung
+
+# Ödüllü reklamlar (46, Adım 5)
+INTERNET REQUIRED	INTERNET ERFORDERLICH
+LOADING AD…	WERBUNG LÄDT…
+NO AD RIGHT NOW, TRY AGAIN SOON	GERADE KEINE WERBUNG, VERSUCH ES GLEICH NOCHMAL
+×2 CRYSTALS  +{0}	×2 KRISTALLE  +{0}
+Ad ×2	Werbung ×2
+NEW CARDS	NEUE KARTEN
+WATCH	VIDEO
+Free with an ad  ·  {0}/{1} left today	Gratis mit Werbung  ·  heute noch {0}/{1}
+
+# Menüdeki karartmalı el (50, 15.10)
+DAILY REWARDS UNLOCKED	TAGESBELOHNUNGEN FREIGESCHALTET
+
+# Lisanslar (57, Ayarlar)
+LICENSES	LIZENZEN
+
+# Kişiselleştirme (59, Hangar STYLE)
+FACES	SEITEN
+STYLE	STIL
+GOALS	ZIELE
+DICE SKINS	WÜRFEL-SKINS
+For the selected dice	Für den gewählten Würfel
+THROW TRAILS	WURFSPUREN
+All dice	Alle Würfel
+AIM LINE	ZIELLINIE
+FACE MASTERY	SEITEN-MEISTERSCHAFT
+Use a face in runs, then master it with crystals. Looks only.	Nutze eine Seite in Runden und meistere sie dann mit Kristallen. Nur Optik.
+DEFAULT	STANDARD
+MASTERED	GEMEISTERT
+{0} is fully mastered	{0} ist voll gemeistert
+Use {0} {1} more times in runs	Nutze {0} noch {1}-mal in Runden
+Master {0} (Hazard III boss)	Meistere {0} (Gefahr-III-Boss)
+Complete {0} Daily Challenges	Schaffe {0} Tagesherausforderungen
+Achievement reward	Erfolgsbelohnung
+You have {0} Flux and {1} crystals. Styles change looks only.	Du hast {0} Flux und {1} Kristalle. Stile ändern nur die Optik.
+Ember	Glut
+Frost	Frost
+Toxic	Gift
+Void	Leere
+Gold	Gold
+Obsidian	Obsidian
+Moonstone	Mondstein
+Magma	Magma
+Prism	Prisma
+Challenger	Herausforderer
+Champion	Champion
+Spark	Funke
+Ion	Ion
+Plasma	Plasma
+Ghost	Geist
+Comet	Komet
+Cyan	Cyan
+Lime	Limette
+Rose	Rose
+
+# Günlük Meydan Okuma ve başarımlar (59)
+DAILY CHALLENGE	TAGESHERAUSFORDERUNG
+REPLAY	NOCHMAL SPIELEN
+Done today.	Heute erledigt.
+Streak {0} · Best {1}	Serie {0} · Beste {1}
+Defeat {0}'s boss to unlock	Besiege den Boss von {0} zum Freischalten
+COMPLETE!	GESCHAFFT!
+FAILED	GESCHEITERT
+STREAK: {0} DAYS	SERIE: {0} TAGE
+CHALLENGES COMPLETED: {0}	HERAUSFORDERUNGEN GESCHAFFT: {0}
+ALREADY COMPLETED TODAY	HEUTE SCHON GESCHAFFT
+ACHIEVEMENT: {0}	ERFOLG: {0}
+NEW STYLE: {0}	NEUER STIL: {0}
+New challenge tomorrow.	Morgen gibt es eine neue Herausforderung.
+Try again. Today's challenge counts once you win.	Versuch es nochmal. Die heutige Herausforderung zählt, sobald du gewinnst.
+Reward: {0}	Belohnung: {0}
+{0} of {1} achievements	{0} von {1} Erfolgen
+First Victory	Erster Sieg
+Win a level	Gewinne ein Level
+Moon Breaker	Mondbrecher
+Defeat Home Moon's boss	Besiege den Boss des Heimatmonds
+Conqueror	Eroberer
+Defeat all 5 planet bosses	Besiege alle 5 Planetenbosse
+Star Collector	Sternensammler
+Earn 60 stars	Sammle 60 Sterne
+Star Master	Sternenmeister
+Earn all 120 stars	Sammle alle 120 Sterne
+Into the Hazard	Ab in die Gefahr
+Clear a Hazard level	Schaffe ein Gefahr-Level
+Planet Master	Planetenmeister
+Master a planet (Hazard III boss)	Meistere einen Planeten (Gefahr-III-Boss)
+Grand Master	Großmeister
+Master all 5 planets	Meistere alle 5 Planeten
+Exterminator	Vernichter
+Defeat 1,000 enemies	Besiege 1.000 Gegner
+Annihilator	Auslöscher
+Defeat 10,000 enemies	Besiege 10.000 Gegner
+Endurance	Ausdauer
+Reach wave 20 in Endless	Erreiche Welle 20 in Endlos
+Unbreakable	Unzerbrechlich
+Reach wave 40 in Endless	Erreiche Welle 40 in Endlos
+Adept	Kenner
+Master a face	Meistere eine Seite
+Virtuoso	Virtuose
+Fully master a face	Meistere eine Seite voll
+Daily Fighter	Tageskämpfer
+Complete 7 Daily Challenges	Schaffe 7 Tagesherausforderungen
+On a Roll	Siegesserie
+Complete Daily Challenges 7 days in a row	Schaffe Tagesherausforderungen 7 Tage in Folge
+Collector	Sammler
+Own 5 styles	Besitze 5 Stile
+Arsenal	Arsenal
+Own 8 permanent faces	Besitze 8 dauerhafte Seiten
+dice skin	Würfel-Skin
+throw trail	Wurfspur
+aim line	Ziellinie
+
+# Bildirimler (60)
+NOTIFICATIONS	MITTEILUNGEN
+Shall we let you know when your daily rewards are ready?	Sollen wir dir Bescheid geben, wenn deine Tagesbelohnungen bereit sind?
+At most once a day, never on days you play.	Höchstens einmal am Tag, nie an Tagen, an denen du spielst.
+YES	JA
+NOT NOW	JETZT NICHT
+Daily rewards	Tagesbelohnungen
+Daily rewards and your next goal, at most once a day.	Tagesbelohnungen und dein nächstes Ziel, höchstens einmal am Tag.
+Daily rewards are ready	Deine Tagesbelohnungen sind bereit
+Calendar reward, Daily Chest and Daily Challenge are waiting.	Kalenderbelohnung, Tagestruhe und Tagesherausforderung warten.
+Calendar reward and Daily Chest are waiting.	Kalenderbelohnung und Tagestruhe warten.
+New upgrade available	Neue Verbesserung verfügbar
+You have enough crystals for an upgrade. Power up your dice!	Du hast genug Kristalle für eine Verbesserung. Stärke deine Würfel!
+Your dice are ready	Deine Würfel sind bereit
+Back to the siege?	Zurück zur Belagerung?
+Level {0} is waiting for you.	Level {0} wartet auf dich.
+The boss still stands: {0}	Der Boss steht noch: {0}
+Hazard levels and Endless records are waiting.	Gefahr-Level und Endlos-Rekorde warten.
+
+# Günlük sistem: yeni görevler, değiştirme, haftalık sandık (61)
+Win a Hazard level	Gewinne ein Gefahr-Level
+Defeat a boss	Besiege einen Boss
+Trigger faces {0} times	Löse {0}-mal Seiten aus
+Win with a permanent face	Gewinne mit einer dauerhaften Seite
+Earn {0} crystals	Sammle {0} Kristalle
+New task: {0}	Neue Aufgabe: {0}
+Weekly chest	Wochentruhe
+Weekly chest: {0}	Wochentruhe: {0}
+Last week's chest: +{0} crystals, +{1} Flux	Truhe der letzten Woche: +{0} Kristalle, +{1} Flux
+Last week's chest: +{0} crystals	Truhe der letzten Woche: +{0} Kristalle
+Last week's chest: +{0} Flux	Truhe der letzten Woche: +{0} Flux
+
+# Market: yüz seviyeleri (64)
+{0}  LV {1}	{0}  ST. {1}
+Face levels are permanent. Each boss raises the level cap.	Seitenstufen sind dauerhaft. Jeder Boss hebt die Stufengrenze an.
+{0} to raise the level cap	{0}, um die Stufengrenze anzuheben
+Highest level cap reached	Höchste Stufengrenze erreicht
+{0} is already on this face	{0} ist schon auf dieser Seite
+Starts on the dice at level {0} (Market).	Startet auf dem Würfel mit Stufe {0} (Markt).
+
+# Destek (64-C)
+RETRY WITH ASSIST  -{0}%	MIT HILFE NOCHMAL  -{0} %
+ASSIST ON: ENEMY HP -{0}%	HILFE AN: GEGNER-LP -{0} %
+
+# 65: nasıl oynanır + 1. seviye (birleştirme kalktı)
+FACE LEVELS	SEITENSTUFEN
+Upgrade your faces in the Market with crystals, from level 1 to 5. Each boss you beat raises the level cap.	Verbessere deine Seiten im Markt mit Kristallen, von Stufe 1 bis 5. Jeder besiegte Boss hebt die Stufengrenze an.
+Throw your dice at the swarm. Fill blank faces with new ones.	Wirf deine Würfel auf den Schwarm. Fülle leere Seiten mit neuen.
+
+# 65: sonsuz listesi
+No planet rule	Keine Planetenregel
+
+# 69: 1.1 (Market düğmesi, güncelleme kartı, videolu kart)
+RETRY LEVEL {0}	LEVEL {0} NOCHMAL
+NEW VERSION	NEUE VERSION
+A new version of Dice Bastion is ready.	Eine neue Version von Dice Bastion ist bereit.
+UPDATE	AKTUALISIEREN
+LATER	SPÄTER
+UPDATE READY	UPDATE BEREIT
+Restart the game to finish the update.	Starte das Spiel neu, um das Update abzuschließen.
+UPDATE REQUIRED	UPDATE ERFORDERLICH
+This version is no longer supported. Update to keep playing.	Diese Version wird nicht mehr unterstützt. Aktualisiere, um weiterzuspielen.
+SHORT PULL: STEADY  ·  THIS FACE	KURZ ZIEHEN: RUHIG  ·  DIESE SEITE
+LONG PULL: WILD  ·  RANDOM FACE	LANG ZIEHEN: WILD  ·  ZUFÄLLIGE SEITE
+
+# 71: rıza ekranları
+Welcome!	Willkommen!
+Year of birth	Geburtsjahr
+Dice Bastion is published by Yemre Games. The game is free and supported by ads; Google, which shows the ads, uses some device information for this.	Dice Bastion wird von Yemre Games veröffentlicht. Das Spiel ist kostenlos und werbefinanziert; Google, das die Werbung anzeigt, nutzt dafür einige Geräteinformationen.
+Privacy notice ›	Datenschutzhinweis ›
+Details ›	Details ›
+Two quick questions	Zwei kurze Fragen
+One quick question	Eine kurze Frage
+Should ads be picked based on your interests? If you say no, you will see the same number of ads, they just won't be picked for you. (Google uses your advertising ID for this; the data is processed outside your country.)	Soll Werbung nach deinen Interessen ausgewählt werden? Wenn du Nein sagst, siehst du genauso viel Werbung, nur nicht für dich ausgewählt. (Google nutzt dafür deine Werbe-ID; die Daten werden außerhalb deines Landes verarbeitet.)
+Would you like to help us improve the game by sending gameplay statistics and crash reports to Google? (The data is processed outside your country.)	Möchtest du uns helfen, das Spiel zu verbessern, indem du Spielstatistiken und Absturzberichte an Google sendest? (Die Daten werden außerhalb deines Landes verarbeitet.)
+You can change this at any time in Settings > Ad Preferences.	Du kannst das jederzeit unter Optionen > Werbeeinstellungen ändern.
+NO	NEIN
+
+# 71: tutorial
+×2 POWER	×2 KRAFT
+×3 POWER	×3 KRAFT
+STICKY: STOPS WHERE IT LANDS	KLEBRIG: STOPPT, WO ER LANDET
+ECHO: FACE TWICE	ECHO: SEITE DOPPELT
+HEAVY: HITS HARDER	SCHWER: TRIFFT HÄRTER
+
+# 71: ekran efekti
+SCREEN FX	BILDEFFEKTE
+
+# 72: video kartı
+THE DIE HITS ALL IN ITS PATH	DER WÜRFEL TRIFFT ALLES IM WEG
+THE TOP FACE FIRES ITS POWER	DIE OBERE SEITE ENTFESSELT IHRE KRAFT
+
+# 72: ipuçları
+Short pull: the die lands close and comes back sooner.	Kurz ziehen: Der Würfel landet nah und kommt schneller zurück.
+Short pull keeps the top face. Long pull gives a random face.	Kurz ziehen behält die obere Seite. Lang ziehen gibt eine zufällige Seite.
+The die damages every enemy it hits on its way.	Der Würfel trifft jeden Gegner auf seinem Weg.
+Level up your faces in the Market's FACES tab to make them hit harder.	Verbessere deine Seiten im Tab SEITEN im Markt, damit sie härter treffen.
+Roll over ×2 and ×3 pads to make that throw stronger.	Roll den Würfel über ×2- und ×3-Felder, damit dieser Wurf stärker wird.
+Lost a level? Buy permanent upgrades with crystals in the Market.	Level verloren? Kauf dauerhafte Upgrades mit Kristallen im Markt.
+
+# 72: eğitim
+TRAINING {0}/{1}	TRAINING {0}/{1}
+Touch above the die, pull down and release. A long pull throws far.	Tippe über den Würfel, zieh nach unten und lass los. Lang ziehen wirft weit.
+Long pull: the die flies far and the face is random.	Lang ziehen: Der Würfel fliegt weit, die Seite ist zufällig.
+Robots at the Core! A short pull keeps the die close and keeps its top face.	Roboter am Kern! Kurz ziehen wirft den Würfel nah und behält die obere Seite.
+Short pull: the top face stays the same.	Kurz ziehen: Die obere Seite bleibt gleich.
+Now you! Stop the robots.	Jetzt du! Halte die Roboter auf.
+Training complete!	Training abgeschlossen!
+Hold your finger down, pull down, then release.	Halte den Finger, zieh nach unten und lass dann los.
+Pull further down for a long throw.	Zieh weiter nach unten für einen langen Wurf.
+Too far! Pull down just a little.	Zu weit! Zieh nur ein kleines Stück nach unten.
+Aim at the robots: pull straight down.	Ziel auf die Roboter: zieh gerade nach unten.
+Throw near the robots with a short pull.	Wirf kurz gezogen neben die Roboter.
+
+# 72: Level 1 adı
+First Contact	Erstkontakt
+
+# 72: eğitim 2
+Pull down far, then release.	Zieh weit nach unten und lass los.
+Short pull: the top face stays.	Kurz ziehen: Die obere Seite bleibt.
+The icon in the ring is the face you'll get.	Das Symbol im Ring ist die Seite, die kommt.
+
+# 73: Meta SDK
+Three quick questions	Drei kurze Fragen
+Can we share with Meta (Facebook, Instagram) that you installed and opened the game, so we can measure our ads there? (Meta uses your advertising ID; the data is processed outside your country.)	Dürfen wir Meta (Facebook, Instagram) mitteilen, dass du das Spiel installiert und geöffnet hast, damit wir unsere Werbung dort messen können? (Meta nutzt deine Werbe-ID; die Daten werden außerhalb deines Landes verarbeitet.)
+Meta: If you are 18 or older, outside the EEA, the UK and Switzerland, and you give your explicit consent, the Meta SDK sends information that you installed and opened the game, together with your advertising ID and device information, to Meta Platforms in order to measure and improve our ads on Facebook and Instagram; this data is processed on servers outside your country. The legal basis is your explicit consent. Without your consent the Meta SDK is not started and no data is sent to Meta. You may withdraw your consent at any time under Settings > Ad Preferences.	Meta: Wenn Sie 18 Jahre oder älter sind, sich außerhalb des EWR, des Vereinigten Königreichs und der Schweiz befinden und Ihre ausdrückliche Einwilligung geben, sendet das Meta SDK die Information, dass Sie das Spiel installiert und geöffnet haben, zusammen mit Ihrer Werbe-ID und Geräteinformationen an Meta Platforms, um unsere Werbung auf Facebook und Instagram zu messen und zu verbessern; diese Daten werden auf Servern außerhalb Ihres Landes verarbeitet. Rechtsgrundlage ist Ihre ausdrückliche Einwilligung. Ohne Ihre Einwilligung wird das Meta SDK nicht gestartet und es werden keine Daten an Meta gesendet. Sie können Ihre Einwilligung jederzeit unter Optionen > Werbeeinstellungen widerrufen.
+
+# 73: rıza özeti
+Your choice	Deine Wahl
+If you allow:	Wenn du zustimmst:
+Ads are picked based on your interests (Google)	Werbung wird nach deinen Interessen ausgewählt (Google)
+Gameplay statistics and crash reports are sent to help improve the game (Google)	Spielstatistiken und Absturzberichte werden gesendet, um das Spiel zu verbessern (Google)
+That you installed and opened the game is shared to measure our ads (Meta: Facebook, Instagram)	Dass du das Spiel installiert und geöffnet hast, wird geteilt, um unsere Werbung zu messen (Meta: Facebook, Instagram)
+Your advertising ID and device identifiers are used; the data is processed outside your country. If you say no, you see the same number of ads and the whole game stays open.	Deine Werbe-ID und Gerätekennungen werden genutzt; die Daten werden außerhalb deines Landes verarbeitet. Wenn du ablehnst, siehst du gleich viel Werbung und das ganze Spiel bleibt offen.
+ACCEPT ALL	ALLE AKZEPTIEREN
+REJECT ALL	ALLE ABLEHNEN
+Choose one by one ›	Einzeln auswählen ›
+
+# 73: Meta geri alma notu
+Sharing with Meta stops completely the next time you open the game.	Die Weitergabe an Meta endet vollständig, wenn du das Spiel das nächste Mal öffnest.
+
+# 75: 2.0
+Defeat the boss of {0}	Besiege den Boss von {0}
+Your Endless record is waiting.	Dein Endlos-Rekord wartet.
+Each planet has a rule: ice, lava vents, low gravity, wind. Stars open chests; beat the boss to reach the next planet.	Jeder Planet hat eine Regel: Eis, Lavaschlote, geringe Schwerkraft, Wind. Sterne öffnen Truhen; besiege den Boss, um zum nächsten Planeten zu gelangen.
+Hard	Schwer
+Very hard	Sehr schwer
+Extreme	Extrem
+Freeze {0} s, {1} m, then slow\n{2} damage	{0} s einfrieren, {1} m, dann verlangsamen\n{2} Schaden
+Fills Overdrive by {0}%\nOverdrive: all six faces strike	Füllt Overdrive um {0} %\nOverdrive: alle sechs Seiten schlagen zu
+OD	OD
+READY	BEREIT
+COMBO ×{0}	KOMBO ×{0}
+MEGA COMBO ×{0}	MEGA-KOMBO ×{0}
+ULTRA ×{0}	ULTRA ×{0}
+DOUBLES!	PASCH!
+TRIPLES!	DREIER-PASCH!
+Same face on two dice	Gleiche Seite auf zwei Würfeln
+Overdrive ready	Overdrive bereit
+OVERDRIVE READY	OVERDRIVE BEREIT
+Your next die calls an orbital strike	Dein nächster Würfel ruft einen Orbitalschlag
+ORBITAL STRIKE	ORBITALSCHLAG
+OVERDRIVE READY! Throw: the mothership strikes.	OVERDRIVE BEREIT! Wirf: das Mutterschiff schlägt zu.
+Defeat robots to fill the bar again.	Besiege Roboter, um die Leiste wieder zu füllen.
+COMMANDER	KOMMANDANTIN
+Robots are landing on our moon! Stop them before they reach the Core.	Roboter landen auf unserem Mond! Halte sie auf, bevor sie den Kern erreichen.
+Good shot! Up close, you choose the face.	Guter Wurf! Aus der Nähe wählst du die Seite.
+The mothership is in orbit. When the bar is full, call it down!	Das Mutterschiff ist im Orbit. Ist die Leiste voll, ruf es herbei!
+Here they come. Hold the line, Cadet!	Da kommen sie. Halte die Stellung, Kadett!
+Well done, Cadet. The Core is yours to defend.	Gut gemacht, Kadett. Die Verteidigung des Kerns liegt bei dir.
+OVERDRIVE	OVERDRIVE
+Defeat robots to fill the bar on the left. When it is full, your next die calls an orbital strike: all six faces hit from the sky.	Besiege Roboter, um die Leiste links zu füllen. Ist sie voll, ruft dein nächster Würfel einen Orbitalschlag: Alle sechs Seiten schlagen vom Himmel ein.
+DOUBLES AND COMBOS	PASCH UND KOMBOS
+Two dice showing the same face: DOUBLES, that face strikes twice. Many robots at once: COMBO, and the bar fills faster.	Zwei Würfel zeigen dieselbe Seite: PASCH, diese Seite schlägt zweimal zu. Viele Roboter auf einmal: KOMBO, und die Leiste füllt sich schneller.
+Clear level {0}	Schließe Level {0} ab
+Aurora	Aurora
+Cinder	Glut
+Quartz	Quarz
+Thunder	Donner
+
+# 75: eğitim yeniden (Design Session #6)
+Pull down a little, then release.	Zieh ein wenig nach unten und lass los.
+Again! A different face.	Noch mal! Eine andere Seite.
+Again, far away!	Noch mal, weit weg!
+Far away, the die rolls. Any face can come!	In der Ferne rollt der Würfel. Jede Seite ist möglich!
+Good shot!	Guter Wurf!
+BOUGHT!	GEKAUFT!
+REPLAY TUTORIAL	TUTORIAL WIEDERHOLEN
+
+# 75: STYLE kalktı, sekme MASTERY (2.2)
+MASTERY	MEISTERSCHAFT
+You have {0} crystals. Mastery changes looks only.	Du hast {0} Kristalle. Meisterschaft ändert nur die Optik.
+
+# 75: yenilgide ne kadar yaklaşıldı (3.4)
+BOSS: {0}% HP LEFT	BOSS: {0} % LEBEN ÜBRIG
+FINAL WAVE · {0} ROBOTS LEFT	LETZTE WELLE · {0} ROBOTER ÜBRIG
+
+# 75: sıradaki ödül ve yarının ödülü (4.1)
+NEXT · LEVEL {0}	ALS NÄCHSTES · LEVEL {0}
+LEVELS LEFT: {0}	VERBLEIBENDE LEVEL: {0}
+EXTRA DIE	EXTRA-WÜRFEL
+NEW PLANET: {0}	NEUER PLANET: {0}
+Tomorrow: {0}	Morgen: {0}
+NEXT: {0}	ALS NÄCHSTES: {0}
+
+# 75: bildirimde sıradaki ödül (4.3)
+Next reward: {0}	Nächste Belohnung: {0}
+
+# 75: Ayarlar başlıkları (4.5)
+SOUND AND FEEL	SOUND & GEFÜHL
+GAME	SPIEL
+PRIVACY	DATENSCHUTZ
+
+# 75: Hangar yuva seviyesi ve ara ödüller (4.4)
+HANGAR SLOT LV {0}	HANGAR-PLATZ ST. {0}
+HANGAR SLOT LV {0} UNLOCKED	HANGAR-PLATZ ST. {0} FREIGESCHALTET
++{0} CRYSTALS	+{0} KRISTALLE
+SLOT LV {0}/{1}	PLATZ ST. {0}/{1}
+NEXT: FACE +{0} LEVEL	ALS NÄCHSTES: SEITE +{0} STUFE
+FACE +{0} LEVEL	SEITE +{0} STUFE
+Clear LEVEL {0} to unlock slot level {1}	Schaffe LEVEL {0}, um Platz-Stufe {1} freizuschalten
+Starts on the dice at level {0} (Market {1} + slot {2}).	Startet auf dem Würfel mit Stufe {0} (Markt {1} + Platz {2}).
+
+# 75: sandık açılış ekranı (4.9)
+TAP TO OPEN	ZUM ÖFFNEN TIPPEN
+COLLECT	EINSAMMELN
+STAR CHEST	STERNENTRUHE
+FIRST CHEST	ERSTE TRUHE
+WEEKLY CHEST	WOCHENTRUHE
+OPENED!	GEÖFFNET!
+TRY IT TODAY	HEUTE TESTEN
+FACE UPGRADE	SEITEN-UPGRADE
+CRYSTALS + FACE UPGRADE	KRISTALLE + SEITEN-UPGRADE
+
+# 75: Market sadeleştirme (4.8)
+Level up your faces in the Market's FACE LEVELS tab to make them hit harder.	Verbessere deine Seiten im Tab SEITENSTUFEN im Markt, damit sie härter treffen.
+
+# 75: Nasıl Oynanır güncellemesi (6.1)
+Buy a face in the Hangar with Flux: it starts on a die at every level. Upgrade the slot with Flux and the face starts at a higher level. Move or remove it any time, for free.	Kauf eine Seite im Hangar mit Flux: Sie startet in jedem Level auf einem Würfel. Mit Flux verbesserte Plätze starten höher. Jederzeit kostenlos verschieben oder entfernen.
+Upgrade your faces in the Market with crystals, from level 1 to 5. Star chests give free levels too. Each boss you beat raises the level cap.	Verbessere deine Seiten im Markt mit Kristallen, von Stufe 1 bis 5. Sternentruhen geben auch kostenlose Stufen. Jeder besiegte Boss hebt die Stufengrenze an.

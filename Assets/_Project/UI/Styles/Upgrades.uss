@@ -1,0 +1,992 @@
+/* Market (21; eski Upgrades, 14): kristalle kalıcı geliştirmeler. Dal sekmeleri (CORE / DICE / ECONOMY) + satır kartlar:
+   ikon karosu, ad, seviye çizgileri, etki, fiyat düğmesi. Ana ekranda Market sekmesinin içeriği (gövde ana ekrana taşınır);
+   özetten açılınca kendi başlığı, kristali ve BACK düğmesiyle tam ekran. */
+
+.market {
+    background-color: rgb(8, 10, 18);
+}
+
+.market__bg {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url("../Sprites/T_UI_SpaceBg.png");
+    -unity-background-scale-mode: scale-and-crop;
+    opacity: 0.7;
+}
+
+.market__top {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    flex-shrink: 0;   /* 64: tam ekranda liste uzayınca başlık ezilip katman şeridinin altına giriyordu */
+    height: 150px;
+    padding: 28px 40px 0 40px;
+}
+
+.market__title {
+    font-size: 64px;
+    -unity-font-style: bold;
+    letter-spacing: 6px;
+    color: var(--color-text);
+}
+
+.market__crystals {
+    transition-property: scale;
+    transition-duration: 0.07s;
+}
+
+.market__crystals--pulse {
+    scale: 1.12 1.12;
+}
+
+.market__host {
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-height: 0;
+}
+
+.market__body {
+    flex-grow: 1;
+    padding: 0 40px;
+}
+
+.market__heading {
+    margin-top: 6px;
+}
+
+/* dal sekmeleri */
+.market__tabs {
+    flex-direction: row;
+    margin-top: 10px;
+    border-bottom-width: 3px;
+    border-color: rgba(255, 255, 255, 0.12);
+}
+
+.market__tab {
+    flex-grow: 1;
+    flex-basis: 0;
+    height: 126px;
+    margin: 0;
+    padding: 0;
+    border-width: 0;
+    border-radius: 0;
+    border-bottom-width: 6px;
+    border-color: rgba(0, 0, 0, 0);
+    font-size: 36px;   /* 75 (4.8): "YÜZ SEVİYELERİ" sığsın (önce 40 / 5) */
+    -unity-font-style: bold;
+    letter-spacing: 3px;
+    white-space: normal;
+    -unity-text-align: middle-center;
+    color: var(--color-text-dim);
+    background-color: rgba(0, 0, 0, 0);
+}
+
+.market__tab:hover {
+    background-color: rgba(0, 0, 0, 0);
+}
+
+.market__tab--on {
+    color: var(--amber);
+    border-color: var(--amber);
+}
+
+.market__scroll {
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-height: 0;
+    margin-top: 20px;
+}
+
+/* 71 (1.2): uzun listede (ÇEKİRDEK / YÜZLER) katman şeridi, Flux satırı ve sekmeler ezilmesin; yalnız liste küçülür */
+.market__tier,
+.market__flux,
+.market__tabs {
+    flex-shrink: 0;
+}
+
+/* 1.2 (71): DICE sekmesi kaydırmasız; kısa ekranda kartlar 190 px'ten 150 px'e kadar küçülür, taşan kısım kesilir */
+.market__fixed {
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-height: 0;
+    margin-top: 20px;
+    overflow: hidden;
+}
+
+.market__fixed > .market__branch {
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-height: 0;
+}
+
+.market__fixed .die-tabs { flex-shrink: 0; }   /* 71: kısa ekranda zar sekmeleri ezilip karta binmesin */
+.market__fixed #die-cards {
+    flex-shrink: 1;
+    min-height: 0;
+}
+
+.market__fixed #die-cards > .node {
+    flex-shrink: 1;
+    min-height: 150px;
+}
+
+/* satır kart */
+.node {
+    flex-direction: row;
+    align-items: center;
+    min-height: 214px;
+    margin-bottom: 22px;
+    padding: 20px 24px 20px 24px;
+    background-image: url("../Sprites/T_UI_Panel.png");
+    -unity-slice-left: 40;
+    -unity-slice-top: 40;
+    -unity-slice-right: 40;
+    -unity-slice-bottom: 40;
+    transition-property: scale, opacity;
+    transition-duration: 0.12s;
+}
+
+.node--locked {
+    opacity: 0.5;
+    background-image: url("../Sprites/T_UI_PanelDim.png");
+}
+
+.node--maxed {
+    background-image: url("../Sprites/T_UI_PanelOk.png");
+}
+
+.node--bought {
+    scale: 1.03 1.03;
+    background-image: url("../Sprites/T_UI_PanelSel.png");
+}
+
+.node__tile {
+    flex-shrink: 0;
+    width: 140px;
+    height: 140px;
+    justify-content: center;
+    align-items: center;
+    background-image: url("../Sprites/T_UI_Tile.png");
+    -unity-slice-left: 24;
+    -unity-slice-top: 24;
+    -unity-slice-right: 24;
+    -unity-slice-bottom: 24;
+}
+
+.node--locked .node__tile {
+    background-image: url("../Sprites/T_UI_TileOff.png");
+}
+
+.node__icon {
+    width: 100px;
+    height: 100px;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.node__text {
+    flex-grow: 1;
+    flex-shrink: 1;
+    margin: 0 20px 0 28px;
+}
+
+.node__name {
+    font-size: 44px;
+    -unity-font-style: bold;
+    letter-spacing: 3px;
+    color: var(--color-text);
+}
+
+.node__pips {
+    flex-direction: row;
+    align-items: center;
+    margin-top: 8px;
+}
+
+/* 75 (4.8): çizgilerin yanında "SV 2/5" */
+.node__lv {
+    margin-left: 8px;
+    font-size: 28px;
+    -unity-font-style: bold;
+    letter-spacing: 2px;
+    color: var(--amber);
+}
+
+.node__pip {
+    width: 40px;
+    height: 16px;
+    margin-right: 6px;
+    background-image: url("../Sprites/T_UI_PipOff.png");
+}
+
+.node__pip--on {
+    background-image: url("../Sprites/T_UI_PipOn.png");
+}
+
+.node__effect {
+    margin-top: 8px;
+    font-size: 34px;
+    white-space: normal;
+    color: var(--color-text-dim);
+}
+
+.node__buy {
+    flex-shrink: 0;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 250px;
+    min-width: 0;
+    height: 126px;
+    margin: 0;
+    padding: 0 18px;
+    color: var(--ink);
+}
+
+.node__buy-icon {
+    width: 54px;
+    height: 54px;
+    margin-right: 10px;
+    -unity-background-image-tint-color: rgb(20, 60, 70);
+}
+
+.node__price {
+    font-size: 46px;
+    -unity-font-style: bold;
+    color: var(--ink);
+}
+
+.node--poor .node__buy {
+    opacity: 0.55;
+}
+
+/* 72: ilk Market dersi: alınabilen yükseltme düğmeleri nabız gibi parlar (el yok, seçim oyuncunun) */
+.node__buy--lesson {
+    border-width: 5px;
+    border-color: rgba(255, 226, 120, 0.55);
+    border-radius: 14px;
+    transition-property: scale, border-color, -unity-background-image-tint-color;
+    transition-duration: 0.45s;
+    transition-timing-function: ease-in-out;
+}
+
+.node__buy--lesson-hi {
+    scale: 1.07 1.07;
+    border-color: rgb(255, 250, 220);
+    -unity-background-image-tint-color: rgb(255, 255, 225);
+}
+
+.node--maxed .node__buy,
+.node--locked .node__buy {
+    background-image: url("../Sprites/T_UI_BtnOff.png");
+}
+
+.node--maxed .node__price,
+.node--locked .node__price {
+    color: rgb(150, 158, 176);
+}
+
+.market__hint {
+    min-height: 60px;
+    margin: 6px 0 14px 0;
+    font-size: 32px;
+    -unity-text-align: middle-center;
+    white-space: normal;
+    color: var(--color-text-dim);
+}
+
+.market__hint--bad {
+    color: var(--color-bad);
+}
+
+/* 75 (4.8): alttaki ipucu satırı kalktı; uyarı ("Yetersiz kristal" vb.) listenin altında üste binen kısa bildirim */
+.market__toast {
+    position: absolute;
+    left: 40px;
+    right: 40px;
+    bottom: 26px;
+    min-height: 0;
+    margin: 0;
+    padding: 20px 28px;
+    border-radius: 18px;
+    border-width: 3px;
+    border-color: rgba(255, 110, 110, 0.55);
+    background-color: rgb(12, 16, 32);   /* opak: doğrusal renk uzayında 0,94 bile alttaki turuncuyu sızdırıyordu */
+    font-size: 34px;
+    -unity-font-style: bold;
+}
+
+.market__back {
+    flex-shrink: 0;
+    margin: 0 40px 28px 40px;
+}
+
+/* 69 (K5): [BACK] [PLAY / RETRY LEVEL n] satırı; küçük BACK yalnız özetten açılınca (SetPlayNext) */
+.market__back-row {
+    flex-direction: row;
+    flex-shrink: 0;
+    margin: 0 40px 28px 40px;
+}
+
+.market__back-row .market__back {
+    flex-grow: 1;
+    flex-basis: 0;
+    min-width: 0;
+    margin: 0;
+}
+
+.market__return {
+    flex-shrink: 0;
+    min-width: 0;
+    margin: 0 16px 0 0;
+    padding: 0 30px;
+}
+
+/* geliştirme ikonları (UI/Icons/Upgrades, ui_sprites.py) — sınıf: "node--" + MetaNodeConfig.id */
+.node--meta_castle_hp .node__icon { background-image: url("../Icons/Upgrades/T_Up_CastleHp.png"); }
+.node--meta_wave_repair .node__icon { background-image: url("../Icons/Upgrades/T_Up_WaveRepair.png"); }
+.node--meta_start_shield .node__icon { background-image: url("../Icons/Upgrades/T_Up_StartShield.png"); }
+.node--meta_quick_return .node__icon { background-image: url("../Icons/Upgrades/T_Up_QuickReturn.png"); }
+.node--meta_heavy_impact .node__icon { background-image: url("../Icons/Upgrades/T_Up_HeavyImpact.png"); }
+.node--meta_third_die .node__icon { background-image: url("../Icons/Upgrades/T_Up_ThirdDie.png"); }
+.node--meta_fourth_die .node__icon { background-image: url("../Icons/Upgrades/T_Up_FourthDie.png"); }
+.node--meta_steady_hand .node__icon { background-image: url("../Icons/Upgrades/T_Up_SteadyHand.png"); }
+.node--meta_gold_rush .node__icon { background-image: url("../Icons/Upgrades/T_Up_GoldRush.png"); }
+.node--meta_head_start .node__icon { background-image: url("../Icons/Upgrades/T_Up_HeadStart.png"); }
+.node--meta_free_card .node__icon { background-image: url("../Icons/Upgrades/T_Up_FreeCard.png"); }
+.node--meta_fourth_card .node__icon { background-image: url("../Icons/Upgrades/T_Up_FourthCard.png"); }
+.node--meta_crystal_finder .node__icon { background-image: url("../Icons/Upgrades/T_Up_CrystalFinder.png"); }
+
+/* 28 (Design Session #28): katman şeridi, zar seçici, katman kilidi */
+.market__tier {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 6px;
+    padding: 8px 22px;   /* 75 (4.8): ince tek satır (önce 14 / 24) */
+    background-image: url("../Sprites/T_UI_PanelDim.png");
+    -unity-slice-left: 40;
+    -unity-slice-top: 40;
+    -unity-slice-right: 40;
+    -unity-slice-bottom: 40;
+}
+
+.market__tier-text {
+    flex-shrink: 0;
+    font-size: 34px;
+    -unity-font-style: bold;
+    letter-spacing: 4px;
+    color: var(--amber);
+}
+
+.market__tier-next {
+    flex-shrink: 1;
+    margin-left: 20px;
+    font-size: 28px;
+    white-space: normal;
+    -unity-text-align: middle-right;
+    color: var(--color-text-dim);
+}
+
+.die-tabs {
+    flex-direction: row;
+    justify-content: space-between;
+    margin-bottom: 14px;   /* 48: 22 → 14 (DICE bölümü kaydırmasız sığsın) */
+}
+
+.die-tab {
+    flex-grow: 1;
+    flex-basis: 0;
+    height: 124px;   /* 48: 150 → 124 */
+    margin: 0 8px;
+    padding: 0;
+    justify-content: center;
+    align-items: center;
+    border-width: 0;
+    background-color: rgba(0, 0, 0, 0);
+    background-image: url("../Sprites/T_UI_TileOff.png");
+    -unity-slice-left: 24;
+    -unity-slice-top: 24;
+    -unity-slice-right: 24;
+    -unity-slice-bottom: 24;
+}
+
+/* 48 (testçi: "marketteki zarlar menüsü aşağıya kayabiliyor ama bir şey yok"): durum / gezinme çubuğu açık 16:9 telefonda
+   DICE bölümü (sekmeler + 4 kart, 1116 px) görünür alanı ~70 px aşıyor, liste boşa kayıyordu → zar kartları biraz sık */
+#die-cards > .node {
+    min-height: 190px;
+    margin-bottom: 14px;
+}
+
+.die-tab:hover {
+    background-color: rgba(0, 0, 0, 0);
+}
+
+.die-tab--on {
+    background-image: url("../Sprites/T_UI_Tile.png");
+}
+
+.die-tab--locked {
+    opacity: 0.35;
+}
+
+.die-tab__letter {
+    font-size: 64px;
+    -unity-font-style: bold;
+    color: var(--color-text);
+}
+
+.die-tab__caption {
+    margin-top: -6px;
+    font-size: 32px;
+    letter-spacing: 3px;
+    color: var(--color-text-dim);
+}
+
+.die-tab--on .die-tab__caption {
+    color: var(--color-text);
+}
+
+.node__pip--closed {
+    opacity: 0.25;
+}
+
+.node--capped .node__buy {
+    background-image: url("../Sprites/T_UI_BtnOff.png");
+}
+
+.node--capped .node__price {
+    font-size: 38px;
+    color: rgb(150, 158, 176);
+}
+
+/* zar başına geliştirmelerin ikonları */
+.node--die_impact .node__icon { background-image: url("../Icons/Upgrades/T_Up_HeavyImpact.png"); }
+.node--die_recharge .node__icon { background-image: url("../Icons/Upgrades/T_Up_QuickReturn.png"); }
+.node--die_power .node__icon { background-image: url("../Icons/Upgrades/T_Up_DiePower.png"); }
+.node--die_steady .node__icon { background-image: url("../Icons/Upgrades/T_Up_SteadyHand.png"); }
+
+/* ---------------------------------------------------------------- Hangar (28, Design Session #28, K8): zar başına kalıcı yüz */
+
+.hangar__dice {
+    margin-top: 22px;
+}
+
+.hangar__die-face {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    width: 58px;
+    height: 58px;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.hangar__slot {
+    flex-direction: row;
+    align-items: center;
+    min-height: 200px;
+    padding: 20px 24px;
+    background-image: url("../Sprites/T_UI_PanelSel.png");
+    -unity-slice-left: 40;
+    -unity-slice-top: 40;
+    -unity-slice-right: 40;
+    -unity-slice-bottom: 40;
+}
+
+.hangar__slot--empty {
+    background-image: url("../Sprites/T_UI_PanelDim.png");
+}
+
+.hangar__slot-tile {
+    flex-shrink: 0;
+    width: 150px;
+    height: 150px;
+    padding: 14px;
+    background-image: url("../Sprites/T_UI_Tile.png");
+    -unity-slice-left: 24;
+    -unity-slice-top: 24;
+    -unity-slice-right: 24;
+    -unity-slice-bottom: 24;
+}
+
+.hangar__slot--empty .hangar__slot-tile {
+    background-image: url("../Sprites/T_UI_TileOff.png");
+}
+
+.hangar__slot-icon {
+    flex-grow: 1;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.hangar__slot-text {
+    flex-grow: 1;
+    flex-shrink: 1;
+    margin: 0 16px 0 26px;
+}
+
+.hangar__slot-name {
+    font-size: 40px;
+    -unity-font-style: bold;
+    letter-spacing: 3px;
+    white-space: normal;
+    color: var(--color-text);
+}
+
+.hangar__slot-desc {
+    margin-top: 6px;
+    font-size: 32px;
+    white-space: normal;
+    color: var(--color-text-dim);
+}
+
+.hangar__remove {
+    flex-shrink: 0;
+    width: 200px;
+    min-width: 0;
+    height: 110px;
+    margin: 0;
+    padding: 0;
+    font-size: 34px;
+}
+
+.hangar__scroll {
+    margin-top: 18px;
+}
+
+/* 75 (4.4): Hangar yuva seviyesi satırı (seçili zarın yuvasının altında) */
+.hangar__slotlv {
+    flex-direction: row;
+    align-items: center;
+    margin-top: 12px;
+    padding: 8px 12px 8px 24px;
+    border-width: 2px;
+    border-radius: 14px;
+    border-color: rgba(160, 110, 255, 0.45);
+    background-color: rgba(120, 80, 220, 0.12);
+}
+
+.hangar__slotlv--max {
+    border-color: rgba(255, 255, 255, 0.18);
+    background-color: rgba(255, 255, 255, 0.04);
+}
+
+.hangar__slotlv--up {
+    background-color: rgba(160, 110, 255, 0.35);
+}
+
+.hangar__slotlv-text {
+    flex-grow: 1;
+    flex-shrink: 1;
+    font-size: 30px;
+    -unity-font-style: bold;
+    letter-spacing: 1px;
+    white-space: normal;
+    color: var(--color-text);
+}
+
+.hangar__slotlv-up {
+    flex-shrink: 0;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 200px;
+    min-width: 0;
+    height: 96px;
+    margin: 0 0 0 16px;
+    padding: 0;
+}
+
+.hangar__slotlv-up--locked {
+    opacity: 0.55;
+}
+
+.hangar__slotlv-up--poor .hangar__slotlv-price {
+    color: rgb(232, 76, 66);
+}
+
+.hangar__slotlv-icon {
+    width: 40px;
+    height: 40px;
+    margin-right: 8px;
+}
+
+.hangar__slotlv-price {
+    font-size: 34px;
+    -unity-font-style: bold;
+}
+
+.hangar__grid {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+/* yüz kartı: 4 sütun */
+.hface {
+    width: 24%;
+    align-items: center;
+    margin-bottom: 18px;
+    padding: 16px 8px 14px 8px;
+    background-image: url("../Sprites/T_UI_Panel.png");
+    -unity-slice-left: 40;
+    -unity-slice-top: 40;
+    -unity-slice-right: 40;
+    -unity-slice-bottom: 40;
+    transition-property: scale, opacity;
+    transition-duration: 0.12s;
+}
+
+.hface--on {
+    background-image: url("../Sprites/T_UI_PanelSel.png");
+}
+
+.hface--bought {
+    scale: 1.06 1.06;
+}
+
+.hface__tile {
+    width: 140px;
+    height: 140px;
+    padding: 12px;
+    background-image: url("../Sprites/T_UI_Tile.png");
+    -unity-slice-left: 24;
+    -unity-slice-top: 24;
+    -unity-slice-right: 24;
+    -unity-slice-bottom: 24;
+}
+
+.hface--locked .hface__tile {
+    background-image: url("../Sprites/T_UI_TileOff.png");
+}
+
+.hface__icon {
+    flex-grow: 1;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.hface--locked .hface__icon {
+    opacity: 0.3;
+}
+
+.hface__tag {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    padding: 0 8px;
+    font-size: 32px;
+    -unity-font-style: bold;
+    letter-spacing: 1px;
+    color: var(--ink);
+    background-color: var(--amber);
+}
+
+.hface__name {
+    height: 86px;   /* 32: "CHAIN LIGHTNING" iki satır (26 px'te 68, 30 px'te 79) */
+    margin-top: 8px;
+    font-size: 30px;
+    -unity-font-style: bold;
+    letter-spacing: 1px;
+    white-space: normal;
+    -unity-text-align: middle-center;
+    color: var(--color-text);
+}
+
+.hface--locked .hface__name {
+    color: var(--color-text-dim);
+}
+
+.hface__button {
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    align-self: stretch;
+    min-width: 0;
+    height: 126px;   /* 32: dokunma 126 px */
+    margin: 6px 0 0 0;
+    padding: 0 6px;
+    background-image: url("../Sprites/T_UI_BtnPrimary.png");
+}
+
+.hface__price-icon {
+    width: 44px;
+    height: 44px;
+    margin-right: 6px;
+    -unity-background-image-tint-color: rgb(58, 18, 96);
+}
+
+.hface__price {
+    font-size: 34px;
+    -unity-font-style: bold;
+    letter-spacing: 1px;
+    color: var(--ink);
+}
+
+.hface--poor .hface__button {
+    opacity: 0.55;
+}
+
+.hface--locked .hface__button {
+    background-image: url("../Sprites/T_UI_BtnOff.png");
+}
+
+.hface--locked .hface__price {
+    color: rgb(150, 158, 176);
+}
+
+.hface--owned .hface__button {
+    background-image: url("../Sprites/T_UI_BtnGhost.png");
+}
+
+.hface--owned .hface__price {
+    color: var(--amber);
+}
+
+.hface--on .hface__button {
+    background-image: url("../Sprites/T_UI_BtnPrimary.png");
+}
+
+.hface--on .hface__price {
+    color: var(--ink);
+}
+
+
+/* ---------------------------------------------------------------- 59 (Design Session #59): Hangar alt sekmeleri ve STYLE */
+
+.hangar__tabs {
+    flex-direction: row;
+    flex-shrink: 0;   /* sayfa uzun olunca sekme satırı ezilmesin */
+    margin: 6px -8px 0 -8px;
+}
+
+.hangar__tab {
+    flex-grow: 1;
+    flex-basis: 0;
+    min-width: 0;
+    height: 104px;
+    margin: 0 8px;
+    padding: 0;
+    font-size: 38px;
+    -unity-font-style: bold;
+    letter-spacing: 4px;
+    color: var(--color-text-dim);
+    border-width: 0;
+    background-color: rgba(0, 0, 0, 0);
+    background-image: url("../Sprites/T_UI_TileOff.png");
+    -unity-slice-left: 24;
+    -unity-slice-top: 24;
+    -unity-slice-right: 24;
+    -unity-slice-bottom: 24;
+}
+
+.hangar__tab:hover {
+    background-color: rgba(0, 0, 0, 0);
+}
+
+.hangar__tab--on {
+    color: var(--amber);
+    background-image: url("../Sprites/T_UI_Tile.png");
+}
+
+.hangar__page {
+    flex-grow: 1;
+    flex-shrink: 1;
+}
+
+.hangar__page > .die-tabs {
+    flex-shrink: 0;
+}
+
+.hstyle__die-swatch {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    width: 34px;
+    height: 34px;
+    border-radius: 17px;
+}
+
+.hstyle__section {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin: 18px 0 14px 0;
+    padding: 12px 22px;
+    background-image: url("../Sprites/T_UI_PanelDim.png");
+    -unity-slice-left: 40;
+    -unity-slice-top: 40;
+    -unity-slice-right: 40;
+    -unity-slice-bottom: 40;
+}
+
+.hstyle__section-title {
+    font-size: 36px;
+    -unity-font-style: bold;
+    letter-spacing: 4px;
+    color: var(--amber);
+}
+
+.hstyle__section-sub {
+    flex-shrink: 1;
+    margin-left: 18px;
+    font-size: 28px;
+    white-space: normal;
+    -unity-text-align: middle-right;
+    color: var(--color-text-dim);
+}
+
+.hstyle__swatch {
+    flex-grow: 1;
+    margin: 10px;
+    border-radius: 58px;
+    border-width: 8px;
+}
+
+.hstyle__swatch--trail {
+    margin: 34px 4px;
+    border-radius: 20px;
+}
+
+.hstyle__swatch--aim {
+    margin: 48px 2px;
+    border-radius: 8px;
+    border-width: 4px;
+}
+
+.hstyle__swatch--default {
+    background-color: rgb(240, 162, 28);
+    border-color: rgb(255, 214, 140);
+    opacity: 0.85;
+}
+
+.hstyle__tier {
+    background-color: var(--violet);
+    color: var(--color-text);
+}
+
+/* 59: GOALS (başarımlar) satırı */
+.hgoal {
+    flex-direction: row;
+    align-items: center;
+    min-height: 150px;
+    margin-bottom: 14px;
+    padding: 16px 26px;
+    background-image: url("../Sprites/T_UI_PanelDim.png");
+    -unity-slice-left: 40;
+    -unity-slice-top: 40;
+    -unity-slice-right: 40;
+    -unity-slice-bottom: 40;
+}
+
+.hgoal--done {
+    background-image: url("../Sprites/T_UI_PanelSel.png");
+}
+
+.hgoal__text {
+    flex-grow: 1;
+    flex-shrink: 1;
+    margin-right: 18px;
+}
+
+.hgoal__title {
+    font-size: 36px;
+    -unity-font-style: bold;
+    letter-spacing: 2px;
+    white-space: normal;
+    color: var(--color-text);
+}
+
+.hgoal__desc {
+    margin-top: 4px;
+    font-size: 30px;
+    white-space: normal;
+    color: var(--color-text-dim);
+}
+
+.hgoal__progress {
+    flex-shrink: 0;
+    font-size: 36px;
+    -unity-font-style: bold;
+    color: var(--color-text-dim);
+}
+
+.hgoal--done .hgoal__progress {
+    color: var(--amber);
+}
+
+.hstyle--progress .hface__price {
+    font-size: 30px;
+}
+
+/* ---------------------------------------------------------------- 46 (Adım 5): reklamla Flux (katman şeridinin altı) */
+
+.market__flux {
+    flex-direction: row;
+    align-items: center;
+    margin-top: 10px;
+    margin-bottom: 4px;
+    padding: 14px 20px 14px 24px;
+    background-image: url("../Sprites/T_UI_PanelDim.png");
+    -unity-slice-left: 40;
+    -unity-slice-top: 40;
+    -unity-slice-right: 40;
+    -unity-slice-bottom: 40;
+}
+
+.market__flux-icon {
+    flex-shrink: 0;
+    width: 76px;
+    height: 76px;
+}
+
+.market__flux-text {
+    flex-grow: 1;
+    flex-shrink: 1;
+    margin: 0 16px 0 20px;
+}
+
+.market__flux-title {
+    font-size: 40px;
+    -unity-font-style: bold;
+    letter-spacing: 3px;
+    color: var(--violet);
+}
+
+.market__flux-info {
+    margin-top: 2px;
+    font-size: 30px;
+    white-space: normal;
+    color: var(--color-text-dim);
+}
+
+.market__flux-btn {
+    flex-shrink: 0;
+    width: 290px;
+    min-width: 0;
+    height: 104px;
+    margin: 0;
+    padding: 0 16px;
+    font-size: 40px;
+}
+
+.market__flux-btn .adbtn__icon {
+    width: 46px;
+    height: 46px;
+    margin-right: 12px;
+}
+
+.market__flux--done .market__flux-icon,
+.market__flux--done .market__flux-title {
+    opacity: 0.5;
+}
+
+/* 64 (Design Session #64): YÜZLER sekmesi: yüz ikonu dokudan (kod); açılmamış yüz soluk */
+.node--face .node__icon {
+    width: 112px;
+    height: 112px;
+}
+
+.node--face.node--locked .node__icon {
+    -unity-background-image-tint-color: rgba(255, 255, 255, 0.3);
+}

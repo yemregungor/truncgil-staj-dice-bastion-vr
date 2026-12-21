@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 84880f9826dbbd24683061fac816e786, type: 3}
+  m_Name: EndlessConfig
+  m_EditorClassIdentifier: DiceSiege.Runtime::DiceSiege.Data.EndlessConfig
+  enabled: 1
+  wavesPerSection: 5
+  fillWaves: 9
+  wavesPerRosterStep: 3
+  baseBudget: 20
+  budgetPerWave: 10
+  hugeBudgetScale: 1.3
+  hugeGroupScale: 1.25
+  startHpScale: 1
+  hpGrowth: 1.07
+  startPace: 0.85
+  paceWaves: 9
+  speedPerWave: 0.01
+  speedCapOverMax: 0.1
+  wavesPerExtraElite: 10
+  maxElites: 6

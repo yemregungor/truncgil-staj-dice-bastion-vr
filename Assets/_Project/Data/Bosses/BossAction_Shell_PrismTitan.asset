@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b32cab43cedea0e4793fa2fce42caf39, type: 3}
+  m_Name: BossAction_Shell_PrismTitan
+  m_EditorClassIdentifier: DiceSiege.Runtime::DiceSiege.Data.Bosses.ShellAction
+  windup: 1
+  telegraphRadius: 2.4
+  color: {r: 0.62, g: 0.95, b: 1, a: 1}
+  cue: {fileID: 11400000, guid: be0cea6d43b69bc4a979331b5f80d428, type: 2}
+  followBoss: 1
+  shellHp: 100
+  speedWhileShelled: 0.6

@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f9e762f2b252e9f4ca9e7e6778cc15de, type: 3}
+  m_Name: BossAction_SwallowDie_CinderColossus
+  m_EditorClassIdentifier: DiceSiege.Runtime::DiceSiege.Data.Bosses.SwallowDieAction
+  windup: 0.8
+  telegraphRadius: 3
+  color: {r: 0.72, g: 0.45, b: 1, a: 1}
+  cue: {fileID: 11400000, guid: 0acb3dc68c1d76240b674ef4ccaa798e, type: 2}
+  followBoss: 0
+  swallowTime: 6
+  maxDice: 1
+  spitDamage: 120
+  spitCue: {fileID: 11400000, guid: 04d6fb51c9908664c8a9aef3b92e87a8, type: 2}

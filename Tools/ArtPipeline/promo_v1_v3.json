@@ -1,0 +1,248 @@
+{
+ "out": "v1_v3.mp4",
+ "work": "/home/claude/video/work_v3",
+ "segments": [
+  {
+   "src": "a_mega_02.mp4",
+   "a": 0.1,
+   "b": 3.1,
+   "events": "a_mega_02_events.json",
+   "slow": [
+    0.62,
+    1.22,
+    0.5
+   ],
+   "zoom": [
+    0.64,
+    1.12,
+    [
+     540,
+     1150
+    ]
+   ],
+   "flash": [
+    0.64
+   ],
+   "captions": [
+    {
+     "text": "4 DICE",
+     "style": "big",
+     "size": 140,
+     "y": 340,
+     "t0": 0.0
+    },
+    {
+     "text": "VS",
+     "style": "white",
+     "size": 90,
+     "y": 500,
+     "t0": 0.55
+    },
+    {
+     "text": "50 ENEMIES",
+     "style": "big",
+     "size": 120,
+     "y": 610,
+     "t0": 0.85,
+     "color": [
+      255,
+      255,
+      255,
+      255
+     ]
+    }
+   ]
+  },
+  {
+   "src": "b_plain_01.mp4",
+   "a": 0.2,
+   "b": 2.8,
+   "events": "b_plain_01_events.json",
+   "captions": [
+    {
+     "text": "It starts with a plain die...",
+     "style": "box",
+     "size": 62,
+     "y": 330,
+     "t0": 0.2
+    }
+   ]
+  },
+  {
+   "src": "c_draft_01.mp4",
+   "a": 0.3,
+   "b": 2.75,
+   "fingers": [
+    {
+     "t0": 0.8,
+     "t1": 1.25,
+     "x0": 194,
+     "y0": 480,
+     "x1": 390,
+     "y1": 1170
+    }
+   ],
+   "captions": [
+    {
+     "text": "Every wave: add a new face",
+     "style": "box",
+     "size": 60,
+     "y": 830,
+     "t0": 0.25
+    }
+   ]
+  },
+  {
+   "src": "hook_raw_03.mp4",
+   "a": 0.95,
+   "b": 4.75,
+   "events": "hook_raw_03_events.json",
+   "captions": [
+    {
+     "text": "Lightning.",
+     "style": "white",
+     "size": 88,
+     "y": 330,
+     "t0": 0.25,
+     "t1": 1.95
+    },
+    {
+     "text": "Frost.",
+     "style": "white",
+     "size": 88,
+     "y": 440,
+     "t0": 0.6,
+     "t1": 1.95
+    },
+    {
+     "text": "Fire.",
+     "style": "white",
+     "size": 88,
+     "y": 550,
+     "t0": 0.95,
+     "t1": 1.95
+    },
+    {
+     "text": "Acid.",
+     "style": "big",
+     "size": 88,
+     "y": 660,
+     "t0": 1.3,
+     "t1": 1.95
+    },
+    {
+     "text": "16 faces to combine",
+     "style": "box",
+     "size": 66,
+     "y": 330,
+     "t0": 2.05
+    }
+   ]
+  },
+  {
+   "src": "e_boss_01.mp4",
+   "a": 0.2,
+   "b": 3.4,
+   "captions": [
+    {
+     "text": "Then the boss shows up...",
+     "style": "box",
+     "size": 62,
+     "y": 420,
+     "t0": 0.3
+    }
+   ]
+  },
+  {
+   "src": "e_boss_02.mp4",
+   "a": 0.2,
+   "b": 4.95,
+   "slow": [
+    0.42,
+    0.95,
+    0.5
+   ],
+   "flash": [
+    0.47
+   ],
+   "zoom": [
+    0.46,
+    1.1,
+    [
+     540,
+     700
+    ]
+   ],
+   "card": {
+    "t0": 2.75,
+    "lines": [
+     [
+      "DICE BASTION",
+      "/home/claude/video/ChakraPetch-Bold.ttf",
+      116,
+      [
+       255,
+       255,
+       255,
+       255
+      ],
+      22
+     ],
+     [
+      "Dice roguelite tower defense",
+      "/home/claude/video/ChakraPetch-SemiBold.ttf",
+      48,
+      [
+       220,
+       225,
+       240,
+       255
+      ],
+      30
+     ]
+    ],
+    "button": "PLAY FREE",
+    "button_y": 1100
+   },
+   "captions": [
+    {
+     "text": "TOPPLE IT.",
+     "style": "big",
+     "size": 140,
+     "y": 420,
+     "t0": 0.33,
+     "t1": 2.75
+    },
+    {
+     "text": "Search \"Dice Bastion\" on Google Play",
+     "style": "white",
+     "size": 46,
+     "y": 1290,
+     "t0": 3.0
+    }
+   ]
+  }
+ ],
+ "transitions": [
+  {
+   "type": "fadewhite",
+   "dur": 0.35
+  },
+  {
+   "type": "smoothup",
+   "dur": 0.35
+  },
+  {
+   "type": "zoomin",
+   "dur": 0.3
+  },
+  {
+   "type": "fadeblack",
+   "dur": 0.4
+  },
+  {
+   "type": "fade",
+   "dur": 0.25
+  }
+ ]
+}

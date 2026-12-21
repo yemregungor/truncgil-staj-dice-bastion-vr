@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 63d06d8d2fc31df4696499a79cb98043, type: 3}
+  m_Name: Item_LuckyEcho
+  m_EditorClassIdentifier: DiceSiege.Runtime::DiceSiege.Data.Items.LuckyEchoItem
+  id: lucky_echo
+  displayName: Lucky Echo
+  shortLabel: ECH
+  color: {r: 0.36078432, g: 0.7176471, b: 0.74509805, a: 1}
+  icon: {fileID: 2800000, guid: 8599ce2ab591a744aa2667853b831511, type: 3}
+  cue: {fileID: 0}
+  draftWeight: 1
+  chance: 0.2
+  delay: 0.35

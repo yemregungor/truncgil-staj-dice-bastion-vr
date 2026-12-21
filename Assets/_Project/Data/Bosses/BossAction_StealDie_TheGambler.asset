@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d01bd21e77558ce48941eddad9fd27d9, type: 3}
+  m_Name: BossAction_StealDie_TheGambler
+  m_EditorClassIdentifier: DiceSiege.Runtime::DiceSiege.Data.Bosses.StealDieAction
+  windup: 1
+  telegraphRadius: 0.9
+  color: {r: 1, g: 0.82, b: 0.25, a: 1}
+  cue: {fileID: 11400000, guid: abb3e2470c40bc149b5ac3282f90a765, type: 2}
+  followBoss: 0
+  holdTime: 6
+  castleDamage: 0.1
+  throwTime: 0.7
+  throwArc: 2.5
+  reach: 1.2
+  pendingWindow: 3
+  winBackCue: {fileID: 11400000, guid: abb3e2470c40bc149b5ac3282f90a765, type: 2}
+  throwHitCue: {fileID: 11400000, guid: ef761d59637067e41a25cb0ced40dbd8, type: 2}
+  holdColor: {r: 1, g: 0.82, b: 0.25, a: 1}

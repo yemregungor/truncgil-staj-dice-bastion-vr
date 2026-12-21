@@ -1,0 +1,120 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8ff09fc0560a15c4aaf30da35673082c, type: 3}
+  m_Name: Planet_VolcanicWorld
+  m_EditorClassIdentifier: DiceSiege.Runtime::DiceSiege.Data.PlanetConfig
+  id: volcanic_world
+  displayName: Volcanic World
+  planetRule: 'Lava vents: eruptions burn enemies and launch dice'
+  ftueTip: VENTS LAUNCH YOUR DICE
+  environment: {fileID: 11400000, guid: 2b395ee2018cab74ab0b79e7ec4578f8, type: 2}
+  ambient: {fileID: 8300000, guid: 62251ad31101df84aa402eb836f6f61b, type: 3}
+  diceGravityScale: 0
+  throwSpeedScale: 0
+  guideTailScale: 0
+  knockbackScale: 0
+  layoutPrefab: {fileID: 2716486511254628207, guid: d4d1fc9935c532c4094e634d2d003200, type: 3}
+  enemyLaneHalfWidth: 0
+  buffs: {fileID: 0}
+  flow:
+    firstWaveDelay: 3
+    prepDuration: 3
+    groupSizeMin: 4
+    groupSizeMax: 7
+    groupIntervalMin: 1.9
+    groupIntervalMax: 2.8
+    maxAlive: 50
+  levels:
+  - {fileID: 11400000, guid: 44fbf7f5e1be11f4192a0868fcad9bd0, type: 2}
+  - {fileID: 11400000, guid: fd2ebe5904149bf42b18a49be7705d82, type: 2}
+  - {fileID: 11400000, guid: 3f2d435f1bb4ac54d9b38a9a7d2d7283, type: 2}
+  - {fileID: 11400000, guid: ab7d4c1fe06126c4d94f2721adf2ed29, type: 2}
+  - {fileID: 11400000, guid: 7370ef37fb87402439861e8923d9669b, type: 2}
+  - {fileID: 11400000, guid: a3932f6b3678aa140872f3bb4958e983, type: 2}
+  - {fileID: 11400000, guid: c9971328109ecd147809091e3dd2f7ce, type: 2}
+  - {fileID: 11400000, guid: 73a4d217e7c58464dbf15bf1cd83f0fd, type: 2}
+  hazardRules:
+  - {fileID: 11400000, guid: 8df6ad5c1ff357a43a7924b03704e7bb, type: 2}
+  - {fileID: 11400000, guid: 4a5f3fd180b08f24c971125c8f17b0f7, type: 2}
+  enemyHp:
+  - enemy: {fileID: 11400000, guid: e257ada3e95289646adeccc45ccfb2bb, type: 2}
+    hp: 35
+    budgetCost: 0
+    gold: 0
+  - enemy: {fileID: 11400000, guid: 5c928803ca24c654f94b513b4ca19244, type: 2}
+    hp: 35
+    budgetCost: 0
+    gold: 0
+  - enemy: {fileID: 11400000, guid: fb53cff0017c70247af23930957edb22, type: 2}
+    hp: 35
+    budgetCost: 0
+    gold: 0
+  - enemy: {fileID: 11400000, guid: e140823137f893446990cb06befdfa63, type: 2}
+    hp: 22
+    budgetCost: 0
+    gold: 0
+  - enemy: {fileID: 11400000, guid: d7033cf7f59cc784f9aa60c19acccc40, type: 2}
+    hp: 22
+    budgetCost: 0
+    gold: 0
+  - enemy: {fileID: 11400000, guid: 9f37db157250efe4697b3beb2b80d16d, type: 2}
+    hp: 22
+    budgetCost: 0
+    gold: 0
+  - enemy: {fileID: 11400000, guid: 28ade7e2ca51b7f46851ce1759265ad3, type: 2}
+    hp: 14
+    budgetCost: 0
+    gold: 0
+  - enemy: {fileID: 11400000, guid: 0cef204d15b81a54ea7d7831da88f247, type: 2}
+    hp: 18
+    budgetCost: 0
+    gold: 0
+  - enemy: {fileID: 11400000, guid: 4635717cfbe20154e9a5504c1991c69d, type: 2}
+    hp: 18
+    budgetCost: 0
+    gold: 0
+  - enemy: {fileID: 11400000, guid: 72db3d4389834c34faa08e64e06b88f7, type: 2}
+    hp: 18
+    budgetCost: 0
+    gold: 0
+  - enemy: {fileID: 11400000, guid: 475179f19bb306c409482fb2c94ef34a, type: 2}
+    hp: 57
+    budgetCost: 0
+    gold: 0
+  - enemy: {fileID: 11400000, guid: 4d40fc29fa2e2694e98b2894a9914bcd, type: 2}
+    hp: 70
+    budgetCost: 0
+    gold: 0
+  - enemy: {fileID: 11400000, guid: 7d2b60f0ae455974f9d88cddbdbfb14d, type: 2}
+    hp: 70
+    budgetCost: 0
+    gold: 0
+  - enemy: {fileID: 11400000, guid: 423a58f7726454d409b7673df01015f3, type: 2}
+    hp: 142
+    budgetCost: 0
+    gold: 0
+  - enemy: {fileID: 11400000, guid: 4f147e5b8f006bf43bcfc7ff48188c84, type: 2}
+    hp: 195
+    budgetCost: 0
+    gold: 0
+  - enemy: {fileID: 11400000, guid: 0f5819737f5260e46b759fbaf1254d84, type: 2}
+    hp: 425
+    budgetCost: 0
+    gold: 0
+  - enemy: {fileID: 11400000, guid: 88ca7633f4b99084b93b1ad10d7ace04, type: 2}
+    hp: 2100
+    budgetCost: 0
+    gold: 0
+  enemySpeedScale: 1.12
+  bossDiceReward: 0
+  crystalScale: 1.3
+  bossFlux: 60

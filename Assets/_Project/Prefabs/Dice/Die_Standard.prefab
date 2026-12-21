@@ -1,0 +1,213 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &697245074362889081
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 524938171250679537}
+  - component: {fileID: 3123628456402334753}
+  - component: {fileID: 5332906324232225451}
+  - component: {fileID: 7291148239747708041}
+  - component: {fileID: 8820890252658791311}
+  - component: {fileID: 2209799626426483165}
+  - component: {fileID: 4090122489056059744}
+  - component: {fileID: 137053777588012832}
+  m_Layer: 8
+  m_Name: Die_Standard
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &524938171250679537
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 697245074362889081}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!33 &3123628456402334753
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 697245074362889081}
+  m_Mesh: {fileID: 4300000, guid: 9d5190ef9d130b94f85e2025faa4d13c, type: 2}
+--- !u!23 &5332906324232225451
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 697245074362889081}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 97f016971149cea4a8f888a04b2a55d2, type: 2}
+  - {fileID: 2100000, guid: ea3bed04a59d3014f8e4713cdb26d9ca, type: 2}
+  - {fileID: 2100000, guid: bb30e6973f7cb574293f24228d251228, type: 2}
+  - {fileID: 2100000, guid: ea3bed04a59d3014f8e4713cdb26d9ca, type: 2}
+  - {fileID: 2100000, guid: ecfa0022ae1e19540ab538d073869786, type: 2}
+  - {fileID: 2100000, guid: ea3bed04a59d3014f8e4713cdb26d9ca, type: 2}
+  - {fileID: 2100000, guid: 5dbd795c796e96d46a267b29403cad64, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!64 &7291148239747708041
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 697245074362889081}
+  m_Material: {fileID: 13400000, guid: d0bb93b2c0222254d9ca5cbbca0a2c1c, type: 2}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 1d7902ae13f30b141ba0d8e1f2f213de, type: 2}
+--- !u!54 &8820890252658791311
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 697245074362889081}
+  serializedVersion: 5
+  m_Mass: 1
+  m_LinearDamping: 0.087
+  m_AngularDamping: 0.26
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 1
+  m_IsKinematic: 0
+  m_Interpolate: 1
+  m_Constraints: 0
+  m_CollisionDetection: 3
+--- !u!114 &2209799626426483165
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 697245074362889081}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d977b71146e77d345aad21cd2a6c539f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DiceSiege.Runtime::DiceSiege.Dice.DieBody
+  config: {fileID: 11400000, guid: c8dfa40beccca6b428e57b5f59513720, type: 2}
+--- !u!114 &4090122489056059744
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 697245074362889081}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1a64b81abcdb19849899b589d71a64e4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DiceSiege.Runtime::DiceSiege.Dice.DieFaces
+  startingLoadout: {fileID: 11400000, guid: b010e73e1850c114ca5f1c6f85eed8d6, type: 2}
+  faceRenderer: {fileID: 5332906324232225451}
+  levelGlow:
+  - 0
+  - 0.4
+  - 0.7
+  - 0.95
+  - 1.2
+  maxLevelPulse: 0.35
+  pulseHz: 0.8
+  boostPulseHz: 2.5
+  highlightPulseHz: 3
+  baseGlow: 0.35
+  highlightWhite: 0.5
+--- !u!114 &137053777588012832
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 697245074362889081}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e689a8b9f37b7644db6526aa78029a45, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DiceSiege.Runtime::DiceSiege.Dice.DieDecor
+  haloMaterial: {fileID: 2100000, guid: 722bf0cca27651b4cbf775fa602b69e5, type: 2}
+  blobMaterial: {fileID: 2100000, guid: 47176d7380fe062438df8a3802b9c642, type: 2}
+  haloSize: 2.2
+  haloPushBack: 0.15
+  blobSize: 1.5
+  blobMaxSize: 2.4
+  blobAlpha: 0.55
+  blobMinAlpha: 0.12
+  blobFadeHeight: 6
+  groundY: 0.012

@@ -1,0 +1,888 @@
+0	OPTIONEN
+1	MUSIK
+2	EFFEKTE
+3	VIBRATION
+4	SPRACHE
+5	TIPPS WIEDER ZEIGEN
+6	DATENSCHUTZERKLÄRUNG
+7	SCHLIESSEN
+8	AN
+9	AUS
+10	Tipps werden wieder angezeigt.
+11	Version {0}
+12	Sounds: Kenney (CC0) · Schrift: Chakra Petch (OFL)
+13	{0} %
+14	PAUSE
+15	WEITER
+16	NEUSTART
+17	LEVEL {0}
+18	Kein Effekt\nNur Aufprallschaden
+19	Nächster Wurf ×{0}\nAufprall und Seite, stapelbar
+20	{0} Schaden nach {1} s\n{2} m, trifft Flieger
+21	Trifft {0}-mal, je {1}\nSpringt zum nächsten, trifft Flieger
+22	Schlot bricht nach {0} s aus, {1} m\n{2} Schaden + Brand, stößt zurück\nSchleudert Würfel in der Nähe
+23	{0} Schaden, {1} m\n+{2} % gegen Gefrorene
+24	Friert {0} s ein, {1} m\n{2} Schaden
+25	Friert {0} s ein, {1} m\n{2} Schaden, keine Flieger
+26	Windbahn für {0} s, {1} x {2} m\nWeht Gegner darin zurück\n{3} Schaden
+27	Eisfläche für {0} s, {1} m\nGegner darauf {2} % langsamer\n{3} Schaden
+28	+{0} Schrott pro getroffenem Gegner\n{1} Schaden, {2} m
+29	Hebt Gegner {0} s an, {1} m\nSie können sich nicht bewegen\n{2} Schaden bei der Landung
+30	{0} Schaden/s für {1} s\n{2}-m-Wolke
+31	{0} Schaden/s für {1} s\n{2}-m-Wolke, keine Flieger
+32	+{0} Kernschild\nBlockt Schaden, vergeht nach ein paar Sekunden
+33	{0} Schaden, {1} m\nStößt {2} m zurück
+34	{0} Schüsse × {1} in {2} s\nWürfel bleibt, trifft Flieger
+35	Teilt sich in {0} Mini-Würfel\nJeder: zufällige Seite dieses Würfels, {1} % Kraft
+36	Zieht Gegner heran\n{0} m, {1} s, Würfel bleibt
+37	Zieht Bodengegner heran\n{0} m, {1} s, Würfel bleibt
+38	Leeres Ergebnis:\n{0} Schaden, {1} m
+39	{0} % Chance:\nErgebnis wirkt doppelt
+40	Sammelt Boni\naus +{0} m Entfernung
+41	Ruhige Würfe\n+{0} % Reichweite
+42	Aufprallschaden x{0}\nRückstoß +{1} %
+43	Verbesserung
+44	Reparatur
+45	NEUER WÜRFEL
+46	LADEN
+47	RIESENWELLE ABGEWEHRT  ·  GROSSE BELOHNUNG
+48	WELLE {0} ABGEWEHRT
+49	Seite für Würfel {0}
+50	Platziere deine Karte
+51	Wähle eine Karte
+52	SEITE
+53	VERBESSERUNG
+54	GEGENSTAND
+55	REPARATUR
+56	+{0} Stufe für eine Seite\nBis Stufe III
+57	+{0} Kern-LP
+58	Tippe zuerst eine Karte an
+59	Verbesserung kommt auf eine Seite
+60	Seiten kommen auf eine Würfelseite
+61	{0} ist schon auf Höchststufe
+62	Leere Seiten lassen sich nicht verbessern
+63	Würfel {0} hat schon {1}
+64	Beide Gegenstandsplätze sind voll. Zieh auf einen Gegenstand, um ihn zu ersetzen.
+65	PLATZIERT
+66	AUF WÜRFEL x{0}
+67	NEU
+68	KERN {0:0}/{1:0}
+69	Zieh die Verbesserung auf eine Seite. Bernstein = kann aufsteigen.
+70	Tippe eine Seite zum Verbessern an. Bernstein = kann aufsteigen.
+71	Zieh {0} auf einen Würfel. Plätze voll? Wähle einen Gegenstand zum Ersetzen.
+72	Tippe einen Würfel für {0} an. Plätze voll? Wähle einen Gegenstand zum Ersetzen.
+73	Zieh {0} auf eine Seite. Bernstein = steigt auf.
+74	Tippe eine Seite für {0} an. Bernstein = steigt auf.
+75	{0} steigt auf {1} auf Würfel {2}.
+76	leer
+77	{0} ersetzt {1} auf Würfel {2}.
+78	{0} kommt auf Würfel {1}.
+79	Kern heilt {0:0} LP, auf {1:0}/{2:0}.
+80	Zieh eine Karte auf Würfel {0} oder tippe eine Karte und dann eine Seite an.
+81	Zieh die Karte auf einen Würfel oder tippe sie und dann eine Seite an.
+82	Zieh eine Karte auf einen Würfel oder tippe eine Karte und dann ein Ziel an.
+83	Kristalle: {0}
+84	KERN VERLOREN
+85	{0} GESCHAFFT
+86	LEVEL {0} GESCHAFFT
+87	SIEG
+88	{0} GESCHAFFT!
+89	NEUE BESTLEISTUNG!
+90	+{0} WÜRFEL! {1} WÜRFEL IN DER HAND
+91	NEUE SEITE: {0}
+92	NEUER GEGENSTAND: {0}
+93	NACHSCHUB FREIGESCHALTET
+94	{0} GEMEISTERT!
+95	+{0} FLUX  ·  HANGAR FREIGESCHALTET
+96	HANGAR FREIGESCHALTET
+97	TÄGLICH FREIGESCHALTET
+98	{0} FREIGESCHALTET!
+99	LEVEL {0} FREIGESCHALTET
+100	{0} FREIGESCHALTET
+101	Alle {0} Wellen
+102	Welle {0}/{1}
+103	3 Sterne: Beende mit {0} %+ Kern-LP
+104	MARKT
+105	NÄCHSTES LEVEL
+106	Erreichte Wellen ({0})
+107	Sieg
+108	Erster Abschluss
+109	Neuer Stern
+110	Neue Sterne ({0})
+111	Erster Gefahr-Abschluss
+112	Erster Abschluss: {0}
+113	Verbesserungen +{0} %
+114	LEVEL {0}  ·  WELLE {1}/{2}
+115	LEVEL {0}  ·  WELLE {1}
+116	Du hast {0} Flux
+117	BOSS NAHT
+118	ENDANGRIFF
+119	RIESENWELLE
+120	WELLE {0}
+121	RIESENWELLE ABGEWEHRT
+122	+{0} FLUX
+123	SPIEL BEENDEN?
+124	Dein Fortschritt ist gespeichert.
+125	WEITERSPIELEN
+126	BEENDEN
+127	TRUHE ÖFFNEN
+128	PLANET {0}
+129	DEMNÄCHST
+130	BALD
+131	PLANET {0}  ·  GEMEISTERT
+132	KEINE PLANETENREGEL
+133	Besiege den Boss von {0} zum Freischalten
+134	Besiege den Boss des vorigen Planeten zum Freischalten
+135	GESPERRT
+136	TRUHE ÖFFNEN  +{0}  +{1} FLUX
+137	TRUHE ÖFFNEN  +{0}
+138	Nächste Truhe bei {0} Sternen
+139	Alle Truhen geöffnet
+140	<b>Neu: {0}</b>
+141	ERSTER ABSCHLUSS  +{0} FLUX  ·  BOSS +{1}
+142	NORMAL
+143	ELITE
+144	BOSS
+145	HANGAR
+146	PLANETEN
+147	Besiege den Boss von {0}, um Würfel {1} zu bekommen
+148	Würfel {0} ist noch nicht in deiner Hand
+149	Schaffe LEVEL {0}, um {1} freizuschalten
+150	{0} ist gesperrt
+151	Nicht genug Flux
+152	LEER
+153	WÜRFEL {0}  ·  {1}
+154	WÜRFEL {0}  ·  LEERER PLATZ
+155	Startet auf dem Würfel mit Stufe 1.
+156	Wähle unten eine Seite. Sie ersetzt zu Beginn jedes Levels eine leere Seite auf Würfel {0}.
+157	Du hast {0} Flux. Eine Seite wird einmal gekauft und sitzt immer auf einem Würfel.
+158	AUF {0}
+159	ST. {0}
+160	AKTIV
+161	AUSRÜSTEN
+162	Gegner +{0} %
+163	Gegner-LP +{0} %
+164	+{0} LP nach jeder Welle
+165	Start mit {0} Schild
+166	Würfel kommen {0} % schneller zurück
+167	+{0} Aufprallschaden
+168	+{0} Würfel in der Hand
+169	+{0} % Schrott
+170	+{0} Karte zur Wahl
+171	{0} gratis Seitenkarte im Laden pro Runde
+172	+{0} % Kristalle
+173	Ruhige Würfe +{0} % Reichweite
+174	Kommt {0} % schneller zurück
+175	+{0} % Seitenkraft
+176	Ruhige Reichweite +{0} m
+177	Starte Runden mit {0} Schrott
+178	WÜRFEL
+179	KERN
+180	ZURÜCK
+181	Besiege den Boss von {0}
+182	Nicht genug Kristalle
+183	{0}, um Stufe {1} freizuschalten
+184	Höchste Stufe erreicht
+185	Zuerst nötig: {0}
+186	eine andere Verbesserung
+187	STUFE {0} / {1}
+188	Nächste Stufe: {0}
+189	Alle Stufen offen
+190	WÜRFEL
+191	Jeder Würfel hat eigene Verbesserungen. Wähle oben einen Würfel.
+192	Verbesserungen sind dauerhaft. Jeder Boss öffnet eine neue Stufe.
+193	{0}\nNächste: {1}
+194	MAX
+195	STUFE {0}
+196	TAG {0}
+197	Tag {0}: {1}
+198	Alle Aufgaben erledigt: {0}
+199	Tagestruhe: {0}
+200	+{0} Kristalle, +{1} Flux
+201	+{0} Kristalle
+202	+{0} Flux
+203	HOLEN
+204	ERLEDIGT
+205	LOS
+206	Erledige alle {0} Aufgaben
+207	TAGESTRUHE
+208	TRUHE GEÖFFNET
+209	{0} und eine Seite zum Testen im nächsten Level
+210	{0} war heute in deinem ersten Level. Komm morgen wieder.
+211	Teste {0} im nächsten Level!
+212	Komm morgen wieder.
+213	WERBUNG ANSEHEN
+214	ÖFFNEN
+215	Neuer Tag in {0} Std. {1} Min.
+216	Neuer Tag in {0} Min.
+217	Spiele {0} Level
+218	Gewinne {0} Level
+219	Besiege {0} Gegner
+220	Sammle {0} Sterne
+221	Gewinne ein Level mit 3 Sternen
+222	Wehre {0} Wellen ab
+223	Kaufe {0} Markt-Verbesserung
+224	Nicht genug Schrott
+225	Der Kern ist voll geheilt
+226	Tippe einen Preis zum Kaufen an. Preise steigen mit jedem Kauf.
+227	VOLL
+228	GRATIS
+229	Seite
+230	+{0} %
+231	Würfelkraft
+232	JETZT +{0} %
+233	DIESE RUNDE
+234	+{0} % Schaden\nAufprall und Seiten
+235	KRAFT
+236	BOSS: {0}
+237	NEUER GEGNER: {0}
+238	Welle 1 in {0}
+239	BOSS!
+240	RIESENWELLE!
+241	Level {0}
+242	{0}  ·  Boss
+243	{0}  ·  Endangriff
+244	{0}  ·  Welle {1}/{2}
+245	MACH DICH BEREIT
+246	BOSS IN {0}
+247	ENDANGRIFF IN {0}
+248	RIESENWELLE IN {0}
+249	Nächste Welle in {0}
+250	PANZER
+251	WÜRFEL {0} VERSCHLUCKT
+252	WÜRFEL {0} GESTOHLEN
+253	{0} s
+254	RUHIG  ·  DIESE SEITE
+255	WILD  ·  ZUFÄLLIGE SEITE
+256	ROLL DRÜBER
+257	GLEICHE = AUFSTIEG
+258	FÜLLE EINE LEERE SEITE
+259	LEVEL {0} SPIELEN
+260	NEU: GEFAHR
+261	AUF DEN GEGENSTANDSPLATZ ZIEHEN
+262	ABSCHÜSSE BRINGEN SCHROTT
+263	ZWEITE CHANCE
+264	PLANET 1
+265	STARTEN
+266	KERN GEFALLEN
+267	Mach ab dieser Welle weiter: Kern wieder auf 50 %, Gegner an der Mauer beseitigt.
+268	WEITER
+269	AUFGEBEN
+270	TÄGLICH
+271	LOGIN-KALENDER
+272	HEUTIGE AUFGABEN
+273	RÜCKGÄNGIG
+274	ÜBERSPRINGEN
+275	ABBRECHEN
+276	HÖHER STARTEN, WEITER WERFEN
+277	DAUERHAFTE SEITEN
+278	Eine Seite pro Würfel
+279	LEERER PLATZ
+280	ENTFERNEN
+281	START
+282	NACHSCHUB
+283	Erreicht
+284	Abschüsse
+285	Bester Treffer
+286	Zeit
+287	NÄCHSTER PLANET
+288	NOCHMAL
+289	DAUERHAFTE VERBESSERUNGEN
+290	WELLE 1 ABGEWEHRT
+291	WELLE 2
+292	Welle 1 in 3
+293	Sektor 1
+294	Alle 9 Wellen
+295	Rissiger Kern: Kern startet mit 75 %
+296	Nur 2 Karten zur Wahl
+297	Eliten ×2
+298	Gegner haben 30 % mehr LP
+299	Gegner sind 20 % schneller
+300	Letztes Gefecht: Endangriff ×2
+301	Magere Beute: Schrott -25 %
+302	Gepanzert: Aufprallschaden -30 %
+303	Keine Boni
+304	Eile: 5 s zwischen Wellen
+305	Schwere Würfel: kommen 30 % langsamer zurück
+306	Ladenpreise +25 %
+307	Zitternde Hände: kürzere ruhige Reichweite
+308	Niedrige Schwerkraft: Würfel fliegen länger und weiter
+309	Eis: Würfel rutschen weiter
+310	Windbahnen: Würfel treiben mit dem Wind
+311	Lavaschlote: Ausbrüche verbrennen Gegner und schleudern Würfel
+312	NIEDRIGE SCHWERKRAFT: SANFTER WERFEN
+313	EIS: WÜRFEL RUTSCHEN WEITER
+314	WIND TREIBT FLIEGENDE WÜRFEL
+315	SCHLOTE SCHLEUDERN DEINE WÜRFEL
+316	BOSS: WIRF AUF IHN
+317	BOSS: NUTZE FLÄCHENSEITEN
+318	BRICH SEINEN SCHILD
+319	TRIFF IHN ZUERST
+320	RESISTENT GEGEN FROST
+321	ROLL FLACH AUF IHN
+322	EXPLODIERT AN DER BARRIERE
+323	SCHLOTE VERBRENNEN IHN NICHT
+324	ZERSTÖR IHN ZUERST
+325	WIRF VOR IHN
+326	TEILT SICH BEIM TOD
+327	WIRF AUF IHN
+328	TRIFF IHN AUSSERHALB DES WINDES
+329	Niedrige Schwerkraft
+330	Prismen
+331	Kristallelite
+332	Engpass
+333	Kristallfeld
+334	Boss
+335	Dünnes Eis
+336	Eiswände
+337	Frostelite
+338	Gleiten
+339	Erfroren
+340	Schneesturm
+341	Training
+342	Plündereransturm
+343	Panzerwand
+344	Elitejagd
+345	Querschläger
+346	Luftangriff
+347	Belagerung
+348	Brise
+349	Seitenwind
+350	Sturmelite
+351	Rückenwind
+352	Unwetter
+353	Heißer Boden
+354	Riss
+355	Glutelite
+356	Basalt
+357	Caldera
+358	Niedrige Schwerkraft: Würfel fliegen länger und weiter, Gegner werden weiter weggestoßen. Wirf sanfter.
+359	Wächter schützen Gegner um sich herum mit Schilden. Zerstöre sie zuerst.
+360	Kristallprismen lassen deine Würfel hart abprallen. Spiel über Bande.
+361	Jede Riesenwelle bringt doppelt so viele Eliten.
+362	Eine enge Bahn zwischen Kristallwänden. Lass deine Würfel daran entlangprallen.
+363	Kristallinfanteristen tragen eigene Schilde. Brich den Schild, dann den Soldaten.
+364	Alles auf einmal, in einem Kristallfeld.
+365	Die Kristall-Belagerungsmaschine schwebt über dem Fels. Hol sie runter.
+366	Auf Eis rutschen Würfel weiter. Wirf auf Eis sanfter.
+367	Gepanzerte Käfer zerfallen beim Tod in Splitter. Triff sie mit Flächenschaden.
+368	Eisblöcke säumen die Ränder. Spiel deine Würfel über Bande.
+369	Eine enge Eisbahn. Lass deine Würfel in den Schwarm rutschen.
+370	Frostinfanteristen lässt Frost kalt.
+371	Alles auf einmal, auf dem glattesten Eis.
+372	Die gefrorene Belagerungsmaschine bewacht den Mond. Hol sie runter.
+373	Wirf deine Würfel auf den Schwarm. Fülle leere Seiten und vereine gleiche.
+374	Plünderer laufen schnell im Zickzack. Wirf vor sie.
+375	Schildpanzer blocken Schüsse von vorn. Wirf die Würfel auf sie drauf.
+376	Prallblöcke verengen die Bahn. Spiel über Bande.
+377	Flugkuriere halten an und schießen aus der Ferne. Hol sie zuerst runter.
+378	Alles greift gleichzeitig an.
+379	Die Belagerungsmaschine des Schwarms ist da. Hol sie runter.
+380	Windbahnen treiben Würfel in der Luft. Achte auf die Pfeile oder roll flach mit ruhigen Würfen.
+381	Sturmläufer blasen fliegende Würfel weg. Roll flach oder nutze Flächenseiten.
+382	Zwei Windbahnen wehen in entgegengesetzte Richtungen. Lenk deine Würfel in den Schwarm.
+383	Rückenwind in der Mitte trägt deine Würfel weit. Wirf darin sanfter.
+384	Sturmkuriere reiten den Wind. Erwisch sie außerhalb der Windbahnen.
+385	Alles auf einmal. Die mittlere Bahn hat Böen: warte auf die Flaute.
+386	Die Sturm-Belagerungsmaschine reitet auf der Böe. Hol sie runter.
+387	Lavaschlote brechen abwechselnd aus. Ausbrüche verbrennen Gegner und schleudern deine Würfel.
+388	Schnelle, feuerfeste Hunde. Töte sie vor der Barriere: dort explodieren sie.
+389	Eine Reihe Schlote teilt das Feld. Halte den Schwarm darauf fest.
+390	Basaltsäulen säumen die Ränder. Spiel deine Würfel über Bande.
+391	Glutplünderer laufen unverletzt durch die Schlote.
+392	Alles auf einmal, im heißesten Krater.
+393	Die glühende Belagerungsmaschine steigt aus dem Krater. Hol sie runter.
+394	Kern-LP
+395	Kristallsucher
+396	Aufprall
+397	Kraft
+398	Aufladen
+399	Ruhe
+400	Vierte Karte
+401	Gratis-Seite
+402	Sammler
+403	Vorsprung
+404	Startschild
+405	Wellenreparatur
+406	Heimatmond
+407	HEIMATMOND
+408	Frostmond
+409	Vulkanwelt
+410	Kristallfels
+411	Sturmriese
+412	Schrottgolem
+413	Gletscherschlund
+414	Aschekoloss
+415	Prismatitan
+416	Der Spieler
+417	Infanterist
+418	Elite-Infanterist
+419	Plünderer
+420	Schildpanzer
+421	Elite-Schildpanzer
+422	Flugkurier
+423	Frostinfanterist
+424	Splitterrücken
+425	Splitter
+426	Magmahund
+427	Glutplünderer
+428	Kristallinfanterist
+429	Prismawächter
+430	Sturmläufer
+431	Sturmkurier
+432	Schrottkriecher
+433	Leer
+434	Plasma-Schlag
+435	Kryonova
+436	Kettenblitz
+437	Druckwelle
+438	Fusions-Bombe
+439	Säurewolke
+440	Schild
+441	Geschütz
+442	Zwilling
+443	Wirbel
+444	Überladung
+445	Bergung
+446	Gletscher
+447	Ausbruch
+448	Schweben
+449	Sturmböe
+450	Gewicht
+451	Fester Griff
+452	Magnet
+453	Glücksecho
+454	Leerfunke
+455	FNK
+456	ECH
+457	MAG
+458	GRF
+459	GEW
+460	Echo
+461	Schwer
+462	Klebrig
+463	×2
+464	×3
+465	Normal
+466	Gefahr
+467	Splitterrücken
+468	Magmahunde
+469	Glutplünderer
+470	Prismawächter
+471	Sturmläufer
+472	Sturmkuriere
+473	KOMMANDO
+474	GESCHAFFT!
+475	WEITER
+476	VERTEIDIGE!
+477	Der Kern
+478	Die Würfel
+479	Unser letzter Außenposten. Der Schwarm steht vor dem Tor.
+480	Das Herz unserer Basis. Fällt der Kern, fällt die Basis.
+481	Unsere einzige Waffe. Wirf sie, zerschmettere den Schwarm, stärke ihre Seiten.
+482	DER KERN
+483	DEINE WÜRFEL
+484	Der Schwarm hat {0} erreicht. Halte die Stellung!
+485	MISSION {0}/{1}
+486	MISSION
+487	Kurz ziehen: RUHIGER Wurf
+488	Lang ziehen: WILDER Wurf
+489	Höher starten, weit werfen
+490	Setz eine neue Seite auf deinen Würfel
+491	Kombiniere gleiche Seiten zum Aufsteigen
+492	Roll einen Würfel über ein Feld
+493	Zerstöre einen Schildpanzer
+494	Missionen erfüllt. Jetzt beschütze den Kern!
+495	DER KERN: HALTE IHN AM LEBEN
+496	WÜRFEL IST ZURÜCK: WIRF ERNEUT
+497	AN DER BARRIERE GREIFEN SIE DEN KERN AN
+498	×2: DOPPELTE KRAFT FÜR DIESEN WURF
+499	×3: DREIFACHE KRAFT FÜR DIESEN WURF
+500	KLEBRIG: WÜRFEL STOPPT, WO ER LANDET
+501	ECHO: SEITE WIRKT DOPPELT
+502	SCHWER: TRIFFT HÄRTER, STÖSST WEITER
+503	ABSCHÜSSE BRINGEN SCHROTT: GIB IHN HIER AUS
+504	GEFAHR: GLEICHE LEVEL, SCHWERER
+505	VERBESSERUNG: HEBT JEDE SEITE AN
+506	REPARATUR: HEILT DEN KERN
+507	II, III: EINE STÄRKERE SEITE
+508	ÜBERSPRINGEN: DIESMAL KEINE KARTE
+509	KRISTALLE KAUFEN DAUERHAFTE KRAFT
+510	FLUX KAUFT DAUERHAFTE SEITEN
+511	KOMM TÄGLICH, HOL DIR BELOHNUNGEN
+512	SAMMLE STERNE, ÖFFNE TRUHEN
+513	WÄHLE EINEN PLANETEN, SCHLAG DEINEN REKORD
+514	KRISTALLE: DAUERHAFTE VERBESSERUNGEN IM MARKT
+515	FLUX: DAUERHAFTE SEITEN IM HANGAR, WEITERSPIELEN
+516	FLUX: WEITERSPIELEN · DAUERHAFTE SEITEN IM HANGAR NACH DEM ERSTEN BOSS
+517	SCHROTT: DURCH ABSCHÜSSE, AUSGEGEBEN IN DIESER RUNDE
+518	KOMMANDO · {0}
+519	KOMMANDO · Gut gemacht. Die Basis steht.
+520	Stopp sie vor der Barriere. Werde stärker im Markt.
+521	{0} ist durchgebrochen: Wirf auf ihn und triff weiter.
+522	{0} ist schnell: Wirf vor ihn.
+523	{0} blockt von vorn: Wirf auf ihn drauf.
+524	{0} schießt aus der Ferne: Triff ihn zuerst.
+525	{0} explodiert an der Barriere: Stopp ihn früh.
+526	{0} teilt sich beim Tod: Erledige die Teile.
+527	{0} schützt die anderen: Zerstör ihn zuerst.
+528	{0} hat einen Kristallschild: Brich ihn zuerst.
+529	{0} läuft im Wind: Roll flach auf ihn.
+530	{0} widersteht Frost: Nutze Schadensseiten.
+531	{0} trifft hart: Schalte ihn zuerst aus.
+532	{0} hat die Barriere erreicht: Triff die Menge früher.
+533	Leer: Fülle sie mit einer Karte.
+534	Verstärkt deinen nächsten Wurf.
+535	Eine große Explosion nach kurzer Zündschnur.
+536	Springt von Gegner zu Gegner.
+537	Öffnet einen Schlot, der den Bereich sprengt.
+538	Sprengt Gegner, wo er landet.
+539	Friert Gegner an Ort und Stelle ein.
+540	Eine Windbahn, die Gegner zurückweht.
+541	Ein Eisfeld, das Gegner verlangsamt.
+542	Bezahlt deinen Nachschub.
+543	Hebt Gegner an und schmettert sie nieder.
+544	Eine Wolke, die mit der Zeit Schaden macht.
+545	Schützt den Kern ein paar Sekunden lang.
+546	Verschafft Zeit: stößt Gegner zurück.
+547	Bleibt und schießt auf Gegner in der Nähe.
+548	Zwei Würfe in einem.
+549	Zieht Gegner für deinen nächsten Treffer zusammen.
+550	SO WIRD GESPIELT
+551	WERFEN
+552	Zieh irgendwo im unteren Bildschirm zurück und lass los. Je länger du ziehst, desto weiter fliegt der Würfel.
+553	RUHIG ODER WILD
+554	Kurz ziehen: RUHIG, die obere Seite kommt. Lang ziehen: WILD, fliegt weiter, aber die Seite ist zufällig.
+555	SEITEN UND KARTENWAHL
+556	Wähle nach jeder Welle eine Karte und setz sie auf eine leere Seite eines Würfels. Diese Seite wirkt, wenn sie oben landet.
+557	VEREINEN
+558	Setz eine Seite auf die gleiche Seite, um sie aufzuwerten. II und III sind stärker.
+559	FELDER
+560	Roll einen Würfel über ein Feld: ×2 und ×3 Kraft, Klebrig stoppt, Echo wiederholt, Schwer trifft härter.
+561	Gegner an der Barriere greifen den Kern an. Fällt der Kern, ist die Runde vorbei. Triff sie, bevor sie ankommen.
+562	KRISTALLE, FLUX, SCHROTT
+563	Kristalle: dauerhafte Verbesserungen im Markt. Flux: dauerhafte Seiten im Hangar. Schrott: Nachschub während der Runde.
+564	Jeder Planet hat eine Regel: Eis, Lavaschlote, niedrige Schwerkraft, Wind. Sterne öffnen Truhen; besiege den Boss, um Gefahr freizuschalten.
+565	ENDLOS
+566	Endlos
+567	Die Wellen enden nie. Wie lange hältst du durch?
+568	Die Wellen enden nie. Keine Belohnungen, nur Rekorde: Wie weit kommst du?
+569	BESTWERT: WELLE {0}
+570	{0} ABSCHÜSSE
+571	Bester Treffer {0}  ·  Längste {1}
+572	Noch kein Rekord
+573	Erreiche {0} in der Kampagne
+574	SPIELEN
+575	Endlos  ·  Welle {0}
+576	Bestwert {0}
+577	NEUER REKORD!
+578	NEUER REKORD: WELLE {0}
+579	NEUER REKORD: {0} ABSCHÜSSE
+580	NEUER REKORD: BESTER TREFFER {0}
+581	NEUER REKORD: ZEIT {0}
+582	Welle {0}
+583	Verlassen beendet die Runde; dein Rekord bleibt.
+584	VERSTANDEN
+585	Dauerhafte Seite
+586	Eine hier gekaufte Seite ist zu Beginn jedes Levels auf deinem Würfel, anstelle einer leeren Seite.
+587	Flux ist selten
+588	Flux gibt es von Bossen, Sternentruhen, Täglich und Markt-Werbung. Eine Seite kostet 120; Weiterspielen kostet auch Flux. Wähle eine Seite, die du in vielen Levels nutzt.
+589	Jederzeit tauschen
+590	Du kaufst eine Seite einmal. Sie sitzt immer auf einem Würfel; verschieb oder entfern sie jederzeit, kostenlos.
+591	Kauf eine Seite im Hangar mit Flux: Sie startet in jedem Level auf einem Würfel. Flux ist selten; verschieb oder entfern die Seite jederzeit, kostenlos.
+592	Dein Geburtsjahr
+594	Bitte gib ein gültiges Jahr ein.
+595	Datenschutzhinweis
+596	Verantwortlicher: Yemre Games\n\nDas Spiel nutzt den Dienst Google AdMob, um Werbung anzuzeigen. Dazu werden die Werbe-ID Ihres Geräts, Ihr aus Ihrer IP-Adresse abgeleiteter ungefährer Standort und Informationen über Ihre Interaktionen mit Werbung automatisch von Google erhoben und auf Servern außerhalb Ihres Landes verarbeitet, um Werbung anzuzeigen und zu messen und Missbrauch zu verhindern. Ihr Spielfortschritt wird nur auf Ihrem Gerät gespeichert.\n\nPersonalisierte Werbung wird nur angezeigt, wenn Sie Ihre ausdrückliche Einwilligung gegeben haben; Nutzern unter 18 Jahren wird keine personalisierte Werbung angezeigt. Wenn Sie keine ausdrückliche Einwilligung geben, wird im Spiel weiterhin Werbung angezeigt; diese wird jedoch anhand des Spielinhalts und Ihres ungefähren Standorts statt Ihrer Interessen ausgewählt, und Ihre Werbe-ID wird nur verarbeitet, um die Häufigkeit der Werbung zu begrenzen, zusammengefasste Berichte zu erstellen und Missbrauch zu verhindern.\n\nWenn Sie Ihre ausdrückliche Einwilligung geben, werden Informationen darüber, wie Sie spielen, und Absturzberichte zusammen mit App- und Gerätekennungen über die Dienste von Google Firebase (Google Analytics for Firebase und Firebase Crashlytics) erhoben, um das Spiel zu verbessern und Fehler zu beheben, und auf Servern außerhalb Ihres Landes verarbeitet. Diese Daten werden nicht von Nutzern unter 18 Jahren und nicht von Nutzern ohne ausdrückliche Einwilligung erhoben. Beim Start lädt das Spiel eine Datei mit Spieleinstellungen (etwa Schwierigkeitswerten) von unserer Website herunter; außer den technischen Verbindungsdaten, die für jede Internetanfrage nötig sind (etwa Ihre IP-Adresse), wird mit dieser Anfrage keine Kennung gesendet.\n\nDie Verarbeitung personenbezogener Daten für personalisierte Werbung und für Daten zur Spielverbesserung beruht auf Ihrer ausdrücklichen Einwilligung. Die Verarbeitung personenbezogener Daten für nicht personalisierte Werbung beruht auf unserem berechtigten Interesse, das kostenlos angebotene Spiel über Werbeeinnahmen zu erhalten, gemäß Artikel 5 Abs. 2 Buchst. f des türkischen Gesetzes Nr. 6698 zum Schutz personenbezogener Daten (das „Gesetz“).\n\nSie können Ihre Rechte nach dem geltenden Datenschutzrecht, einschließlich Artikel 11 des Gesetzes, ausüben, indem Sie an die oben genannte E-Mail-Adresse schreiben. Weitere Einzelheiten finden Sie in der Datenschutzerklärung.
+597	ICH HABE ES GELESEN
+598	Personalisierte Werbung
+600	ICH WILLIGE EIN
+601	ICH WILLIGE NICHT EIN
+602	BITTE WARTEN…
+603	WERBEEINSTELLUNGEN
+604	Daten zur Spielverbesserung
+606	INTERNET ERFORDERLICH
+607	WERBUNG LÄDT…
+608	GERADE KEINE WERBUNG, VERSUCH ES GLEICH NOCHMAL
+609	×2 KRISTALLE  +{0}
+610	Werbung ×2
+611	NEUE KARTEN
+612	VIDEO
+613	Gratis mit Werbung  ·  heute noch {0}/{1}
+614	TAGESBELOHNUNGEN FREIGESCHALTET
+615	LIZENZEN
+616	SEITEN
+617	STIL
+618	ZIELE
+619	WÜRFEL-SKINS
+620	Für den gewählten Würfel
+621	WURFSPUREN
+622	Alle Würfel
+623	ZIELLINIE
+624	SEITEN-MEISTERSCHAFT
+625	Nutze eine Seite in Runden und meistere sie dann mit Kristallen. Nur Optik.
+626	STANDARD
+627	GEMEISTERT
+628	{0} ist voll gemeistert
+629	Nutze {0} noch {1}-mal in Runden
+630	Meistere {0} (Gefahr-III-Boss)
+631	Schaffe {0} Tagesherausforderungen
+632	Erfolgsbelohnung
+633	Du hast {0} Flux und {1} Kristalle. Stile ändern nur die Optik.
+634	Glut
+635	Frost
+636	Gift
+637	Leere
+638	Gold
+639	Obsidian
+640	Mondstein
+641	Magma
+642	Prisma
+643	Herausforderer
+644	Champion
+645	Funke
+646	Ion
+647	Plasma
+648	Geist
+649	Komet
+650	Cyan
+651	Limette
+652	Rose
+653	TAGESHERAUSFORDERUNG
+654	NOCHMAL SPIELEN
+655	Heute erledigt.
+656	Serie {0} · Beste {1}
+657	Besiege den Boss von {0} zum Freischalten
+658	GESCHAFFT!
+659	GESCHEITERT
+660	SERIE: {0} TAGE
+661	HERAUSFORDERUNGEN GESCHAFFT: {0}
+662	HEUTE SCHON GESCHAFFT
+663	ERFOLG: {0}
+664	NEUER STIL: {0}
+665	Morgen gibt es eine neue Herausforderung.
+666	Versuch es nochmal. Die heutige Herausforderung zählt, sobald du gewinnst.
+667	Belohnung: {0}
+668	{0} von {1} Erfolgen
+669	Erster Sieg
+670	Gewinne ein Level
+671	Mondbrecher
+672	Besiege den Boss des Heimatmonds
+673	Eroberer
+674	Besiege alle 5 Planetenbosse
+675	Sternensammler
+676	Sammle 60 Sterne
+677	Sternenmeister
+678	Sammle alle 120 Sterne
+679	Ab in die Gefahr
+680	Schaffe ein Gefahr-Level
+681	Planetenmeister
+682	Meistere einen Planeten (Gefahr-III-Boss)
+683	Großmeister
+684	Meistere alle 5 Planeten
+685	Vernichter
+686	Besiege 1.000 Gegner
+687	Auslöscher
+688	Besiege 10.000 Gegner
+689	Ausdauer
+690	Erreiche Welle 20 in Endlos
+691	Unzerbrechlich
+692	Erreiche Welle 40 in Endlos
+693	Kenner
+694	Meistere eine Seite
+695	Virtuose
+696	Meistere eine Seite voll
+697	Tageskämpfer
+698	Schaffe 7 Tagesherausforderungen
+699	Siegesserie
+700	Schaffe Tagesherausforderungen 7 Tage in Folge
+701	Sammler
+702	Besitze 5 Stile
+703	Arsenal
+704	Besitze 8 dauerhafte Seiten
+705	Würfel-Skin
+706	Wurfspur
+707	Ziellinie
+708	MITTEILUNGEN
+709	Sollen wir dir Bescheid geben, wenn deine Tagesbelohnungen bereit sind?
+710	Höchstens einmal am Tag, nie an Tagen, an denen du spielst.
+711	JA
+712	JETZT NICHT
+713	Tagesbelohnungen
+714	Tagesbelohnungen und dein nächstes Ziel, höchstens einmal am Tag.
+715	Deine Tagesbelohnungen sind bereit
+716	Kalenderbelohnung, Tagestruhe und Tagesherausforderung warten.
+717	Kalenderbelohnung und Tagestruhe warten.
+718	Neue Verbesserung verfügbar
+719	Du hast genug Kristalle für eine Verbesserung. Stärke deine Würfel!
+720	Deine Würfel sind bereit
+721	Zurück zur Belagerung?
+722	Level {0} wartet auf dich.
+723	Der Boss steht noch: {0}
+724	Gefahr-Level und Endlos-Rekorde warten.
+725	Gewinne ein Gefahr-Level
+726	Besiege einen Boss
+727	Löse {0}-mal Seiten aus
+728	Gewinne mit einer dauerhaften Seite
+729	Sammle {0} Kristalle
+730	Neue Aufgabe: {0}
+731	Wochentruhe
+732	Wochentruhe: {0}
+733	Truhe der letzten Woche: +{0} Kristalle, +{1} Flux
+734	Truhe der letzten Woche: +{0} Kristalle
+735	Truhe der letzten Woche: +{0} Flux
+736	{0}  ST. {1}
+737	Seitenstufen sind dauerhaft. Jeder Boss hebt die Stufengrenze an.
+738	{0}, um die Stufengrenze anzuheben
+739	Höchste Stufengrenze erreicht
+740	{0} ist schon auf dieser Seite
+741	Startet auf dem Würfel mit Stufe {0} (Markt).
+742	MIT HILFE NOCHMAL  -{0} %
+743	HILFE AN: GEGNER-LP -{0} %
+744	SEITENSTUFEN
+745	Verbessere deine Seiten im Markt mit Kristallen, von Stufe 1 bis 5. Jeder besiegte Boss hebt die Stufengrenze an.
+746	Wirf deine Würfel auf den Schwarm. Fülle leere Seiten mit neuen.
+747	Keine Planetenregel
+748	LEVEL {0} NOCHMAL
+749	NEUE VERSION
+750	Eine neue Version von Dice Bastion ist bereit.
+751	AKTUALISIEREN
+752	SPÄTER
+753	UPDATE BEREIT
+754	Starte das Spiel neu, um das Update abzuschließen.
+755	UPDATE ERFORDERLICH
+756	Diese Version wird nicht mehr unterstützt. Aktualisiere, um weiterzuspielen.
+757	KURZ ZIEHEN: RUHIG  ·  DIESE SEITE
+758	LANG ZIEHEN: WILD  ·  ZUFÄLLIGE SEITE
+759	Willkommen!
+760	Geburtsjahr
+761	Dice Bastion wird von Yemre Games veröffentlicht. Das Spiel ist kostenlos und werbefinanziert; Google, das die Werbung anzeigt, nutzt dafür einige Geräteinformationen.
+762	Datenschutzhinweis ›
+763	Details ›
+764	Zwei kurze Fragen
+765	Eine kurze Frage
+766	Soll Werbung nach deinen Interessen ausgewählt werden? Wenn du Nein sagst, siehst du genauso viel Werbung, nur nicht für dich ausgewählt. (Google nutzt dafür deine Werbe-ID; die Daten werden außerhalb deines Landes verarbeitet.)
+767	Möchtest du uns helfen, das Spiel zu verbessern, indem du Spielstatistiken und Absturzberichte an Google sendest? (Die Daten werden außerhalb deines Landes verarbeitet.)
+768	Du kannst das jederzeit unter Optionen > Werbeeinstellungen ändern.
+769	NEIN
+770	×2 KRAFT
+771	×3 KRAFT
+772	KLEBRIG: STOPPT, WO ER LANDET
+773	ECHO: SEITE DOPPELT
+774	SCHWER: TRIFFT HÄRTER
+775	BILDEFFEKTE
+776	DER WÜRFEL TRIFFT ALLES IM WEG
+777	DIE OBERE SEITE ENTFESSELT IHRE KRAFT
+778	Kurz ziehen: Der Würfel landet nah und kommt schneller zurück.
+779	Kurz ziehen behält die obere Seite. Lang ziehen gibt eine zufällige Seite.
+780	Der Würfel trifft jeden Gegner auf seinem Weg.
+781	Verbessere deine Seiten im Tab SEITEN im Markt, damit sie härter treffen.
+782	Roll den Würfel über ×2- und ×3-Felder, damit dieser Wurf stärker wird.
+783	Level verloren? Kauf dauerhafte Upgrades mit Kristallen im Markt.
+784	TRAINING {0}/{1}
+785	Tippe über den Würfel, zieh nach unten und lass los. Lang ziehen wirft weit.
+786	Lang ziehen: Der Würfel fliegt weit, die Seite ist zufällig.
+787	Roboter am Kern! Kurz ziehen wirft den Würfel nah und behält die obere Seite.
+788	Kurz ziehen: Die obere Seite bleibt gleich.
+789	Jetzt du! Halte die Roboter auf.
+790	Training abgeschlossen!
+791	Halte den Finger, zieh nach unten und lass dann los.
+792	Zieh weiter nach unten für einen langen Wurf.
+793	Zu weit! Zieh nur ein kleines Stück nach unten.
+794	Ziel auf die Roboter: zieh gerade nach unten.
+795	Wirf kurz gezogen neben die Roboter.
+796	Erstkontakt
+797	Zieh weit nach unten und lass los.
+798	Kurz ziehen: Die obere Seite bleibt.
+799	Das Symbol im Ring ist die Seite, die kommt.
+800	Drei kurze Fragen
+801	Dürfen wir Meta (Facebook, Instagram) mitteilen, dass du das Spiel installiert und geöffnet hast, damit wir unsere Werbung dort messen können? (Meta nutzt deine Werbe-ID; die Daten werden außerhalb deines Landes verarbeitet.)
+802	Meta: Wenn Sie 18 Jahre oder älter sind, sich außerhalb des EWR, des Vereinigten Königreichs und der Schweiz befinden und Ihre ausdrückliche Einwilligung geben, sendet das Meta SDK die Information, dass Sie das Spiel installiert und geöffnet haben, zusammen mit Ihrer Werbe-ID und Geräteinformationen an Meta Platforms, um unsere Werbung auf Facebook und Instagram zu messen und zu verbessern; diese Daten werden auf Servern außerhalb Ihres Landes verarbeitet. Rechtsgrundlage ist Ihre ausdrückliche Einwilligung. Ohne Ihre Einwilligung wird das Meta SDK nicht gestartet und es werden keine Daten an Meta gesendet. Sie können Ihre Einwilligung jederzeit unter Optionen > Werbeeinstellungen widerrufen.
+803	Deine Wahl
+804	Wenn du zustimmst:
+805	Werbung wird nach deinen Interessen ausgewählt (Google)
+806	Spielstatistiken und Absturzberichte werden gesendet, um das Spiel zu verbessern (Google)
+807	Dass du das Spiel installiert und geöffnet hast, wird geteilt, um unsere Werbung zu messen (Meta: Facebook, Instagram)
+808	Deine Werbe-ID und Gerätekennungen werden genutzt; die Daten werden außerhalb deines Landes verarbeitet. Wenn du ablehnst, siehst du gleich viel Werbung und das ganze Spiel bleibt offen.
+809	ALLE AKZEPTIEREN
+810	ALLE ABLEHNEN
+811	Einzeln auswählen ›
+812	Die Weitergabe an Meta endet vollständig, wenn du das Spiel das nächste Mal öffnest.
+813	Besiege den Boss von {0}
+814	Dein Endlos-Rekord wartet.
+815	Jeder Planet hat eine Regel: Eis, Lavaschlote, geringe Schwerkraft, Wind. Sterne öffnen Truhen; besiege den Boss, um zum nächsten Planeten zu gelangen.
+816	Schwer
+817	Sehr schwer
+818	Extrem
+819	{0} s einfrieren, {1} m, dann verlangsamen\n{2} Schaden
+820	Füllt Overdrive um {0} %\nOverdrive: alle sechs Seiten schlagen zu
+821	OD
+822	BEREIT
+823	KOMBO ×{0}
+824	MEGA-KOMBO ×{0}
+825	ULTRA ×{0}
+826	PASCH!
+827	DREIER-PASCH!
+828	Gleiche Seite auf zwei Würfeln
+829	Overdrive bereit
+830	OVERDRIVE BEREIT
+831	Dein nächster Würfel ruft einen Orbitalschlag
+832	ORBITALSCHLAG
+833	OVERDRIVE BEREIT! Wirf: das Mutterschiff schlägt zu.
+834	Besiege Roboter, um die Leiste wieder zu füllen.
+835	KOMMANDANTIN
+836	Roboter landen auf unserem Mond! Halte sie auf, bevor sie den Kern erreichen.
+837	Guter Wurf! Aus der Nähe wählst du die Seite.
+838	Das Mutterschiff ist im Orbit. Ist die Leiste voll, ruf es herbei!
+839	Da kommen sie. Halte die Stellung, Kadett!
+840	Gut gemacht, Kadett. Die Verteidigung des Kerns liegt bei dir.
+841	OVERDRIVE
+842	Besiege Roboter, um die Leiste links zu füllen. Ist sie voll, ruft dein nächster Würfel einen Orbitalschlag: Alle sechs Seiten schlagen vom Himmel ein.
+843	PASCH UND KOMBOS
+844	Zwei Würfel zeigen dieselbe Seite: PASCH, diese Seite schlägt zweimal zu. Viele Roboter auf einmal: KOMBO, und die Leiste füllt sich schneller.
+845	Schließe Level {0} ab
+846	Aurora
+847	Glut
+848	Quarz
+849	Donner
+850	Zieh ein wenig nach unten und lass los.
+851	Noch mal! Eine andere Seite.
+852	Noch mal, weit weg!
+853	In der Ferne rollt der Würfel. Jede Seite ist möglich!
+854	Guter Wurf!
+855	GEKAUFT!
+856	TUTORIAL WIEDERHOLEN
+857	MEISTERSCHAFT
+858	Du hast {0} Kristalle. Meisterschaft ändert nur die Optik.
+859	BOSS: {0} % LEBEN ÜBRIG
+860	LETZTE WELLE · {0} ROBOTER ÜBRIG
+861	ALS NÄCHSTES · LEVEL {0}
+862	VERBLEIBENDE LEVEL: {0}
+863	EXTRA-WÜRFEL
+864	NEUER PLANET: {0}
+865	Morgen: {0}
+866	ALS NÄCHSTES: {0}
+867	Nächste Belohnung: {0}
+868	SOUND & GEFÜHL
+869	SPIEL
+870	DATENSCHUTZ
+871	HANGAR-PLATZ ST. {0}
+872	HANGAR-PLATZ ST. {0} FREIGESCHALTET
+873	+{0} KRISTALLE
+874	PLATZ ST. {0}/{1}
+875	ALS NÄCHSTES: SEITE +{0} STUFE
+876	SEITE +{0} STUFE
+877	Schaffe LEVEL {0}, um Platz-Stufe {1} freizuschalten
+878	Startet auf dem Würfel mit Stufe {0} (Markt {1} + Platz {2}).
+879	ZUM ÖFFNEN TIPPEN
+880	EINSAMMELN
+881	STERNENTRUHE
+882	ERSTE TRUHE
+883	WOCHENTRUHE
+884	GEÖFFNET!
+885	HEUTE TESTEN
+886	SEITEN-UPGRADE
+887	KRISTALLE + SEITEN-UPGRADE
+888	Verbessere deine Seiten im Tab SEITENSTUFEN im Markt, damit sie härter treffen.
+889	Kauf eine Seite im Hangar mit Flux: Sie startet in jedem Level auf einem Würfel. Mit Flux verbesserte Plätze starten höher. Jederzeit kostenlos verschieben oder entfernen.
+890	Verbessere deine Seiten im Markt mit Kristallen, von Stufe 1 bis 5. Sternentruhen geben auch kostenlose Stufen. Jeder besiegte Boss hebt die Stufengrenze an.

@@ -1,0 +1,1523 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7c93b1d4e6b6dca429f0103e152182c4, type: 3}
+  m_Name: SoundBank
+  m_EditorClassIdentifier: DiceSiege.Runtime::DiceSiege.Core.SoundBank
+  sounds:
+  - id: 0
+    clips:
+    - {fileID: 8300000, guid: 96e852dfe1e329b43b6c27ad3216e2d8, type: 3}
+    - {fileID: 8300000, guid: 479522aa66121934fa76ef416f1715b7, type: 3}
+    - {fileID: 8300000, guid: a1b37ade0c84df749bf4663d0bb6002a, type: 3}
+    - {fileID: 8300000, guid: 1a016f9f523723d4f8c10547fcdb78e0, type: 3}
+    - {fileID: 8300000, guid: b32c3d657b597cd4e8fd9d8e3b2e3a92, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 4
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 110
+    group: 0
+    note: "eski g\xFCm (0.09 sn, 150\u219270 Hz) + Impact impactPunch_medium/impactGeneric_light
+      \u221212 dB (0.11 sn, 3 kHz): zar d\xFC\u015Fmana \xE7arpar"
+  - id: 1
+    clips:
+    - {fileID: 8300000, guid: 13b98c28d96641b4fbd7a036fb94c4a4, type: 3}
+    - {fileID: 8300000, guid: 434e4eb7d3bce864886a621db3b13a86, type: 3}
+    - {fileID: 8300000, guid: 08bd778b50b33b447842dd7033b43574, type: 3}
+    - {fileID: 8300000, guid: fe4c2d862c6242a4a9e247d99fa30831, type: 3}
+    - {fileID: 8300000, guid: 1a7c37cf928063a4da09996535ed4f10, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 3
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 100
+    group: 0
+    note: "eski g\xFCm (0.16 sn, 120\u219245 Hz) + Impact impactPunch_heavy/impactMetal_heavy
+      \u221210 dB (0.2 sn, 3 kHz): \xF6ld\xFCren vuru\u015F"
+  - id: 2
+    clips:
+    - {fileID: 8300000, guid: 7eb15131edd4b94458b1e5a0ba2ea133, type: 3}
+    - {fileID: 8300000, guid: 4bc8b7003e81f2244a03cb044c9d6b3f, type: 3}
+    - {fileID: 8300000, guid: e5a0061c4f38c494e926b8835f5f1b33, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 2
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 80
+    group: 0
+    note: "Digital powerUp (en k\u0131sa 3)"
+  - id: 3
+    clips:
+    - {fileID: 8300000, guid: da3b600a51aacdf45bba11734bbddb98, type: 3}
+    - {fileID: 8300000, guid: 27bfa370ef332db48a2527253956ee8c, type: 3}
+    - {fileID: 8300000, guid: 4b776793f644be84d84efd35b94043c4, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 3
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 70
+    group: 0
+    note: "Sci-fi explosionCrunch + lowFrequency_explosion + sentez plazma s\xFCp\xFCrmesi
+      + alt bas"
+  - id: 4
+    clips:
+    - {fileID: 8300000, guid: a9c52ab68526c8d43bef0f94a8bf2698, type: 3}
+    - {fileID: 8300000, guid: e7de3a565f1d526479011b5a7fe65833, type: 3}
+    - {fileID: 8300000, guid: 3efd12e4e1bb9714dbfb059472ef4e5f, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 2
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 70
+    group: 0
+    note: "Digital zap + sentez ark \xE7\u0131t\u0131rt\u0131s\u0131 + Interface
+      glitch"
+  - id: 5
+    clips:
+    - {fileID: 8300000, guid: 930fff664b549d441a19b909d3927d1c, type: 3}
+    - {fileID: 8300000, guid: 26118c252b3f7c9448a6062e4d77b473, type: 3}
+    - {fileID: 8300000, guid: b70265d87dea61545aeae35165c18d11, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 2
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 70
+    group: 0
+    note: "Impact impactGlass_light/medium + sentez buz \u0131\u015F\u0131lt\u0131s\u0131
+      + s\xFCp\xFCrme"
+  - id: 6
+    clips:
+    - {fileID: 8300000, guid: ebe2be3585dbfcd46b8df4bfba0a0231, type: 3}
+    - {fileID: 8300000, guid: f73b04be7d981734c9adea0f71c8977b, type: 3}
+    - {fileID: 8300000, guid: 26b42cd559f560643a093f8d12da16e0, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 2
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 70
+    group: 0
+    note: "sentez alt bas darbesi + d\u0131\u015Fa a\xE7\u0131lan s\xFCp\xFCrme +
+      Impact punch_heavy"
+  - id: 7
+    clips:
+    - {fileID: 8300000, guid: 49e1742d33e037b49b9d3ac5579543c0, type: 3}
+    - {fileID: 8300000, guid: ebbc7ee5bc60d86479ed1978adf391bd, type: 3}
+    - {fileID: 8300000, guid: ef10dbfc44972934590e6815f0e4c8a6, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 2
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 70
+    group: 0
+    note: "Sci-fi forceField + sentez y\xFCkselen ton"
+  - id: 8
+    clips:
+    - {fileID: 8300000, guid: 17fb2863f0e81804c8ce90581e5a5c94, type: 3}
+    - {fileID: 8300000, guid: d1d3d5dc95508ad47a65ebae8da7d9b5, type: 3}
+    - {fileID: 8300000, guid: 7aa1c1b8e9be9fe4b8ed72eeb3624d61, type: 3}
+    - {fileID: 8300000, guid: 8b12fbc2b5baf244f8fdffe9865738b0, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 4
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 140
+    group: 0
+    note: "Sci-fi explosionCrunch (k\u0131sa, al\xE7ak ge\xE7iren) + metal k\u0131r\u0131nt\u0131"
+  - id: 9
+    clips:
+    - {fileID: 8300000, guid: 913bae7283f06a14c97ded32d6d38721, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 4
+    stealOldest: 0
+    cooldown: 0.05
+    priority: 170
+    group: 0
+    note: Interface tick_001
+  - id: 10
+    clips:
+    - {fileID: 8300000, guid: c14a32de115106740b385975a57aaf39, type: 3}
+    - {fileID: 8300000, guid: 49281f909cc5b3c4fb83a572c9e62cdf, type: 3}
+    - {fileID: 8300000, guid: bc635871453942345b559594d94f1e17, type: 3}
+    - {fileID: 8300000, guid: f553d02f21b13cf4db6869d3abf4192e, type: 3}
+    - {fileID: 8300000, guid: c770e3aa28de29243b10ac3095a28d6b, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 3
+    stealOldest: 0
+    cooldown: 0.05
+    priority: 150
+    group: 0
+    note: Sci-fi laserSmall (5)
+  - id: 11
+    clips:
+    - {fileID: 8300000, guid: 3396fecf961c1f84aa61846774e8a387, type: 3}
+    - {fileID: 8300000, guid: 324351eb49c572b4c9d21b5e809f5711, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 2
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 80
+    group: 0
+    note: "Sci-fi slime_000 + sentez t\u0131slama"
+  - id: 12
+    clips:
+    - {fileID: 8300000, guid: 4a65fac9a7cbfcd4fbe249d127c4b53c, type: 3}
+    - {fileID: 8300000, guid: 96955f13bc378a04eb7005e60bf6d5b7, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 2
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 80
+    group: 0
+    note: "Digital powerUp + sentez maj\xF6r akor \xE7anlar\u0131"
+  - id: 13
+    clips:
+    - {fileID: 8300000, guid: fbc699a6ea2e1294eae86ca72b9a2032, type: 3}
+    - {fileID: 8300000, guid: 482479a08c1f9684d8574d78dca6b34b, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 2
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 90
+    group: 0
+    note: "Interface pluck + hafif zar vuru\u015Fu"
+  - id: 14
+    clips:
+    - {fileID: 8300000, guid: 84df1338e3dd7ca459ed4b08f532ec14, type: 3}
+    - {fileID: 8300000, guid: 7c5705e58496d354f9c9530d63afe8e0, type: 3}
+    - {fileID: 8300000, guid: eaef4c3c91c996f4e9cab03f9dc4e38f, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 3
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 200
+    group: 0
+    note: 'Casino chip-lay / chips-collide: scrap kazanma'
+  - id: 15
+    clips:
+    - {fileID: 8300000, guid: 830395cc31e65e74ca9dabe6da5befe5, type: 3}
+    - {fileID: 8300000, guid: 108aededb13d04343ae68890e3f35fa0, type: 3}
+    - {fileID: 8300000, guid: f4e8f094473114246ad2914b3bd38ea5, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 2
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 50
+    group: 1
+    note: "Casino chips-stack + Interface confirmation: d\xFCkkanda al\u0131m"
+  - id: 100
+    clips:
+    - {fileID: 8300000, guid: 4858c242dd6b9d8429d26b696603ee32, type: 3}
+    - {fileID: 8300000, guid: a4c2884df7f29794fb1efdbc8ffa6d3c, type: 3}
+    - {fileID: 8300000, guid: 2f56359b18fd4874da081d1c467a4e39, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 2
+    stealOldest: 0
+    cooldown: 0.05
+    priority: 120
+    group: 0
+    note: "sentez: y\xFCkselen s\xFCz\xFClm\xFC\u015F g\xFCr\xFClt\xFC + UI click"
+  - id: 101
+    clips:
+    - {fileID: 8300000, guid: f979d122b5dedf142829d4badfbdef4f, type: 3}
+    - {fileID: 8300000, guid: a3239ab5aa0b67a43874f091606a7d95, type: 3}
+    - {fileID: 8300000, guid: 41d8d37312b5dff40bf6bf75c413c191, type: 3}
+    - {fileID: 8300000, guid: 0324b62e9e57b46459639da442dcc530, type: 3}
+    - {fileID: 8300000, guid: f93f0ca865a56774db10a78b0a6d3480, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 4
+    stealOldest: 0
+    cooldown: 0.025
+    priority: 110
+    group: 0
+    note: "Casino die/dice-throw: sert tek vuru\u015Flar; perde \xD70.85, 3 kHz yumu\u015Fak,
+      130\u219270 Hz g\xF6vde 0 dB"
+  - id: 102
+    clips:
+    - {fileID: 8300000, guid: 235ad6987332d434eb8b05b5a1b21b01, type: 3}
+    - {fileID: 8300000, guid: e98c177868e0d1f48982b4927c0a6b08, type: 3}
+    - {fileID: 8300000, guid: cc6612b553001f94cbbad255c358891e, type: 3}
+    - {fileID: 8300000, guid: 055ba0abe6506f44ab5292759d0ce08f, type: 3}
+    - {fileID: 8300000, guid: 32a7b1b2edc37ab4ab2aec8ed57fc2d8, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 4
+    stealOldest: 0
+    cooldown: 0.025
+    priority: 120
+    group: 0
+    note: "Casino die/dice-throw: orta vuru\u015Flar; perde \xD70.85, 3 kHz yumu\u015Fak,
+      g\xF6vde \u22122 dB"
+  - id: 103
+    clips:
+    - {fileID: 8300000, guid: 9bdafa2c70051104fbb8ddbf7d0be55f, type: 3}
+    - {fileID: 8300000, guid: c6b34eb8f2a36644eaf0a459f4f7c2f9, type: 3}
+    - {fileID: 8300000, guid: c1479993ed4b7724a8935a163be3b8f9, type: 3}
+    - {fileID: 8300000, guid: cf63feae55eaee04e8058fd6826da281, type: 3}
+    - {fileID: 8300000, guid: 0056bead65da86546a76a0d9cd08425c, type: 3}
+    - {fileID: 8300000, guid: b01a9f57f0ec06c4593a3704d5fd496c, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 4
+    stealOldest: 0
+    cooldown: 0.02
+    priority: 140
+    group: 0
+    note: "Casino die/dice-throw: hafif vuru\u015Flar; perde \xD70.85, 3 kHz yumu\u015Fak,
+      g\xF6vde \u22124 dB"
+  - id: 104
+    clips:
+    - {fileID: 8300000, guid: eb0f511228da6294f9ec5c0e56046b3f, type: 3}
+    - {fileID: 8300000, guid: cc6a8fb00b54c1042b08fdb24618f9d3, type: 3}
+    - {fileID: 8300000, guid: 887b189c93ba96f42957aed7997b63af, type: 3}
+    - {fileID: 8300000, guid: 00ed1099df7564b49a0f800d63c2581b, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 3
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 120
+    group: 0
+    note: "tok zar vuru\u015Fu + Impact impactMetal_light \u221212 dB (2.5 kHz al\xE7ak
+      ge\xE7iren, istasyon duvar\u0131)"
+  - id: 105
+    clips:
+    - {fileID: 8300000, guid: 00b2025f2da284741960855494aee654, type: 3}
+    - {fileID: 8300000, guid: bf7b5cba30005e445978c024f578f533, type: 3}
+    - {fileID: 8300000, guid: f5c759883475ccf4f9ba87c9fc78ce8d, type: 3}
+    - {fileID: 8300000, guid: b72576445257b9d4ca7d4779e4eefc26, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 3
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 130
+    group: 0
+    note: "zar \u2194 zar, k\u0131sa; perde \xD70.95, 3 kHz yumu\u015Fak, k\u0131sa
+      g\xF6vde \u22123 dB"
+  - id: 106
+    clips:
+    - {fileID: 8300000, guid: f1bf04f514798cf40a5956cef7456718, type: 3}
+    volume: 1
+    pitch: {x: 1, y: 1}
+    maxVoices: 1
+    stealOldest: 0
+    cooldown: 0
+    priority: 150
+    group: 0
+    note: "sentez d\xF6ng\xFC: taneli s\xFCz\xFClm\xFC\u015F g\xFCr\xFClt\xFC (kayma)"
+  - id: 107
+    clips:
+    - {fileID: 8300000, guid: fd5e94dff4747e64b93cb7ed66ab810d, type: 3}
+    - {fileID: 8300000, guid: fd50038abad92c74d95a3bc180c1c45a, type: 3}
+    - {fileID: 8300000, guid: 8de89add457771544a24375e1604f34d, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 3
+    stealOldest: 0
+    cooldown: 0.04
+    priority: 90
+    group: 0
+    note: "Interface tick_002 + sentez \xE7an (y\xFCze g\xF6re perde kodda)"
+  - id: 108
+    clips:
+    - {fileID: 8300000, guid: 9175e2ffc3be48b4bb58a724dd092b0a, type: 3}
+    - {fileID: 8300000, guid: a873dc2ef3b76a344932a7291a1688d9, type: 3}
+    - {fileID: 8300000, guid: c1b37d9d8156d8a47b634ff70076cca3, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 2
+    stealOldest: 0
+    cooldown: 0.06
+    priority: 180
+    group: 0
+    note: "Casino chip-lay, al\xE7ak ge\xE7iren"
+  - id: 120
+    clips:
+    - {fileID: 8300000, guid: 7eb15131edd4b94458b1e5a0ba2ea133, type: 3}
+    - {fileID: 8300000, guid: 4bc8b7003e81f2244a03cb044c9d6b3f, type: 3}
+    - {fileID: 8300000, guid: e5a0061c4f38c494e926b8835f5f1b33, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 2
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 80
+    group: 0
+    note: "Digital powerUp (en k\u0131sa 3)"
+  - id: 121
+    clips:
+    - {fileID: 8300000, guid: bdd4f128cded4ae418bb98054a63ef14, type: 3}
+    - {fileID: 8300000, guid: 321676b13a0cfed42b810ba58a4cb43d, type: 3}
+    - {fileID: 8300000, guid: 6339ae26e92e12c4eb1257c9cfca3901, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 2
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 80
+    group: 0
+    note: Impact impactSoft_medium + Sci-fi slime
+  - id: 122
+    clips:
+    - {fileID: 8300000, guid: 6c159baf0cc3f6349b7403bf9c0f2292, type: 3}
+    - {fileID: 8300000, guid: 2ea6c3d422968e64594a8b021b729427, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 2
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 80
+    group: 0
+    note: "Digital powerUp + iki yank\u0131"
+  - id: 123
+    clips:
+    - {fileID: 8300000, guid: cf7a2042c5ce6c54db0437935afde90a, type: 3}
+    - {fileID: 8300000, guid: 46b7c661fe4ae874eb39a1a5d3d1b34a, type: 3}
+    - {fileID: 8300000, guid: c8b119903fc517644a7d903aabac0c24, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 2
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 80
+    group: 0
+    note: Impact punch_heavy + metal_heavy, perde 0.9
+  - id: 140
+    clips:
+    - {fileID: 8300000, guid: da3b600a51aacdf45bba11734bbddb98, type: 3}
+    - {fileID: 8300000, guid: 27bfa370ef332db48a2527253956ee8c, type: 3}
+    - {fileID: 8300000, guid: 4b776793f644be84d84efd35b94043c4, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 3
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 70
+    group: 0
+    note: "Sci-fi explosionCrunch + lowFrequency_explosion + sentez plazma s\xFCp\xFCrmesi
+      + alt bas"
+  - id: 141
+    clips:
+    - {fileID: 8300000, guid: a9c52ab68526c8d43bef0f94a8bf2698, type: 3}
+    - {fileID: 8300000, guid: e7de3a565f1d526479011b5a7fe65833, type: 3}
+    - {fileID: 8300000, guid: 3efd12e4e1bb9714dbfb059472ef4e5f, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 2
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 70
+    group: 0
+    note: "Digital zap + sentez ark \xE7\u0131t\u0131rt\u0131s\u0131 + Interface
+      glitch"
+  - id: 142
+    clips:
+    - {fileID: 8300000, guid: 7eb46d2230a5d54479c62cc0dbe39d92, type: 3}
+    - {fileID: 8300000, guid: 4ee92e0fb5a23d64898cf2e6473238e5, type: 3}
+    - {fileID: 8300000, guid: 3108bfe79fb69d04fb7d0c7349e2944d, type: 3}
+    - {fileID: 8300000, guid: a3dea0169e92c594980869df0705bfe8, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 3
+    stealOldest: 0
+    cooldown: 0.04
+    priority: 110
+    group: 0
+    note: "Interface glitch + k\u0131sa \xE7\u0131t\u0131rt\u0131"
+  - id: 143
+    clips:
+    - {fileID: 8300000, guid: ebe2be3585dbfcd46b8df4bfba0a0231, type: 3}
+    - {fileID: 8300000, guid: f73b04be7d981734c9adea0f71c8977b, type: 3}
+    - {fileID: 8300000, guid: 26b42cd559f560643a093f8d12da16e0, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 2
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 70
+    group: 0
+    note: "sentez alt bas darbesi + d\u0131\u015Fa a\xE7\u0131lan s\xFCp\xFCrme +
+      Impact punch_heavy"
+  - id: 144
+    clips:
+    - {fileID: 8300000, guid: 930fff664b549d441a19b909d3927d1c, type: 3}
+    - {fileID: 8300000, guid: 26118c252b3f7c9448a6062e4d77b473, type: 3}
+    - {fileID: 8300000, guid: b70265d87dea61545aeae35165c18d11, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 2
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 70
+    group: 0
+    note: "Impact impactGlass_light/medium + sentez buz \u0131\u015F\u0131lt\u0131s\u0131
+      + s\xFCp\xFCrme"
+  - id: 145
+    clips:
+    - {fileID: 8300000, guid: 37b6b96f5c57c2f49b0e48aa681abc40, type: 3}
+    - {fileID: 8300000, guid: 5b72133aaac4bd24f8a80a46729b48cf, type: 3}
+    - {fileID: 8300000, guid: d627e0a33560aff4ca0ed2edcbdc280b, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 2
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 70
+    group: 0
+    note: "Impact impactGlass_heavy + sentez yay\u0131lan buz \xE7at\u0131rt\u0131s\u0131
+      + g\xFCmleme"
+  - id: 146
+    clips:
+    - {fileID: 8300000, guid: 49e1742d33e037b49b9d3ac5579543c0, type: 3}
+    - {fileID: 8300000, guid: ebbc7ee5bc60d86479ed1978adf391bd, type: 3}
+    - {fileID: 8300000, guid: ef10dbfc44972934590e6815f0e4c8a6, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 2
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 70
+    group: 0
+    note: "Sci-fi forceField + sentez y\xFCkselen ton"
+  - id: 147
+    clips:
+    - {fileID: 8300000, guid: 49f1cdb04b0c55b4a98cf742bb231b3e, type: 3}
+    - {fileID: 8300000, guid: f08774c581d2e11489360513bcefa1f8, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 2
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 90
+    group: 0
+    note: Impact impactMetal_medium + Digital phaserUp
+  - id: 148
+    clips:
+    - {fileID: 8300000, guid: c14a32de115106740b385975a57aaf39, type: 3}
+    - {fileID: 8300000, guid: 49281f909cc5b3c4fb83a572c9e62cdf, type: 3}
+    - {fileID: 8300000, guid: bc635871453942345b559594d94f1e17, type: 3}
+    - {fileID: 8300000, guid: f553d02f21b13cf4db6869d3abf4192e, type: 3}
+    - {fileID: 8300000, guid: c770e3aa28de29243b10ac3095a28d6b, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 3
+    stealOldest: 0
+    cooldown: 0.05
+    priority: 150
+    group: 0
+    note: Sci-fi laserSmall (5)
+  - id: 149
+    clips:
+    - {fileID: 8300000, guid: 3396fecf961c1f84aa61846774e8a387, type: 3}
+    - {fileID: 8300000, guid: 324351eb49c572b4c9d21b5e809f5711, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 2
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 80
+    group: 0
+    note: "Sci-fi slime_000 + sentez t\u0131slama"
+  - id: 150
+    clips:
+    - {fileID: 8300000, guid: a24faa2f60e501d4fb1e8df5f4588a4f, type: 3}
+    - {fileID: 8300000, guid: 281f16fb8e4da704889926fe9721c90e, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 2
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 80
+    group: 0
+    note: "sentez d\xF6nen s\xFCp\xFCrme + Digital phaseJump"
+  - id: 151
+    clips:
+    - {fileID: 8300000, guid: 75559175ee0a7494685f28d93454787e, type: 3}
+    - {fileID: 8300000, guid: e75be8911e702bb4c9f3bb90bde0b219, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 2
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 90
+    group: 0
+    note: "Impact impactMetal_light + sentez fitil t\u0131slamas\u0131"
+  - id: 152
+    clips:
+    - {fileID: 8300000, guid: 913bae7283f06a14c97ded32d6d38721, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 4
+    stealOldest: 0
+    cooldown: 0.05
+    priority: 170
+    group: 0
+    note: Interface tick_001
+  - id: 153
+    clips:
+    - {fileID: 8300000, guid: 4b8c083352ffade4d92377550dab5116, type: 3}
+    - {fileID: 8300000, guid: d58b8b1547bbc2b4e9bfffc6716af5b3, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 2
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 60
+    group: 0
+    note: Sci-fi explosionCrunch (uzun) + lowFrequency_explosion_001
+  - id: 154
+    clips:
+    - {fileID: 8300000, guid: fbc699a6ea2e1294eae86ca72b9a2032, type: 3}
+    - {fileID: 8300000, guid: 482479a08c1f9684d8574d78dca6b34b, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 2
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 90
+    group: 0
+    note: "Interface pluck + hafif zar vuru\u015Fu"
+  - id: 155
+    clips:
+    - {fileID: 8300000, guid: 4a65fac9a7cbfcd4fbe249d127c4b53c, type: 3}
+    - {fileID: 8300000, guid: 96955f13bc378a04eb7005e60bf6d5b7, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 2
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 80
+    group: 0
+    note: "Digital powerUp + sentez maj\xF6r akor \xE7anlar\u0131"
+  - id: 156
+    clips:
+    - {fileID: 8300000, guid: ccebda7f41415f5479fc8a3f534f27da, type: 3}
+    - {fileID: 8300000, guid: 25b0da601f2548946b32981465fa2309, type: 3}
+    - {fileID: 8300000, guid: cd28a14278e757046a450dc57deeea11, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 3
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 90
+    group: 0
+    note: "Casino chips-stack + sentez metal 't\u0131n'"
+  - id: 157
+    clips:
+    - {fileID: 8300000, guid: d7e94480a98aaf8438ff80812c7c1a99, type: 3}
+    - {fileID: 8300000, guid: 211e3a83a0ea2fc43bd77068b18292a7, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 2
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 70
+    group: 0
+    note: "Sci-fi lowFrequency_explosion + explosionCrunch + g\xFCrleme"
+  - id: 158
+    clips:
+    - {fileID: 8300000, guid: bed01d54f4b92764196a62dd1cb1ee07, type: 3}
+    - {fileID: 8300000, guid: 69eea038a146d7c4bb6715c57a0b6100, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 2
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 80
+    group: 0
+    note: "sentez y\xFCkselen s\xFCp\xFCrme + Digital phaserUp + forceField (perde
+      \xD71.5)"
+  - id: 159
+    clips:
+    - {fileID: 8300000, guid: bda77941f24f63944a2399119f9d4cac, type: 3}
+    - {fileID: 8300000, guid: a20c72a12892f0e4186224bc72a3d65e, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 2
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 80
+    group: 0
+    note: "sentez r\xFCzg\xE2r esintisi (LFO'lu s\xFCz\xFClen g\xFCr\xFClt\xFC)"
+  - id: 160
+    clips:
+    - {fileID: 8300000, guid: c4609bc170f9e3d4d8bfdad71b5c0939, type: 3}
+    - {fileID: 8300000, guid: 7c5204589eaf92646bcf5d11cacca535, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 2
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 80
+    group: 0
+    note: "Interface glitch + Digital zap + \xE7\u0131t\u0131rt\u0131"
+  - id: 161
+    clips:
+    - {fileID: 8300000, guid: 5c2673b111cfc1b4cb7d3a5169837631, type: 3}
+    - {fileID: 8300000, guid: a2b9ce95e97a74b4a86aa80daafedd9a, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 2
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 90
+    group: 0
+    note: "38 (Eruption'\u0131n k\u0131zarmas\u0131, 0.8 sn): lav kabarc\u0131klar\u0131
+      + y\xFCkselen sentez g\xFCrleme \u22124 dB + yer \xE7at\u0131rt\u0131s\u0131
+      \u22126 dB"
+  - id: 162
+    clips:
+    - {fileID: 8300000, guid: a77a01a2fd58c88459e391767823c2c7, type: 3}
+    - {fileID: 8300000, guid: 6eacd64f846c4f7478a12bf610e844e8, type: 3}
+    - {fileID: 8300000, guid: c370255ea870f114fa59cedca51772a8, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 2
+    stealOldest: 0
+    cooldown: 0.06
+    priority: 190
+    group: 0
+    note: "38 (havadaki her d\xFC\u015Fman, k\u0131s\u0131k): y\xFCkselen titre\u015Fimli
+      ton + hava s\xFCp\xFCrmesi + forceField (perde \xD71.8)"
+  - id: 163
+    clips:
+    - {fileID: 8300000, guid: 7e7713f4e03527844b9b116d8f379383, type: 3}
+    - {fileID: 8300000, guid: c3970c54e5a170c479ae5141c12b0e55, type: 3}
+    - {fileID: 8300000, guid: fd82151fdd3435d4eb5bf015c01d35bb, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 3
+    stealOldest: 0
+    cooldown: 0.04
+    priority: 160
+    group: 0
+    note: "38 (Levitate'te ini\u015F): toz pufu + doyurulmu\u015F sentez g\xFCmleme
+      \u22123 dB + Impact impactSoft_medium (2.2 kHz) \u22126 dB"
+  - id: 164
+    clips:
+    - {fileID: 8300000, guid: 785a9ec2207da5a4f99256db9beaa7af, type: 3}
+    - {fileID: 8300000, guid: e670452c1c399cd4abca542c132e4c09, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 1
+    stealOldest: 0
+    cooldown: 0.3
+    priority: 150
+    group: 0
+    note: "38 (Glacier yamas\u0131 kurulunca): so\u011Fuk hava (s\xFCz\xFClen g\xFCr\xFClt\xFC)
+      + buz \xE7\u0131nlamalar\u0131 + hafif \xE7at\u0131rt\u0131"
+  - id: 165
+    clips:
+    - {fileID: 8300000, guid: 6acf05d5f0848c642bc5ddce5f201338, type: 3}
+    - {fileID: 8300000, guid: a9854792dadecae4d876ca23aa419d0c, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 1
+    stealOldest: 0
+    cooldown: 0.3
+    priority: 150
+    group: 0
+    note: "38 (Gale koridoru a\xE7\u0131l\u0131nca): esen r\xFCzg\xE2r (s\xFCz\xFClen
+      g\xFCr\xFClt\xFC, esinti) + hafif \u0131sl\u0131k"
+  - id: 180
+    clips:
+    - {fileID: 8300000, guid: 17fb2863f0e81804c8ce90581e5a5c94, type: 3}
+    - {fileID: 8300000, guid: d1d3d5dc95508ad47a65ebae8da7d9b5, type: 3}
+    - {fileID: 8300000, guid: 7aa1c1b8e9be9fe4b8ed72eeb3624d61, type: 3}
+    - {fileID: 8300000, guid: 8b12fbc2b5baf244f8fdffe9865738b0, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 4
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 140
+    group: 0
+    note: "Sci-fi explosionCrunch (k\u0131sa, al\xE7ak ge\xE7iren) + metal k\u0131r\u0131nt\u0131"
+  - id: 181
+    clips:
+    - {fileID: 8300000, guid: c24b3021db648b1438b3ed31c000718d, type: 3}
+    - {fileID: 8300000, guid: 34d8bb4f33e3f9d4b9ca54f70a89998c, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 2
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 80
+    group: 0
+    note: Sci-fi explosionCrunch + lowFrequency_explosion
+  - id: 182
+    clips:
+    - {fileID: 8300000, guid: e97b0edd80b826945a9170c18f54df43, type: 3}
+    - {fileID: 8300000, guid: 3265d7842b18da2429662f8791b51846, type: 3}
+    - {fileID: 8300000, guid: 58ca102d8a222da4fbb30ca0833f4443, type: 3}
+    - {fileID: 8300000, guid: ef50992f39c2d8443b47ab3b0de6b6a8, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 3
+    stealOldest: 0
+    cooldown: 0.04
+    priority: 110
+    group: 0
+    note: "Impact impactPlate_medium: \xF6n kalkana \xE7arpma (\xE7\u0131nlayan plaka)"
+  - id: 183
+    clips:
+    - {fileID: 8300000, guid: 58586bcc472d6d143a97adb68112dd7a, type: 3}
+    - {fileID: 8300000, guid: 882189541aacf094dbee6fa88763cd43, type: 3}
+    - {fileID: 8300000, guid: def7ed35cc579b5419e997a316c34a3e, type: 3}
+    - {fileID: 8300000, guid: 61029287b3efc1e44b166ae709f91c90, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 3
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 100
+    group: 0
+    note: Impact impactGlass_heavy
+  - id: 184
+    clips:
+    - {fileID: 8300000, guid: 4ffb29bd329741e479e7b1a00384278b, type: 3}
+    - {fileID: 8300000, guid: d0ce9b87ac715a24cbca090a30cfe437, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 2
+    stealOldest: 0
+    cooldown: 0.2
+    priority: 150
+    group: 0
+    note: "Sci-fi forceField (perde \xD71.4, k\u0131sa)"
+  - id: 185
+    clips:
+    - {fileID: 8300000, guid: a11f7c027cc3f66448fa0278ecc119ba, type: 3}
+    - {fileID: 8300000, guid: c20ca8ab10c99444485cacd3438751b3, type: 3}
+    - {fileID: 8300000, guid: 38adbafab26c2084b9d5954f8250d397, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 3
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 110
+    group: 0
+    note: "Impact impactGlass_medium + k\u0131sa ezilme"
+  - id: 186
+    clips:
+    - {fileID: 8300000, guid: 7fc294013b88ef6488aca3e1a85ba9f7, type: 3}
+    - {fileID: 8300000, guid: a16b96d7106e0fb46b7b889ea13ec5f5, type: 3}
+    - {fileID: 8300000, guid: fef31e7dc6afb3d4fab17d6f268b3a06, type: 3}
+    - {fileID: 8300000, guid: 36a02c532b059da41a5ddd61f2a66244, type: 3}
+    - {fileID: 8300000, guid: 004a8522740cae548903f8e68d1b2bb7, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 3
+    stealOldest: 0
+    cooldown: 0.05
+    priority: 140
+    group: 0
+    note: Sci-fi laserRetro (5)
+  - id: 187
+    clips:
+    - {fileID: 8300000, guid: 2c391715b007d974c9d60a25c34cfc51, type: 3}
+    - {fileID: 8300000, guid: f6925e9c42d5e014fbd0f9f6e52e2148, type: 3}
+    - {fileID: 8300000, guid: 9a9cf91bf548eb94487a718ce47bca10, type: 3}
+    - {fileID: 8300000, guid: d570d94cd802e1140b4115a31fe4f003, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 3
+    stealOldest: 0
+    cooldown: 0.04
+    priority: 150
+    group: 0
+    note: "Impact impactMetal_light (k\u0131sa)"
+  - id: 188
+    clips:
+    - {fileID: 8300000, guid: 9e328f31d74e32943a021dcb159b5f53, type: 3}
+    - {fileID: 8300000, guid: be3fc32f0bc249b4380505a7b8520a7a, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 2
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 70
+    group: 0
+    note: "Sci-fi explosionCrunch (perde \xD71.1)"
+  - id: 189
+    clips:
+    - {fileID: 8300000, guid: 2b691e613e581a3478c53d0868d9b647, type: 3}
+    - {fileID: 8300000, guid: 93dc5b2fd84b9a6489b970bb7c7e9fc1, type: 3}
+    - {fileID: 8300000, guid: b0a030ba08eaf4849b2f236b6b483c2f, type: 3}
+    - {fileID: 8300000, guid: ac3db45dc3b842147b225f1b1f61be50, type: 3}
+    - {fileID: 8300000, guid: 3ab0c11d6ce469548bbc8d1f16fdda87, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 2
+    stealOldest: 0
+    cooldown: 0.15
+    priority: 220
+    group: 0
+    note: "Digital phaseJump (al\xE7ak ge\xE7iren, \xE7ok k\u0131s\u0131k)"
+  - id: 190
+    clips:
+    - {fileID: 8300000, guid: deb6a57275ff0dc4d8a2747b0044566c, type: 3}
+    - {fileID: 8300000, guid: 7c2e774efe9848742b96267dd9d60752, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 1
+    stealOldest: 0
+    cooldown: 0.3
+    priority: 120
+    group: 0
+    note: "Digital phaseJump (perde \xD70.72)"
+  - id: 191
+    clips:
+    - {fileID: 8300000, guid: cba0a6e79c0f7bd46878d8fce0de9e3c, type: 3}
+    - {fileID: 8300000, guid: 119f1153c249d1c4e92869379c44860c, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 2
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 100
+    group: 0
+    note: Sci-fi lowFrequency_explosion + thrusterFire
+  - id: 192
+    clips:
+    - {fileID: 8300000, guid: d6176b40fd64b2b43bfcc6eb6574a5c9, type: 3}
+    - {fileID: 8300000, guid: f450ec99e83175240bd5b63ba760b13b, type: 3}
+    - {fileID: 8300000, guid: 1ba323a2d8eb3bb4d85873afc44f31f0, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 2
+    stealOldest: 0
+    cooldown: 0.4
+    priority: 170
+    group: 0
+    note: "38 (Storm Giant'\u0131n \u015Fim\u015Fekleri): uzak g\xF6k g\xFCr\xFClt\xFCs\xFC:
+      sentez yuvarlanan g\xFCrleme (doyurulmu\u015F) + orta bant 180\u2013800 Hz
+      \u22126 dB + \xE7at\u0131rt\u0131 \u22128 dB + lowFrequency_explosion (\xD70.75)
+      \u22125 dB"
+  - id: 200
+    clips:
+    - {fileID: 8300000, guid: db8f9abd968afa14a9cb6dff9c33e848, type: 3}
+    - {fileID: 8300000, guid: 25c1de0e7c6d1644687cd963739c9b03, type: 3}
+    - {fileID: 8300000, guid: ca99f0f4c4105cb409377ae9a8b2e1b6, type: 3}
+    - {fileID: 8300000, guid: 282fdd313fb57cd4ab1805f0ce968cc0, type: 3}
+    - {fileID: 8300000, guid: 6629bb3e0e55242499981936ab4cdb10, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 3
+    stealOldest: 0
+    cooldown: 0.06
+    priority: 200
+    group: 0
+    note: "Sci-fi impactMetal (al\xE7ak g\xFCmleme, k\u0131s\u0131k)"
+  - id: 201
+    clips:
+    - {fileID: 8300000, guid: 36bcb1fe219a9d646b1a46e65f4e5f2a, type: 3}
+    - {fileID: 8300000, guid: 161c7e94a77344541b0f6c863fac7d84, type: 3}
+    - {fileID: 8300000, guid: f37ba504a74bd6845a6dc5a176ef1c71, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 2
+    stealOldest: 0
+    cooldown: 0.08
+    priority: 170
+    group: 0
+    note: Impact impactGlass_light + forceField
+  - id: 202
+    clips:
+    - {fileID: 8300000, guid: 6b7e4b220cbb6e94289f95c89c293938, type: 3}
+    - {fileID: 8300000, guid: 17bb79a31ce38e34caea5070b5dfbe17, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 1
+    stealOldest: 0
+    cooldown: 0.4
+    priority: 60
+    group: 0
+    note: Impact impactSoft_heavy + sentez alarm sinyali
+  - id: 203
+    clips:
+    - {fileID: 8300000, guid: 3a0aa0bb6f0102c4d8f09f354dc0e70e, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 1
+    stealOldest: 0
+    cooldown: 0.85
+    priority: 60
+    group: 0
+    note: "sentez kalp at\u0131\u015F\u0131 (\xE7ift g\xFCmleme)"
+  - id: 204
+    clips:
+    - {fileID: 8300000, guid: 352137224828ce344b804c4a92c1c983, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 1
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 20
+    group: 0
+    note: Sci-fi lowFrequency_explosion_001 + explosionCrunch
+  - id: 205
+    clips:
+    - {fileID: 8300000, guid: b97284b18f0ba844a99baf8119a5309c, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 1
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 30
+    group: 0
+    note: Digital powerUp + forceField
+  - id: 220
+    clips:
+    - {fileID: 8300000, guid: c6b06a58802705a429d717bf21e5fb0b, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 1
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 20
+    group: 0
+    note: "Sci-fi spaceEngineLow (y\xFCkselen) + lowFrequency_explosion"
+  - id: 221
+    clips:
+    - {fileID: 8300000, guid: da6b0417a37d686468331caa8c91becb, type: 3}
+    - {fileID: 8300000, guid: 5ccafbbb7b04e874c9861c5705b0ca04, type: 3}
+    - {fileID: 8300000, guid: 9ecac1b9d5790154f90d778ee33d1fcc, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 1
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 30
+    group: 0
+    note: Impact impactMining + lowFrequency_explosion
+  - id: 222
+    clips:
+    - {fileID: 8300000, guid: c58bb6ff4fcca0a4aa96797e273ee39e, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 1
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 10
+    group: 0
+    note: "Sci-fi explosionCrunch + lowFrequency_explosion_001 + da\u011F\u0131lan
+      metal"
+  - id: 223
+    clips:
+    - {fileID: 8300000, guid: 50f1f3b8945eaf7418e08e9d976b1547, type: 3}
+    - {fileID: 8300000, guid: cd011abbbbf4f3944895d44b98aef4d4, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 1
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 40
+    group: 0
+    note: Digital spaceTrash + Impact impactPlate_light
+  - id: 224
+    clips:
+    - {fileID: 8300000, guid: 548c6debe79b394458e2a8a0964a9ecd, type: 3}
+    - {fileID: 8300000, guid: 13fcc83d38de6874db92d0dfbb00e02a, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 1
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 40
+    group: 0
+    note: "Impact impactGlass_heavy + sentez buz \u0131\u015F\u0131lt\u0131s\u0131"
+  - id: 225
+    clips:
+    - {fileID: 8300000, guid: 822611093c3e7144ab064849729a8328, type: 3}
+    - {fileID: 8300000, guid: e2e24d3aec220bb4fb64408a83f5f21f, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 1
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 40
+    group: 0
+    note: "Impact impactSoft_heavy (perde \xD70.6, yutkunma) + slime"
+  - id: 226
+    clips:
+    - {fileID: 8300000, guid: 961769505572aac49b08e0bfcdcc0ea4, type: 3}
+    - {fileID: 8300000, guid: c24da4319d3e31042b5f4b23cba934d5, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 1
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 40
+    group: 0
+    note: "sentez s\xFCp\xFCrme + explosionCrunch"
+  - id: 227
+    clips:
+    - {fileID: 8300000, guid: 39489d0e4f35f7c4fbea9930fa84ecf6, type: 3}
+    - {fileID: 8300000, guid: fb7769702475a3e439d5c1b1af5df4d4, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 1
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 40
+    group: 0
+    note: "Sci-fi forceField (perde \xD70.8) + cam \u0131\u015F\u0131lt\u0131s\u0131"
+  - id: 228
+    clips:
+    - {fileID: 8300000, guid: 2c1f2cb91c9d7d045b59313ea0ebe6e5, type: 3}
+    - {fileID: 8300000, guid: fee6c48f4b13d9c409544de86803b29e, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 1
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 30
+    group: 0
+    note: "Impact impactGlass_heavy \xD7 2 + ezilme"
+  - id: 229
+    clips:
+    - {fileID: 8300000, guid: aa3deb037e70a2e46a725b7d89a81bd4, type: 3}
+    - {fileID: 8300000, guid: fbaca74c3663a6d4881922a6cf232193, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 1
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 40
+    group: 0
+    note: "sentez s\xFCp\xFCrme + Casino chips-handle (kumarbaz)"
+  - id: 240
+    clips:
+    - {fileID: 8300000, guid: e739b10fcab000547998aa180a7a8410, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 1
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 60
+    group: 1
+    note: "Interface maximize (en yumu\u015Fak)"
+  - id: 241
+    clips:
+    - {fileID: 8300000, guid: 11f95d06480f1754ea2a825075eb5dab, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 1
+    stealOldest: 0
+    cooldown: 0.2
+    priority: 60
+    group: 1
+    note: Interface tick_002
+  - id: 242
+    clips:
+    - {fileID: 8300000, guid: de65eb5bb52b0b443a493f204c658fcd, type: 3}
+    volume: 0.85
+    pitch: {x: 1, y: 1}
+    maxVoices: 1
+    stealOldest: 1
+    cooldown: 0.5
+    priority: 40
+    group: 0
+    note: 'beste: tom ikilisi + Dm akor darbesi'
+  - id: 243
+    clips:
+    - {fileID: 8300000, guid: 9420c087936b1e54bb0627e931827ca8, type: 3}
+    volume: 0.8
+    pitch: {x: 1, y: 1}
+    maxVoices: 1
+    stealOldest: 1
+    cooldown: 0.5
+    priority: 50
+    group: 0
+    note: "beste: F maj\xF6r y\xFCkselen arp + \xE7an"
+  - id: 244
+    clips:
+    - {fileID: 8300000, guid: 0ebe2d33904253b4caa887c2304c4908, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 1
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 40
+    group: 0
+    note: sentez alarm (tek)
+  - id: 245
+    clips:
+    - {fileID: 8300000, guid: 51d62e40563722c4da98617b37615525, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 1
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 30
+    group: 0
+    note: sentez alarm (iki)
+  - id: 246
+    clips:
+    - {fileID: 8300000, guid: 456d81b50a6af204193fc15dc90b3c96, type: 3}
+    volume: 1
+    pitch: {x: 1, y: 1}
+    maxVoices: 1
+    stealOldest: 1
+    cooldown: 1
+    priority: 10
+    group: 2
+    note: "beste: Bb \u2192 C \u2192 D maj\xF6r fanfar"
+  - id: 247
+    clips:
+    - {fileID: 8300000, guid: 31db56e9cb12ae648bb73268d0de531f, type: 3}
+    volume: 1
+    pitch: {x: 1, y: 1}
+    maxVoices: 1
+    stealOldest: 1
+    cooldown: 1
+    priority: 10
+    group: 2
+    note: "beste: Dm \u2192 Bb \u2192 Gm \u2192 A, kapanan filtre"
+  - id: 248
+    clips:
+    - {fileID: 8300000, guid: 90f2ba0648eed2d4796a99212e28cb9d, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 3
+    stealOldest: 0
+    cooldown: 0.05
+    priority: 50
+    group: 1
+    note: "Interface glass (en uzun): perde y\u0131ld\u0131zda kod"
+  - id: 249
+    clips:
+    - {fileID: 8300000, guid: 986869519755b0f498adfcd6dcfc69d2, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 2
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 200
+    group: 1
+    note: Interface tick_004
+  - id: 250
+    clips:
+    - {fileID: 8300000, guid: aa8a38267aa649444b31b8e878014b63, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 1
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 50
+    group: 1
+    note: Interface confirmation + glass
+  - id: 251
+    clips:
+    - {fileID: 8300000, guid: 2440564d80c713f4cb1afe7bd8624839, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 1
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 40
+    group: 1
+    note: Digital powerUp + sentez akor
+  - id: 270
+    clips:
+    - {fileID: 8300000, guid: f87157d9e1ac43a4bb2eecb7192e8624, type: 3}
+    - {fileID: 8300000, guid: 8c5caa9a4604a8f4dae728358154e936, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 1
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 60
+    group: 1
+    note: Casino card-fan
+  - id: 271
+    clips:
+    - {fileID: 8300000, guid: 4d1938ed282dc25428194fcb54d751b8, type: 3}
+    - {fileID: 8300000, guid: 5172b9bb19760e547894f8796e4fcb28, type: 3}
+    - {fileID: 8300000, guid: 9b47a2bbc50c4a64fbb7d5965050f357, type: 3}
+    - {fileID: 8300000, guid: 272b4f7e9c617f442bc8e8b2dda3aebf, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 2
+    stealOldest: 0
+    cooldown: 0.04
+    priority: 70
+    group: 1
+    note: "Casino card-slide (k\u0131sa 4)"
+  - id: 272
+    clips:
+    - {fileID: 8300000, guid: d835fc231534c77449bb994825e256fa, type: 3}
+    - {fileID: 8300000, guid: eafd1d023d20fb94e8d87273ab9201f5, type: 3}
+    - {fileID: 8300000, guid: 1b77a2737e2847b4e9321ceeb1423ad7, type: 3}
+    - {fileID: 8300000, guid: 7c315e1b3dbcada43bce37853b114568, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 2
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 50
+    group: 1
+    note: "Casino card-place: '\u015Fak'"
+  - id: 273
+    clips:
+    - {fileID: 8300000, guid: 0c754223b8a6a454a8511a778be9d3fc, type: 3}
+    - {fileID: 8300000, guid: ae3e2d6d63ac1424d9cea09af212d5b8, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 1
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 40
+    group: 1
+    note: "Casino card-place + sentez y\xFCkselen \xE7anlar"
+  - id: 274
+    clips:
+    - {fileID: 8300000, guid: 6f35691f15b6db447880d54269903cc6, type: 3}
+    - {fileID: 8300000, guid: 91358aad14148974b9210ae4607fd68d, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 1
+    stealOldest: 0
+    cooldown: 0.15
+    priority: 60
+    group: 1
+    note: "Interface error (en yumu\u015Fak 2)"
+  - id: 275
+    clips:
+    - {fileID: 8300000, guid: 7b15158ac44988046bba728f77b91f12, type: 3}
+    - {fileID: 8300000, guid: 22b15e5033569d84f8a07c76fbbece1a, type: 3}
+    - {fileID: 8300000, guid: 5ae983d445466f14b89d457b9ec47784, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 1
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 60
+    group: 1
+    note: Casino card-shove
+  - id: 276
+    clips:
+    - {fileID: 8300000, guid: ab226cc436109eb45a121586cedfb8f3, type: 3}
+    - {fileID: 8300000, guid: a9a8244729caf024ab7f544b81145aff, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 1
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 50
+    group: 1
+    note: Interface confirmation
+  - id: 277
+    clips:
+    - {fileID: 8300000, guid: 73a2069a830d39d4fa33ae1551f98a08, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 1
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 60
+    group: 1
+    note: Interface minimize
+  - id: 278
+    clips:
+    - {fileID: 8300000, guid: 088e6115faa0a714888c67533fefe241, type: 3}
+    - {fileID: 8300000, guid: c5ce22cd57cb8fd4fab4ff595fd0de7e, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 1
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 60
+    group: 1
+    note: Sci-fi doorOpen (hava kilidi)
+  - id: 280
+    clips:
+    - {fileID: 8300000, guid: a17805b0772d9be478e8c25c6b38f9ee, type: 3}
+    - {fileID: 8300000, guid: 489a78c0e53344e4eb67bde98b2ee05e, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 1
+    stealOldest: 0
+    cooldown: 0.2
+    priority: 60
+    group: 1
+    note: Interface error
+  - id: 300
+    clips:
+    - {fileID: 8300000, guid: 8ae33793fdd1d924a8811b905d0f7c16, type: 3}
+    - {fileID: 8300000, guid: 40626fd4277b01c47955dd42d875a79f, type: 3}
+    - {fileID: 8300000, guid: c54dbe8db1204d44495bfa1f6e3a4254, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 2
+    stealOldest: 0
+    cooldown: 0.04
+    priority: 40
+    group: 1
+    note: UI Audio click
+  - id: 301
+    clips:
+    - {fileID: 8300000, guid: 74e5d97525fbfc549bf5e8b8be477284, type: 3}
+    - {fileID: 8300000, guid: 1ad1a0ed85631d04595fd4e1fa8d3cb7, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 1
+    stealOldest: 0
+    cooldown: 0.05
+    priority: 40
+    group: 1
+    note: Interface back
+  - id: 302
+    clips:
+    - {fileID: 8300000, guid: c208b4de8552f30448e08725867b9c0c, type: 3}
+    - {fileID: 8300000, guid: abb18b3b13869404c88c685ac2272f3c, type: 3}
+    - {fileID: 8300000, guid: 471d44d1d78191140b89d7730cefad00, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 1
+    stealOldest: 0
+    cooldown: 0.05
+    priority: 40
+    group: 1
+    note: "UI Audio switch (k\u0131sa)"
+  - id: 303
+    clips:
+    - {fileID: 8300000, guid: 57b78c1e2df78394d886bc0d9ed390e0, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 1
+    stealOldest: 0
+    cooldown: 0.1
+    priority: 80
+    group: 1
+    note: "Interface maximize (\xE7ok k\u0131s\u0131k)"
+  - id: 304
+    clips:
+    - {fileID: 8300000, guid: aefcff52983889a478760b3bf7db9b81, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 1
+    stealOldest: 0
+    cooldown: 0.1
+    priority: 80
+    group: 1
+    note: "Interface minimize (\xE7ok k\u0131s\u0131k)"
+  - id: 305
+    clips:
+    - {fileID: 8300000, guid: ffbbf795345c2594483e1919b5eed87e, type: 3}
+    - {fileID: 8300000, guid: 7f4d78db586df734bbd71d362b44bd5d, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 1
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 40
+    group: 1
+    note: Interface confirmation + glass (kristal)
+  - id: 306
+    clips:
+    - {fileID: 8300000, guid: c218efa0a6f985740aa9524b199cb574, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 1
+    stealOldest: 0
+    cooldown: 0.2
+    priority: 60
+    group: 1
+    note: Interface error
+  - id: 307
+    clips:
+    - {fileID: 8300000, guid: 8c83682051c2d9243a3dccddfbb7ec19, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 1
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 40
+    group: 1
+    note: Digital phaserUp + Interface confirmation (Flux)
+  - id: 308
+    clips:
+    - {fileID: 8300000, guid: 83bdc53f9d1024547bc68b98b656fcd8, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 1
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 50
+    group: 1
+    note: "Casino card-place + metal t\u0131k"
+  - id: 309
+    clips:
+    - {fileID: 8300000, guid: 0b4917d8670e7da4cbc1cc9f2f86c365, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 1
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 40
+    group: 1
+    note: Interface confirmation + glass + chips
+  - id: 310
+    clips:
+    - {fileID: 8300000, guid: b7081a1421bdc1e43b3ab46e6098cac1, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 1
+    stealOldest: 0
+    cooldown: 0.03
+    priority: 40
+    group: 1
+    note: Sci-fi doorOpen + Digital powerUp
+  - id: 311
+    clips:
+    - {fileID: 8300000, guid: 2c832e29a369d81418bcb90619bd7e53, type: 3}
+    - {fileID: 8300000, guid: 5e387d9126691f849b2fd1c087730f16, type: 3}
+    - {fileID: 8300000, guid: 48f1c0b5ba0a8f94088ddb6b3c724118, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 1
+    stealOldest: 0
+    cooldown: 0.05
+    priority: 50
+    group: 1
+    note: "Interface select (k\u0131sa)"
+  - id: 312
+    clips:
+    - {fileID: 8300000, guid: b418f23590b07154aa8e89ae89ef4adf, type: 3}
+    volume: 1
+    pitch: {x: 0.96, y: 1.04}
+    maxVoices: 1
+    stealOldest: 0
+    cooldown: 0.3
+    priority: 90
+    group: 1
+    note: Interface pluck

@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54128f883ad696f4493f57ed55982838, type: 3}
+  m_Name: Face_Vortex
+  m_EditorClassIdentifier: DiceSiege.Runtime::DiceSiege.Data.Faces.VortexFace
+  id: vortex
+  displayName: Vortex
+  blurb: Pulls enemies together for your next hit.
+  color: {r: 0.778, g: 0.178, b: 0.606, a: 1}
+  faceMaterial: {fileID: 2100000, guid: 32ac29436bb698e4ca7100d83015527c, type: 2}
+  icon: {fileID: 2800000, guid: d59a8b599a0373346b28decd2aa073ec, type: 3}
+  cue: {fileID: 11400000, guid: 0acb3dc68c1d76240b674ef4ccaa798e, type: 2}
+  sky: 8
+  basePower: 0
+  levelMultipliers:
+  - 0.8
+  - 1
+  - 1.2
+  - 1.35
+  - 1.5
+  draftWeight: 1
+  radius: 3.5
+  duration: 2.5
+  pullSpeed: 3
+  interval: 0.2
+  minDistance: 0.6
+  pullsFlying: 1
+  loopCue: {fileID: 11400000, guid: 23352166f0d00ed4494e5acc9c76e9c7, type: 2}

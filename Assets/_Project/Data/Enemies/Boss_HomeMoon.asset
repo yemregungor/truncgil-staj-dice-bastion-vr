@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c87fc8afdbcd746479a58c25a50c0088, type: 3}
+  m_Name: Boss_HomeMoon
+  m_EditorClassIdentifier: DiceSiege.Runtime::DiceSiege.Data.EnemyConfig
+  id: boss_home_moon
+  displayName: Scrap Golem
+  prefab: {fileID: 7339308063201623673, guid: 313ca2bb0f78faa4bbb74d40ef01be38, type: 3}
+  ftueTip: 
+  poolSize: 1
+  maxHp: 2400
+  moveSpeed: 0.3
+  budgetCost: 300
+  goldReward: 100
+  bonusGold: 0
+  movement: 0
+  zigzagAmplitude: 1
+  zigzagWavelength: 6
+  isFlying: 0
+  hoverHeight: 0
+  knockbackResistance: 1
+  frontShieldReduction: 0.5
+  frontShieldArcDeg: 120
+  freezeResistance: 0
+  fireResistance: 0
+  splitInto: {fileID: 11400000, guid: 9f37db157250efe4697b3beb2b80d16d, type: 2}
+  splitCount: 5
+  splitSpread: 1.2
+  spawnShield: 0
+  shieldAuraAmount: 0
+  shieldAuraRadius: 3
+  shieldAuraInterval: 4
+  windShieldRadius: 0
+  windShieldAccel: 45
+  windSpeedMultiplier: 1
+  deathBlastRange: 0
+  deathBlastDamage: 0
+  deathBlastCue: {fileID: 0}
+  deathBlastRadius: 1.2
+  deathBlastColor: {r: 1, g: 0.55, b: 0.15, a: 1}
+  siegeDamage: 80
+  siegeInterval: 2.5
+  attackRange: 0
+  shotsPerSiege: 1
+  shotPhase: 0
+  muzzleOffset: {x: 0.5, y: 2, z: 0.4}
+  shotColor: {r: 0.72, g: 0.45, b: 1, a: 1}
+  shotHitCue: {fileID: 0}
+  radius: 1.46
+  height: 3.12
+  alwaysShowHpBar: 0
+  isBoss: 1
+  boss: {fileID: 11400000, guid: 82caecd8a66e88f4faa23ee0d36185ad, type: 2}

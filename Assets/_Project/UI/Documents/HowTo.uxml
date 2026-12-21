@@ -1,0 +1,25 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <!-- 50 (Design Session #50, K7): "Nasıl oynanır" (HowToScreen). Kartın ikonları ve yazıları koddan; duraklatma menüsünden ve
+         Ayarlar'dan açılır. Stiller: Menu.uss ("howto") -->
+    <ui:VisualElement name="howto" class="screen menu howto">
+        <ui:VisualElement name="howto-safe" class="safe menu__center">
+            <ui:VisualElement class="menu__panel howto__panel">
+                <ui:Label class="menu__title howto__title" text="HOW TO PLAY" />
+                <ui:VisualElement name="howto-card" class="panel howto__card">
+                    <ui:VisualElement name="howto-icons" class="howto__icons" picking-mode="Ignore" />
+                    <ui:Label name="howto-head" class="howto__head no-loc" text="" picking-mode="Ignore" />
+                    <ui:Label name="howto-text" class="howto__text no-loc" text="" picking-mode="Ignore" />
+                </ui:VisualElement>
+                <ui:VisualElement class="howto__nav">
+                    <ui:Button name="howto-prev" class="button sheet__arrow howto__arrow no-loc" text="‹" />
+                    <ui:VisualElement class="howto__mid">
+                        <ui:VisualElement name="howto-pips" class="brief__pips howto__pips" />
+                        <ui:Label name="howto-count" class="howto__count no-loc" text="1 / 8" />
+                    </ui:VisualElement>
+                    <ui:Button name="howto-next" class="button sheet__arrow howto__arrow no-loc" text="›" />
+                </ui:VisualElement>
+                <ui:Button name="howto-close" class="button button--primary menu__button howto__close" text="CLOSE" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,228 @@
+/* Koşu içi dükkan — Supply Drop (14; 21: A · Engine Console, başlık geliştiricinin seçimi). Draft'tan sonra, süre durmuşken:
+   3 kart (REPAIR / FACE / POWER) + fiyat düğmeleri, Continue. Kart gövdesi Draft.uss'teki .card; burada dükkana özgü kısımlar.
+   21 (eski stil temizliği): REPAIR kehribar (çekirdek enerjisi), FACE Steel, POWER Copper — paletten. */
+
+.shop {
+    background-color: var(--color-dim);
+    --color-kind-repair: rgb(240, 162, 28); /* amber */
+    --color-kind-face: rgb(103, 155, 185); /* steel */
+    --color-kind-power: rgb(198, 113, 65); /* copper */
+}
+
+.shop__content {
+    flex-grow: 1;
+    padding: 16px 16px 28px 16px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.shop__header {
+    align-items: center;
+    margin-top: 40px;
+}
+
+.shop__wave {
+    font-size: 36px;
+    -unity-font-style: bold;
+    letter-spacing: 6px;
+    color: var(--color-ok);
+}
+
+.shop__title {
+    font-size: 84px;
+    -unity-font-style: bold;
+    letter-spacing: 6px;
+    color: var(--color-text);
+}
+
+/* scrap: büyük çip */
+.shop__gold {
+    margin-top: 22px;
+    transition-property: scale;
+    transition-duration: 0.07s;
+}
+
+.shop__gold--pulse {
+    scale: 1.12 1.12;
+}
+
+.shop__gold-icon {
+    width: 66px;
+    height: 66px;
+    margin-right: 12px;
+}
+
+.shop__gold-text {
+    min-width: 70px;
+    font-size: 54px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-left;
+    color: var(--scrap);
+}
+
+.shop__middle {
+    align-items: center;
+}
+
+/* ---------------------------------------------------------------- kartlar */
+
+.shop__cards {
+    flex-direction: row;
+    justify-content: center;
+}
+
+.shop-card {
+    width: 320px;
+    height: 800px;
+}
+
+.shop-card--poor {
+    opacity: 0.5;
+}
+
+.shop-card--off {
+    opacity: 0.3;
+}
+
+/* 21: .card (Draft.uss) ile aynı özgüllükteydi, panel dokusu ona yeniliyordu: iki sınıfla */
+.shop-card.shop-card--bought {
+    scale: 1.05 1.05;
+    background-image: url("../Sprites/T_UI_PanelOk.png");
+}
+
+.shop-band--repair {
+    background-color: var(--color-kind-repair);
+}
+
+.shop-band--face {
+    background-color: var(--color-kind-face);
+}
+
+.shop-band--power {
+    background-color: var(--color-kind-power);
+}
+
+/* ikon karosu (repair / power; face kartında yüz ikonu koddan, karosuz) */
+.shop-card--repair .card__icon {
+    background-image: url("../Icons/Upgrades/T_Up_Repair.png");
+}
+
+.shop-card--power .card__icon {
+    background-image: url("../Icons/Upgrades/T_Up_Power.png");
+}
+
+.shop-card__tile {
+    width: 190px;
+    height: 190px;
+    margin-top: 16px;
+    justify-content: center;
+    align-items: center;
+    -unity-slice-left: 24;
+    -unity-slice-top: 24;
+    -unity-slice-right: 24;
+    -unity-slice-bottom: 24;
+}
+
+.shop-card--repair .shop-card__tile {
+    background-image: url("../Sprites/T_UI_Tile.png");
+}
+
+.shop-card--power .shop-card__tile {
+    background-image: url("../Sprites/T_UI_TileCopper.png");
+}
+
+.shop-card__tile .card__icon {
+    width: 130px;
+    height: 130px;
+    margin-top: 0;
+}
+
+.shop-card--face .shop-card__tile .card__icon {
+    width: 190px;
+    height: 190px;
+}
+
+.shop-card__big {
+    margin-top: 14px;
+    font-size: 64px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+}
+
+.shop-card--repair .shop-card__big {
+    color: var(--color-kind-repair);
+}
+
+.shop-card--power .shop-card__big {
+    color: var(--color-kind-power);
+}
+
+.shop-card .card__name {
+    font-size: 42px;
+}
+
+.shop-card .card__desc {
+    font-size: 32px;
+}
+
+/* fiyat düğmesi: scrap + fiyat */
+.shop-card__buy {
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    height: 126px;
+    min-width: 0;
+    margin: 0 22px 26px 22px;
+    padding: 0;
+    color: var(--ink);
+}
+
+.shop-card--poor .shop-card__buy,
+.shop-card--off .shop-card__buy {
+    background-image: url("../Sprites/T_UI_BtnOff.png");
+}
+
+.shop-card__coin {
+    width: 54px;
+    height: 54px;
+    margin-right: 8px;
+    -unity-background-image-tint-color: rgb(60, 35, 0);
+}
+
+.shop-card__price {
+    font-size: 48px;
+    -unity-font-style: bold;
+    color: var(--ink);
+}
+
+.shop-card--poor .shop-card__price,
+.shop-card--off .shop-card__price {
+    color: rgb(150, 158, 176);
+}
+
+/* ---------------------------------------------------------------- ipucu, düğme */
+
+.shop__hint {
+    min-height: 90px;
+    margin: 24px 24px 0 24px;
+    font-size: 34px;
+    -unity-text-align: middle-center;
+    white-space: normal;
+    color: var(--color-text-dim);
+}
+
+.shop__hint--bad {
+    color: var(--color-bad);
+}
+
+.shop__buttons {
+    flex-direction: row;
+    justify-content: center;
+}
+
+.shop__continue {
+    width: 760px;
+    height: 140px;
+    font-size: 54px;
+    letter-spacing: 8px;
+}

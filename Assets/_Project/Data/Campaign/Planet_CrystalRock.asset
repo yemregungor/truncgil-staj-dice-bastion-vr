@@ -1,0 +1,120 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8ff09fc0560a15c4aaf30da35673082c, type: 3}
+  m_Name: Planet_CrystalRock
+  m_EditorClassIdentifier: DiceSiege.Runtime::DiceSiege.Data.PlanetConfig
+  id: crystal_rock
+  displayName: Crystal Rock
+  planetRule: 'Low gravity: dice fly longer and further'
+  ftueTip: 'LOW GRAVITY: THROW SOFTER'
+  environment: {fileID: 11400000, guid: a8caf250ea26a1f4b8aa797293cdcddf, type: 2}
+  ambient: {fileID: 8300000, guid: 951f489c72edf804eb5ea1dcdb4ba7e0, type: 3}
+  diceGravityScale: 0.5
+  throwSpeedScale: 0.8
+  guideTailScale: 0
+  knockbackScale: 1.3
+  layoutPrefab: {fileID: 4942888886111404754, guid: 2846f41de0ebc7a439adcb29d541f52f, type: 3}
+  enemyLaneHalfWidth: 3.8
+  buffs: {fileID: 0}
+  flow:
+    firstWaveDelay: 3
+    prepDuration: 3
+    groupSizeMin: 4
+    groupSizeMax: 7
+    groupIntervalMin: 1.85
+    groupIntervalMax: 2.7
+    maxAlive: 50
+  levels:
+  - {fileID: 11400000, guid: 3eb8f356b91b77c47a0b169170aff5d0, type: 2}
+  - {fileID: 11400000, guid: b0927bd0863531849bf1a51f6346a022, type: 2}
+  - {fileID: 11400000, guid: 77c23d2a494a8c44aadc622e22384993, type: 2}
+  - {fileID: 11400000, guid: d7dfdda845aa9e04c95e8aee8121ecf8, type: 2}
+  - {fileID: 11400000, guid: 4ab4b1b41f666f34a81aa6cecb7ec88c, type: 2}
+  - {fileID: 11400000, guid: e5475eba1853c5747b07e48586a14232, type: 2}
+  - {fileID: 11400000, guid: 66c4a37a29cc7cb42b29070193c54de0, type: 2}
+  - {fileID: 11400000, guid: c1a48b181d7534341bef4b74f39b6e6b, type: 2}
+  hazardRules:
+  - {fileID: 11400000, guid: 8df6ad5c1ff357a43a7924b03704e7bb, type: 2}
+  - {fileID: 11400000, guid: 3d8d18f012e61084aab57432230d5df4, type: 2}
+  enemyHp:
+  - enemy: {fileID: 11400000, guid: e257ada3e95289646adeccc45ccfb2bb, type: 2}
+    hp: 44
+    budgetCost: 0
+    gold: 0
+  - enemy: {fileID: 11400000, guid: 5c928803ca24c654f94b513b4ca19244, type: 2}
+    hp: 44
+    budgetCost: 0
+    gold: 0
+  - enemy: {fileID: 11400000, guid: fb53cff0017c70247af23930957edb22, type: 2}
+    hp: 44
+    budgetCost: 0
+    gold: 0
+  - enemy: {fileID: 11400000, guid: e140823137f893446990cb06befdfa63, type: 2}
+    hp: 26
+    budgetCost: 0
+    gold: 0
+  - enemy: {fileID: 11400000, guid: d7033cf7f59cc784f9aa60c19acccc40, type: 2}
+    hp: 26
+    budgetCost: 0
+    gold: 0
+  - enemy: {fileID: 11400000, guid: 9f37db157250efe4697b3beb2b80d16d, type: 2}
+    hp: 26
+    budgetCost: 0
+    gold: 0
+  - enemy: {fileID: 11400000, guid: 28ade7e2ca51b7f46851ce1759265ad3, type: 2}
+    hp: 19
+    budgetCost: 0
+    gold: 0
+  - enemy: {fileID: 11400000, guid: 0cef204d15b81a54ea7d7831da88f247, type: 2}
+    hp: 22
+    budgetCost: 0
+    gold: 0
+  - enemy: {fileID: 11400000, guid: 4635717cfbe20154e9a5504c1991c69d, type: 2}
+    hp: 22
+    budgetCost: 0
+    gold: 0
+  - enemy: {fileID: 11400000, guid: 72db3d4389834c34faa08e64e06b88f7, type: 2}
+    hp: 22
+    budgetCost: 0
+    gold: 0
+  - enemy: {fileID: 11400000, guid: 475179f19bb306c409482fb2c94ef34a, type: 2}
+    hp: 71
+    budgetCost: 0
+    gold: 0
+  - enemy: {fileID: 11400000, guid: 4d40fc29fa2e2694e98b2894a9914bcd, type: 2}
+    hp: 89
+    budgetCost: 0
+    gold: 0
+  - enemy: {fileID: 11400000, guid: 7d2b60f0ae455974f9d88cddbdbfb14d, type: 2}
+    hp: 89
+    budgetCost: 0
+    gold: 0
+  - enemy: {fileID: 11400000, guid: 423a58f7726454d409b7673df01015f3, type: 2}
+    hp: 178
+    budgetCost: 0
+    gold: 0
+  - enemy: {fileID: 11400000, guid: 4f147e5b8f006bf43bcfc7ff48188c84, type: 2}
+    hp: 246
+    budgetCost: 0
+    gold: 0
+  - enemy: {fileID: 11400000, guid: 0f5819737f5260e46b759fbaf1254d84, type: 2}
+    hp: 536
+    budgetCost: 0
+    gold: 0
+  - enemy: {fileID: 11400000, guid: 975fc2d1d9a76614faff234a48f5776a, type: 2}
+    hp: 2400
+    budgetCost: 0
+    gold: 0
+  enemySpeedScale: 1.16
+  bossDiceReward: 1
+  crystalScale: 1.3
+  bossFlux: 60

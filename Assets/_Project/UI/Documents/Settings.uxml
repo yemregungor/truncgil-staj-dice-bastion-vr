@@ -1,0 +1,77 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <!-- 33 (Design Session #33): Ayarlar penceresi (SettingsScreen). Ana ekranın dişlisinden ve duraklatma menüsünden açılır.
+         Dil adları her dilde kendi yazımıyla (no-loc). Stiller: Menu.uss ("settings") -->
+    <ui:VisualElement name="settings" class="screen menu settings">
+        <ui:VisualElement name="settings-safe" class="safe menu__center">
+            <ui:VisualElement name="settings-main" class="menu__panel settings__panel">
+                <ui:Label class="menu__title settings__title" text="SETTINGS" />
+                <!-- 75 (4.5): üç başlık: SES VE HİS · OYUN · GİZLİLİK (geliştirici: "benzer ayarları bir kategori içinde toplayabiliriz").
+                     Adlar kod için aynı kaldı (SettingsScreen); titreşim hücresi iOS'ta gizlenir, bildirim satırı anahtar kapalıysa -->
+                <ui:Label class="settings__section" text="SOUND AND FEEL" />
+                <ui:VisualElement class="settings__head">
+                    <ui:Label class="settings__label" text="MUSIC" />
+                    <ui:Label name="settings-music-value" class="settings__value" text="" />
+                </ui:VisualElement>
+                <ui:Slider name="settings-music" class="settings__slider" low-value="0" high-value="100" value="100" />
+                <ui:VisualElement class="settings__head">
+                    <ui:Label class="settings__label" text="EFFECTS" />
+                    <ui:Label name="settings-effects-value" class="settings__value" text="" />
+                </ui:VisualElement>
+                <ui:Slider name="settings-effects" class="settings__slider" low-value="0" high-value="100" value="100" />
+                <ui:VisualElement class="settings__pair">
+                    <ui:VisualElement class="settings__cell">
+                        <ui:Label class="settings__label settings__label--small" text="VIBRATION" />
+                        <ui:Button name="settings-vibration" class="button settings__toggle" text="" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="settings__cell">
+                        <ui:Label class="settings__label settings__label--small" text="SCREEN FX" />
+                        <ui:Button name="settings-screenfx" class="button settings__toggle" text="" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:Label class="settings__section" text="GAME" />
+                <ui:VisualElement class="settings__row settings__row--tight">
+                    <ui:Label class="settings__label settings__label--row" text="LANGUAGE" />
+                    <!-- 71 (1.2): yedi dil: tek düğme (o anki dilin adı), dokununca dil listesi sayfası -->
+                    <ui:Button name="settings-lang" class="button settings__lang-pick settings__lang-pick--row no-loc" text="" />
+                </ui:VisualElement>
+                <ui:VisualElement name="settings-notify-cell" class="settings__row settings__row--tight">
+                    <ui:Label class="settings__label settings__label--row" text="NOTIFICATIONS" />
+                    <ui:Button name="settings-notify" class="button settings__toggle" text="" />
+                </ui:VisualElement>
+                <ui:VisualElement class="settings__pair settings__pair--buttons">
+                    <!-- 50 (K7): Nasıl oynanır -->
+                    <ui:Button name="settings-howto" class="button settings__tips settings__half" text="HOW TO PLAY" />
+                    <ui:Button name="settings-tips" class="button settings__tips settings__half" text="SHOW TIPS AGAIN" />
+                </ui:VisualElement>
+                <ui:Label name="settings-tips-note" class="settings__note" text="" />
+                <ui:Label class="settings__section" text="PRIVACY" />
+                <ui:VisualElement class="settings__pair settings__pair--buttons">
+                    <!-- 44: Play şartı (42): uygulamanın içinde gizlilik politikası bağlantısı; sayfayı tarayıcıda açar (SettingsScreen.PrivacyUrl) -->
+                    <ui:Button name="settings-privacy" class="button settings__tips settings__half" text="PRIVACY POLICY" />
+                    <!-- 46 (Adım 4): reklam tercihleri (AB'de Google'ın formu, 18+ başka yerde rıza ekranı, 18 altında aydınlatma; PrivacyScreen) -->
+                    <ui:Button name="settings-ads" class="button settings__tips settings__half" text="AD PREFERENCES" />
+                </ui:VisualElement>
+                <ui:Button name="settings-close" class="button button--primary settings__close" text="CLOSE" />
+                <ui:Label name="settings-about" class="settings__about" text="" />
+                <!-- 57: lisanslar / hakkında (yazı tipi OFL metni, ses, üçüncü taraf yazılımlar; Resources/Licenses/Licenses.txt).
+                     Panel ekrana sığsın diye büyük düğme değil, sürüm satırının altında bağlantı -->
+                <ui:Button name="settings-licenses" class="settings__link" text="LICENSES" />
+            </ui:VisualElement>
+            <!-- 71: dil listesi (Ayarlar'ın yerine açılır; dile dokununca seçilir ve Ayarlar'a döner; GERİ ya da Android geri tuşu
+                 Ayarlar'a döner). Düğmeler koddan, her dil kendi adıyla (no-loc) -->
+            <ui:VisualElement name="settings-lang-page" class="menu__panel settings__panel langs__panel">
+                <ui:Label class="menu__title settings__title" text="LANGUAGE" />
+                <ui:VisualElement name="langs-list" class="langs__list" />
+                <ui:Button name="langs-back" class="button button--primary settings__close" text="BACK" />
+            </ui:VisualElement>
+            <!-- 57: Lisanslar sayfası (Ayarlar'ın yerine açılır; GERİ ya da Android geri tuşu Ayarlar'a döner). Metin İngilizce, koddan -->
+            <ui:VisualElement name="settings-licenses-page" class="menu__panel settings__panel licenses__panel">
+                <ui:Label class="menu__title settings__title" text="LICENSES" />
+                <ui:ScrollView name="licenses-scroll" class="licenses__scroll" mode="Vertical" horizontal-scroller-visibility="Hidden">
+                    <ui:VisualElement name="licenses-body" class="licenses__body" />
+                </ui:ScrollView>
+                <ui:Button name="licenses-back" class="button button--primary settings__close" text="BACK" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

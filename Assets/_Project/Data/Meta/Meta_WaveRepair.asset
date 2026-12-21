@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4b6645b88b8ec5e43879c04268b022b6, type: 3}
+  m_Name: Meta_WaveRepair
+  m_EditorClassIdentifier: DiceSiege.Runtime::DiceSiege.Data.MetaNodeConfig
+  id: meta_wave_repair
+  displayName: Wave Repair
+  branch: 0
+  order: 1
+  effect: 1
+  valuePerLevel: 2
+  prices: a0000000b4000000c8000000dc000000f0000000
+  requires: {fileID: 0}
+  perDie: 0
+  unlockTier: 1

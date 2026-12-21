@@ -1,0 +1,542 @@
+/* Draft ekranı (07, Design Session #6; GDD 11.2): 3 kart üstte, zar açılımları altta.
+   11 (paket 2): kart türü bandı, eşya yuvaları. 21 (A · Engine Console): kartlar 9-dilim panel, seçili / yerleşmiş
+   durumları panel dokusuyla (kehribar / açık gri çizgi), yazı Chakra Petch. 21 (eski stil temizliği): tür bantları paletten,
+   zar hücreleri ve eşya yuvaları kesik köşeli çerçeve (T_UI_Outline, renk tint ile: seviye / hedef). */
+
+.draft {
+    background-color: var(--color-dim);
+    /* kart türleri (11) */
+    --color-kind-face: rgb(103, 155, 185); /* steel */
+    --color-kind-upgrade: rgb(241, 194, 30); /* gold */
+    --color-kind-item: rgb(92, 183, 190); /* item */
+    --color-kind-repair: rgb(240, 162, 28); /* amber */
+}
+
+.draft__content {
+    flex-grow: 1;
+    padding: 16px 16px 28px 16px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.draft__header {
+    align-items: center;
+    margin-top: 36px;
+}
+
+.draft__wave {
+    font-size: 36px;
+    letter-spacing: 6px;
+    -unity-font-style: bold;
+    color: var(--color-ok);
+}
+
+/* 12: bölüm sonu (büyük draft) */
+.draft__wave--big {
+    color: var(--color-gold);
+}
+
+.draft__title {
+    font-size: 80px;
+    -unity-font-style: bold;
+    letter-spacing: 4px;
+    color: var(--color-text);
+}
+
+/* ---------------------------------------------------------------- kartlar */
+
+.draft__cards {
+    flex-direction: row;
+    justify-content: center;
+}
+
+.card {
+    width: 320px;
+    height: 460px;
+    margin: 0 12px;
+    padding: 0;
+    border-width: 0;
+    border-radius: 0;
+    background-color: rgba(0, 0, 0, 0);
+    background-image: url("../Sprites/T_UI_Panel.png");
+    -unity-slice-left: 40;
+    -unity-slice-top: 40;
+    -unity-slice-right: 40;
+    -unity-slice-bottom: 40;
+    transition-property: scale, opacity;
+    transition-duration: 0.12s;
+}
+
+.card--selected {
+    background-image: url("../Sprites/T_UI_PanelSel.png");
+    scale: 1.05 1.05;
+}
+
+/* yerleştirilmiş kart (önizleme): açık gri "tamam" çizgisi, seçili karttan (kehribar) ayrışsın */
+.card--placed {
+    background-image: url("../Sprites/T_UI_PanelOk.png");
+}
+
+.card--faded,
+.card--dragging {
+    opacity: 0.4;
+}
+
+/* tür bandı (11): kartın üstünde türün renginde şerit */
+.card__band {
+    height: 56px;
+    margin: 4px 4px 0 30px;
+    font-size: 32px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    letter-spacing: 5px;
+    color: rgb(20, 22, 30);
+}
+
+.card__band--face {
+    background-color: var(--color-kind-face);
+}
+
+.card__band--upgrade {
+    background-color: var(--color-kind-upgrade);
+}
+
+.card__band--item {
+    background-color: var(--color-kind-item);
+}
+
+.card__band--repair {
+    background-color: var(--color-kind-repair);
+}
+
+.card__body {
+    flex-grow: 1;
+    padding: 14px 14px 18px 14px;
+    align-items: center;
+}
+
+.card__icon {
+    width: 140px;
+    height: 140px;
+    flex-shrink: 0;   /* 32: uzun açıklamada ikon sessizce sıfıra iniyordu; boyunu DraftScreen.FitCards ölçerek küçültür */
+    justify-content: center;
+    align-items: center;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+/* ikonu olmayan kart (yükseltme, onarım, ikonsuz eşya): büyük yazı */
+.card__glyph {
+    font-size: 64px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+}
+
+.card__name {
+    margin-top: 8px;
+    flex-shrink: 0;   /* 64: yazılar sığmayınca etiket büzülüp boyu az ölçülüyordu (Püskürme taşıyordu); FitCards gerçek boyu görsün */
+    font-size: 40px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    white-space: normal;
+    color: var(--color-text);
+}
+
+.card__tag {
+    margin-top: 2px;
+    flex-shrink: 0;
+    font-size: 32px;
+    -unity-font-style: bold;
+    color: var(--color-text-dim);
+}
+
+/* 59: yüz ustalığı rozeti (kartın sağ üstü, bandın altında) */
+.card__mastery {
+    position: absolute;
+    top: 64px;
+    right: 10px;
+    padding: 0 10px;
+    font-size: 30px;
+    -unity-font-style: bold;
+    color: var(--color-text);
+    background-color: var(--violet);
+    border-radius: 6px;
+}
+
+.card__tag--owned {
+    color: var(--color-ok);
+}
+
+.card__desc {
+    margin-top: 10px;
+    flex-shrink: 0;
+    font-size: 32px;
+    -unity-text-align: middle-center;
+    white-space: normal;
+    color: var(--color-text-dim);
+}
+
+/* 32: açıklama ikon en küçükken de sığmıyorsa (DraftScreen.FitCards) yazı küçülür */
+.card--dense .card__name {
+    margin-top: 4px;
+}
+
+.card--dense .card__desc {
+    margin-top: 4px;
+    font-size: 30px;
+}
+
+/* 14: meta ile 4 kart: kartlar daralır */
+.draft__cards--four .card {
+    width: 244px;
+    height: 420px;
+    margin: 0 6px;
+}
+
+.draft__cards--four .card__icon {
+    width: 112px;
+    height: 112px;
+}
+
+.draft__cards--four .card__name {
+    font-size: 32px;
+}
+
+.draft__cards--four .card__desc {
+    font-size: 30px;
+}
+
+.draft__cards--four .card--dense .card__desc {
+    font-size: 28px;
+}
+
+/* ---------------------------------------------------------------- ipucu */
+
+.draft__hint {
+    min-height: 100px;
+    margin: 0 24px;
+    font-size: 34px;
+    -unity-text-align: middle-center;
+    white-space: normal;
+    color: var(--color-text);
+}
+
+.draft__hint--bad {
+    color: var(--color-bad);
+}
+
+/* ---------------------------------------------------------------- zar açılımları */
+
+.draft__dice {
+    flex-direction: row;
+    justify-content: center;
+}
+
+.net {
+    margin: 0 10px;
+    padding: 8px 10px 12px 10px;
+    align-items: center;
+    border-width: 0;
+    border-radius: 0;
+    -unity-slice-left: 22;
+    -unity-slice-top: 22;
+    -unity-slice-right: 22;
+    -unity-slice-bottom: 22;
+    transition-property: opacity, scale;
+    transition-duration: 0.12s;
+}
+
+/* eşya kartı (11): zarın tamamı hedef (21: kesik köşeli çerçeve) */
+.net--target {
+    background-image: url("../Sprites/T_UI_Outline.png");
+    -unity-background-image-tint-color: var(--amber);
+}
+
+.net--hover {
+    -unity-background-image-tint-color: var(--amber-hi);
+    scale: 1.03 1.03;
+}
+
+.net--full {
+    background-image: url("../Sprites/T_UI_Outline.png");
+    -unity-background-image-tint-color: var(--blank);
+}
+
+.net--blocked {
+    opacity: 0.35;
+}
+
+.net__label {
+    margin-bottom: 6px;
+    font-size: 44px;
+    -unity-font-style: bold;
+    color: var(--color-text);
+}
+
+.net__row {
+    flex-direction: row;
+}
+
+.net__gap,
+.cell {
+    width: 112px;
+    height: 112px;
+    margin: 3px;
+}
+
+/* 21: kesik köşeli çerçeve; renk = seviye (Lv1 Hull 7, Lv2 Hull 13, Lv3 Gold), hedefteyken hedef türü */
+.cell {
+    padding: 10px;
+    border-width: 0;
+    border-radius: 0;
+    background-color: rgba(0, 0, 0, 0);
+    background-image: url("../Sprites/T_UI_Outline.png");
+    -unity-slice-left: 22;
+    -unity-slice-top: 22;
+    -unity-slice-right: 22;
+    -unity-slice-bottom: 22;
+    -unity-background-image-tint-color: var(--hull);
+    transition-property: scale, opacity;
+    transition-duration: 0.12s;
+}
+
+.cell--blank {
+    -unity-background-image-tint-color: var(--blank);
+}
+
+.cell--lv2 {
+    -unity-background-image-tint-color: var(--hull-hi);
+}
+
+.cell--lv3 {
+    -unity-background-image-tint-color: var(--gold);
+}
+
+.cell__icon {
+    flex-grow: 1;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.cell__badge {
+    position: absolute;
+    right: -10px;
+    bottom: -12px;
+    padding: 0 8px;
+    border-radius: 0;
+    font-size: 32px;
+    -unity-font-style: bold;
+    color: var(--ink);
+    background-color: var(--hull-hi);
+}
+
+.cell__badge--lv3 {
+    background-color: var(--gold);
+}
+
+/* hedef vurgusu: kart seçiliyken ya da sürüklenirken (seviye çerçevesinin üstüne yazar; seviye rozette kalır) */
+.cell--target-replace {
+    -unity-background-image-tint-color: var(--color-text);
+}
+
+.cell--target-merge {
+    -unity-background-image-tint-color: var(--amber);
+}
+
+.cell--target-blocked {
+    opacity: 0.3;
+}
+
+.cell--hover {
+    scale: 1.12 1.12;
+}
+
+.cell--pending {
+    -unity-background-image-tint-color: var(--amber-hi);
+    scale: 1.08 1.08;
+}
+
+/* 14: meta ile 3–4 zar: açılımlar küçülür, ikişer sıra */
+.draft__dice--compact {
+    flex-wrap: wrap;
+    max-width: 960px;
+}
+
+.draft__dice--compact .net {
+    margin: 2px 8px;
+    padding: 6px 8px 8px 8px;
+}
+
+.draft__dice--compact .net__label {
+    margin-bottom: 2px;
+    font-size: 34px;
+}
+
+.draft__dice--compact .net__gap,
+.draft__dice--compact .cell {
+    width: 86px;
+    height: 86px;
+    margin: 2px;
+}
+
+.draft__dice--compact .cell {
+    padding: 8px;
+}
+
+.draft__dice--compact .cell__badge {
+    font-size: 28px;
+}
+
+.draft__dice--compact .net__items {
+    margin-top: 4px;
+}
+
+.draft__dice--compact .item-slot {
+    width: 172px;
+    height: 60px;
+    margin: 2px;
+}
+
+.draft__dice--compact .item-slot__name {
+    font-size: 30px;
+}
+
+/* ---------------------------------------------------------------- eşya yuvaları (11) */
+
+.net__items {
+    flex-direction: row;
+    margin-top: 8px;
+}
+
+.item-slot {
+    width: 226px;
+    height: 76px;
+    margin: 3px;
+    padding: 0 10px;
+    flex-direction: row;
+    align-items: center;
+    border-width: 0;
+    border-radius: 0;
+    background-color: rgba(0, 0, 0, 0);
+    background-image: url("../Sprites/T_UI_Outline.png");
+    -unity-slice-left: 22;
+    -unity-slice-top: 22;
+    -unity-slice-right: 22;
+    -unity-slice-bottom: 22;
+    -unity-background-image-tint-color: var(--item);
+    transition-property: scale, opacity;
+    transition-duration: 0.12s;
+}
+
+/* 22 (K3): eşyanın ikon karosu (iki sınıf: aşağıdaki .item-slot__dot'u ezer) */
+.item-slot__dot.item-slot__dot--icon {
+    width: 56px;
+    height: 56px;
+    margin-left: 0;
+    margin-right: 8px;
+    rotate: 0deg;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.draft__dice--compact .item-slot__dot.item-slot__dot--icon {
+    width: 44px;
+    height: 44px;
+}
+
+.item-slot--empty {
+    -unity-background-image-tint-color: var(--blank);
+}
+
+.item-slot__dot {
+    flex-shrink: 0;
+    width: 18px;
+    height: 18px;
+    margin-left: 4px;
+    margin-right: 8px;
+    border-radius: 0;
+    rotate: 45deg;
+}
+
+.item-slot__name {
+    flex-grow: 1;
+    flex-shrink: 1;
+    font-size: 32px;
+    -unity-font-style: bold;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    color: var(--color-text);
+}
+
+.item-slot--empty .item-slot__name {
+    -unity-font-style: normal;
+    color: var(--color-text-dim);
+}
+
+.item-slot--target-equip {
+    -unity-background-image-tint-color: var(--amber);
+}
+
+.item-slot--target-replace {
+    -unity-background-image-tint-color: var(--color-text);
+}
+
+.item-slot--target-blocked {
+    opacity: 0.3;
+}
+
+.item-slot--hover {
+    scale: 1.08 1.08;
+}
+
+.item-slot--pending {
+    -unity-background-image-tint-color: var(--amber-hi);
+    scale: 1.05 1.05;
+}
+
+/* ---------------------------------------------------------------- düğmeler, sürüklenen kart */
+
+.draft__buttons {
+    flex-direction: row;
+    justify-content: center;
+}
+
+.draft__ghost {
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    justify-content: center;
+    align-items: center;
+    -unity-background-scale-mode: scale-to-fit;
+    opacity: 0.9;
+    display: none;
+}
+
+/* ikonsuz kart sürüklenirken (11) */
+.draft__ghost--glyph {
+    background-image: url("../Sprites/T_UI_Outline.png");
+    -unity-slice-left: 22;
+    -unity-slice-top: 22;
+    -unity-slice-right: 22;
+    -unity-slice-bottom: 22;
+    -unity-background-image-tint-color: var(--amber);
+}
+
+.draft__ghost-text {
+    font-size: 52px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+}
+
+/* ---------------------------------------------------------------- 46 (Adım 5): Draft Yenile (ödüllü reklam) */
+
+.draft__reroll {
+    align-self: center;
+    height: 104px;
+    min-width: 440px;
+    margin-top: 18px;
+    font-size: 40px;
+}
+
+.draft__reroll .adbtn__icon {
+    width: 48px;
+    height: 48px;
+}

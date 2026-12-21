@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6de4ab5cf41790842b9de920cfb12db1, type: 3}
+  m_Name: Face_Twin
+  m_EditorClassIdentifier: DiceSiege.Runtime::DiceSiege.Data.Faces.TwinFace
+  id: twin
+  displayName: Twin
+  blurb: Two throws in one.
+  color: {r: 0.51, g: 0.481, b: 0.894, a: 1}
+  faceMaterial: {fileID: 2100000, guid: 729b2becd9c0a2a45a1bd4c300802ad7, type: 2}
+  icon: {fileID: 2800000, guid: e9f1eb979a0602c4fba842a940db0977, type: 3}
+  cue: {fileID: 11400000, guid: fc9f99210e01d464a953fe2ebdec41b5, type: 2}
+  sky: 10
+  basePower: 0.7
+  levelMultipliers:
+  - 0.75
+  - 0.85
+  - 1
+  - 1.1
+  - 1.2
+  draftWeight: 1
+  count: 2
+  spread: 1.3
+  hopTime: 0.4
+  hopHeight: 1.2
+  fallback:
+  - {fileID: 11400000, guid: 187594666a9bbdb46b2f866ab6cf01de, type: 2}
+  - {fileID: 11400000, guid: 147cb856a9915f14ca003265774af95a, type: 2}
+  - {fileID: 11400000, guid: 3e208f7e5f462194d8a1c09730012cb3, type: 2}
+  - {fileID: 11400000, guid: 57145b497c3ed7549aadc5d338c298b8, type: 2}
+  miniDiePrefab: {fileID: 7989929645267983687, guid: 401676bcbde8e06459676529be698b64, type: 3}

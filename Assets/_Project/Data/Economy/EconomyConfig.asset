@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0ba744cc8f34ed41a6426042ecef74b, type: 3}
+  m_Name: EconomyConfig
+  m_EditorClassIdentifier: DiceSiege.Runtime::DiceSiege.Data.EconomyConfig
+  killGoldMultiplier: 1
+  waveClearBase: 23
+  waveClearPerWave: 2
+  startGold: 0
+  repairAmount: 30
+  repairPrice: 30
+  repairPriceGrowth: 1.5
+  faceCardPrice: 50
+  faceCardPriceGrowth: 1.25
+  powerStep: 0.05
+  powerPrice: 40
+  powerPriceGrowth: 1.35
+  crystalPerWave: 6
+  crystalVictory: 36
+  crystalPerNewStar: 30
+  permanentFacePrice: 120
+  continueFluxPrice: 30
+  hangarSlotPrices: 960000002c010000
+  chestFaceFallbackCrystals: 100
+  firstChestCrystals: 50
+  lootAdMultiplier: 2
+  draftRerollsPerLevel: 1
+  adFlux: 10
+  adFluxPerDay: 3
+  faceUpgradePrices: 46000000960000000e010000c2010000
+  faceLevelCaps: 0200000003000000040000000500000005000000

@@ -1,0 +1,888 @@
+0	PENGATURAN
+1	MUSIK
+2	EFEK
+3	GETARAN
+4	BAHASA
+5	TAMPILKAN TIPS LAGI
+6	KEBIJAKAN PRIVASI
+7	TUTUP
+8	NYALA
+9	MATI
+10	Tips akan muncul lagi.
+11	Versi {0}
+12	Suara: Kenney (CC0) · Font: Chakra Petch (OFL)
+13	{0}%
+14	JEDA
+15	LANJUT
+16	ULANGI
+17	LEVEL {0}
+18	Tanpa efek\nHanya damage benturan
+19	Dadu berikutnya ×{0}\nBenturan dan sisi, bertumpuk
+20	{0} damage setelah {1} dtk\n{2} m, kena musuh terbang
+21	Kena {0} kali, masing-masing {1}\nLompat ke yang terdekat, kena musuh terbang
+22	Kawah meletus setelah {0} dtk, {1} m\n{2} damage + bakar, mendorong mundur\nMelempar dadu di dekatnya
+23	{0} damage, {1} m\n+{2}% ke yang beku
+24	Bekukan {0} dtk, {1} m\n{2} damage
+25	Bekukan {0} dtk, {1} m\n{2} damage, tidak ke musuh terbang
+26	Jalur angin {0} dtk, {1} x {2} m\nMusuh di dalamnya terdorong mundur\n{3} damage
+27	Area es {0} dtk, {1} m\nMusuh di atasnya {2}% lebih lambat\n{3} damage
+28	+{0} rongsokan per musuh terkena\n{1} damage, {2} m
+29	Mengangkat musuh {0} dtk, {1} m\nMereka tak bisa bergerak\n{2} damage saat mendarat
+30	{0} damage/dtk selama {1} dtk\nAwan {2} m
+31	{0} damage/dtk selama {1} dtk\nAwan {2} m, tidak ke musuh terbang
+32	+{0} perisai inti\nMenahan damage, hilang dalam beberapa detik
+33	{0} damage, {1} m\nMendorong mundur {2} m
+34	{0} tembakan × {1} dalam {2} dtk\nDadu tetap di tempat, kena musuh terbang
+35	Pecah jadi {0} dadu mini\nMasing-masing: sisi acak dadu ini, {1}% kekuatan
+36	Menarik musuh\n{0} m, {1} dtk, dadu tetap
+37	Menarik musuh darat\n{0} m, {1} dtk, dadu tetap
+38	Jika kosong:\n{0} damage, {1} m
+39	Peluang {0}%:\nhasil aktif dua kali
+40	Mengambil buff\ndari +{0} m lebih jauh
+41	Lemparan Stabil\n+{0}% jangkauan
+42	Damage benturan x{0}\nDorongan +{1}%
+43	Upgrade
+44	Perbaikan
+45	DADU BARU
+46	TOKO
+47	GELOMBANG RAKSASA SELESAI  ·  HADIAH BESAR
+48	GELOMBANG {0} SELESAI
+49	Pilih sisi untuk dadu {0}
+50	Pasang kartumu
+51	Pilih kartu
+52	SISI
+53	UPGRADE
+54	ITEM
+55	PERBAIKAN
+56	+{0} level untuk satu sisi\nMaksimal level III
+57	+{0} HP inti
+58	Ketuk kartu dulu
+59	Upgrade dipasang di sisi
+60	Sisi dipasang di sisi dadu
+61	{0} sudah level maksimal
+62	Sisi kosong tak bisa di-upgrade
+63	Dadu {0} sudah punya {1}
+64	Kedua slot item penuh. Lepas di atas item untuk menggantinya.
+65	TERPASANG
+66	DI DADU x{0}
+67	BARU
+68	INTI {0:0}/{1:0}
+69	Lepas Upgrade di satu sisi. Oranye = bisa naik level.
+70	Ketuk sisi untuk upgrade. Oranye = bisa naik level.
+71	Lepas {0} di dadu. Kedua slot penuh? Pilih item yang diganti.
+72	Ketuk dadu untuk {0}. Kedua slot penuh? Pilih item yang diganti.
+73	Lepas {0} di satu sisi. Oranye = naik level.
+74	Ketuk sisi untuk {0}. Oranye = naik level.
+75	{0} naik ke level {1} di dadu {2}.
+76	kosong
+77	{0} menggantikan {1} di dadu {2}.
+78	{0} dipasang di dadu {1}.
+79	Inti pulih {0:0} HP, jadi {1:0}/{2:0}.
+80	Seret kartu ke dadu {0}, atau ketuk kartu lalu satu sisi.
+81	Seret kartu ke dadu, atau ketuk lalu pilih sisi.
+82	Seret kartu ke dadu, atau ketuk kartu lalu target.
+83	Kristal: {0}
+84	INTI JATUH
+85	{0} SELESAI
+86	LEVEL {0} SELESAI
+87	MENANG
+88	{0} SELESAI!
+89	REKOR BARU!
+90	+{0} DADU! {1} DADU DI TANGAN
+91	SISI BARU: {0}
+92	ITEM BARU: {0}
+93	PASOKAN TERBUKA
+94	{0} DIKUASAI!
+95	+{0} FLUX  ·  HANGAR TERBUKA
+96	HANGAR TERBUKA
+97	HARIAN TERBUKA
+98	{0} TERBUKA!
+99	LEVEL {0} TERBUKA
+100	{0} TERBUKA
+101	Semua {0} gelombang
+102	Gelombang {0}/{1}
+103	3 bintang: selesaikan dengan HP inti {0}%+
+104	MARKET
+105	LEVEL BERIKUTNYA
+106	Gelombang dicapai ({0})
+107	Menang
+108	Selesai pertama
+109	Bintang baru
+110	Bintang baru ({0})
+111	Selesai pertama Bahaya
+112	Selesai pertama {0}
+113	Upgrade +{0}%
+114	LEVEL {0}  ·  GELOMBANG {1}/{2}
+115	LEVEL {0}  ·  GELOMBANG {1}
+116	Kamu punya {0} Flux
+117	BOS DATANG
+118	SERANGAN TERAKHIR
+119	GELOMBANG RAKSASA
+120	GELOMBANG {0}
+121	GELOMBANG RAKSASA SELESAI
+122	+{0} FLUX
+123	KELUAR GAME?
+124	Progresmu tersimpan.
+125	LANJUT MAIN
+126	KELUAR
+127	BUKA PETI
+128	PLANET {0}
+129	SEGERA HADIR
+130	SEGERA
+131	PLANET {0}  ·  DIKUASAI
+132	TANPA ATURAN PLANET
+133	Kalahkan bos {0} untuk membuka
+134	Kalahkan bos planet sebelumnya untuk membuka
+135	TERKUNCI
+136	BUKA PETI  +{0}  +{1} FLUX
+137	BUKA PETI  +{0}
+138	Peti berikutnya di {0} bintang
+139	Semua peti sudah dibuka
+140	<b>Baru: {0}</b>
+141	SELESAI PERTAMA  +{0} FLUX  ·  BOS +{1}
+142	NORMAL
+143	ELIT
+144	BOS
+145	HANGAR
+146	PLANET
+147	Kalahkan bos {0} untuk dapat dadu {1}
+148	Dadu {0} belum ada di tanganmu
+149	Selesaikan LEVEL {0} untuk membuka {1}
+150	{0} terkunci
+151	Flux tidak cukup
+152	KOSONG
+153	DADU {0}  ·  {1}
+154	DADU {0}  ·  SLOT KOSONG
+155	Mulai di dadu pada level 1.
+156	Pilih sisi di bawah. Sisi ini menggantikan sisi Kosong di dadu {0} di awal setiap level.
+157	Kamu punya {0} Flux. Sisi dibeli sekali dan hanya di satu dadu pada satu waktu.
+158	DADU {0}
+159	LV {0}
+160	TERPASANG
+161	PASANG
+162	Musuh +{0}%
+163	HP musuh +{0}%
+164	+{0} HP setelah tiap gelombang
+165	Mulai dengan {0} perisai
+166	Dadu kembali {0}% lebih cepat
+167	+{0} damage benturan
+168	+{0} dadu di tangan
+169	+{0}% rongsokan
+170	+{0} kartu pilihan
+171	{0} kartu sisi Pasokan gratis per putaran
+172	+{0}% kristal
+173	Lemparan Stabil +{0}% jangkauan
+174	Kembali {0}% lebih cepat
+175	+{0}% kekuatan sisi
+176	Jangkauan Stabil +{0} m
+177	Mulai putaran dengan {0} rongsokan
+178	DADU
+179	INTI
+180	KEMBALI
+181	Kalahkan bos {0}
+182	Kristal tidak cukup
+183	{0} untuk membuka tingkat {1}
+184	Tingkat tertinggi tercapai
+185	Butuh {0} dulu
+186	upgrade lain
+187	TINGKAT {0} / {1}
+188	Tingkat berikutnya: {0}
+189	Semua tingkat terbuka
+190	DADU
+191	Tiap dadu punya upgrade sendiri. Pilih dadu di atas.
+192	Upgrade bersifat permanen. Tiap bos membuka tingkat baru.
+193	{0}\nBerikutnya: {1}
+194	MAKS
+195	TINGKAT {0}
+196	HARI {0}
+197	Hari {0}: {1}
+198	Semua tugas selesai: {0}
+199	Peti Harian: {0}
+200	+{0} kristal, +{1} Flux
+201	+{0} kristal
+202	+{0} Flux
+203	AMBIL
+204	SELESAI
+205	PERGI
+206	Selesaikan semua {0} tugas
+207	PETI HARIAN
+208	PETI DIBUKA
+209	{0} dan satu sisi untuk dicoba di level berikutnya
+210	{0} ada di level pertamamu hari ini. Kembali lagi besok.
+211	Coba {0} di level berikutnya!
+212	Kembali lagi besok.
+213	TONTON IKLAN
+214	BUKA
+215	Hari baru dalam {0} j {1} m
+216	Hari baru dalam {0} m
+217	Mainkan {0} level
+218	Menangkan {0} level
+219	Kalahkan {0} musuh
+220	Dapatkan {0} bintang
+221	Menangkan level dengan 3 bintang
+222	Selesaikan {0} gelombang
+223	Beli {0} upgrade Market
+224	Rongsokan tidak cukup
+225	HP inti sudah penuh
+226	Ketuk harga untuk membeli. Harga naik tiap kali membeli.
+227	PENUH
+228	GRATIS
+229	Sisi
+230	+{0}%
+231	Kekuatan dadu
+232	SEKARANG +{0}%
+233	PUTARAN INI
+234	+{0}% damage\nBenturan dan sisi
+235	KEKUATAN
+236	BOS: {0}
+237	MUSUH BARU: {0}
+238	Gelombang 1 dalam {0}
+239	BOS!
+240	GELOMBANG RAKSASA!
+241	Level {0}
+242	{0}  ·  Bos
+243	{0}  ·  Serangan Terakhir
+244	{0}  ·  Gelombang {1}/{2}
+245	BERSIAP
+246	BOS DATANG dalam {0}
+247	SERANGAN TERAKHIR dalam {0}
+248	GELOMBANG RAKSASA dalam {0}
+249	Gelombang berikutnya dalam {0}
+250	CANGKANG
+251	DADU {0} DITELAN
+252	DADU {0} DICURI
+253	{0} dtk
+254	STABIL  ·  SISI INI
+255	LIAR  ·  SISI ACAK
+256	GELINDINGKAN LEWAT SINI
+257	SAMA = NAIK LEVEL
+258	ISI SISI KOSONG
+259	MAIN LEVEL {0}
+260	BARU: BAHAYA
+261	SERET KE SLOT ITEM
+262	MEMBUNUH MEMBERI RONGSOKAN
+263	KESEMPATAN KEDUA
+264	PLANET 1
+265	LUNCURKAN
+266	INTI RUNTUH
+267	Lanjut dari gelombang ini: inti kembali ke 50%, musuh di tembok dibersihkan.
+268	LANJUTKAN
+269	MENYERAH
+270	HARIAN
+271	KALENDER LOGIN
+272	TUGAS HARI INI
+273	URUNGKAN
+274	LEWATI
+275	BATAL
+276	TARIK DARI TENGAH, LEMPAR LEBIH JAUH
+277	SISI PERMANEN
+278	Satu sisi per dadu
+279	SLOT KOSONG
+280	LEPAS
+281	MULAI
+282	PASOKAN
+283	Dicapai
+284	Bunuh
+285	Pukulan terbaik
+286	Waktu
+287	PLANET BERIKUTNYA
+288	ULANGI
+289	UPGRADE PERMANEN
+290	GELOMBANG 1 SELESAI
+291	GELOMBANG 2
+292	Gelombang 1 dalam 3
+293	Sektor 1
+294	Semua 9 gelombang
+295	Inti Retak: inti mulai di 75%
+296	Hanya 2 kartu saat memilih
+297	Elit ×2
+298	HP musuh 30% lebih banyak
+299	Musuh 20% lebih cepat
+300	Pertahanan Terakhir: Serangan Terakhir ×2
+301	Hasil Tipis: Rongsokan -25%
+302	Berlapis Baja: damage benturan -30%
+303	Tanpa buff
+304	Terburu-buru: jeda gelombang 5 dtk
+305	Dadu Berat: dadu kembali 30% lebih lambat
+306	Harga Pasokan +25%
+307	Tangan Gemetar: jangkauan Stabil lebih pendek
+308	Gravitasi rendah: dadu terbang lebih lama dan lebih jauh
+309	Es: dadu meluncur lebih jauh
+310	Jalur angin: dadu terbawa angin
+311	Kawah lava: letusan membakar musuh dan melempar dadu
+312	GRAVITASI RENDAH: LEMPAR LEBIH PELAN
+313	ES: DADU MELUNCUR LEBIH JAUH
+314	ANGIN MENDORONG DADU YANG TERBANG
+315	KAWAH MELEMPAR DADUMU
+316	BOS: LEMPAR KE ATASNYA
+317	BOS: PAKAI SISI AREA
+318	HANCURKAN PERISAINYA
+319	SERANG DIA DULU
+320	TAHAN BEKU
+321	GELINDINGKAN RENDAH
+322	MELEDAK DI BARIKADE
+323	KAWAH TAK MEMBAKARNYA
+324	HANCURKAN DIA DULU
+325	LEMPAR KE DEPANNYA
+326	PECAH SAAT MATI
+327	LEMPAR KE ATASNYA
+328	SERANG DI LUAR ANGIN
+329	Gravitasi Rendah
+330	Prisma
+331	Elit Kristal
+332	Celah Sempit
+333	Ladang Kristal
+334	Bos
+335	Es Tipis
+336	Dinding Es
+337	Elit Beku
+338	Meluncur
+339	Membeku
+340	Badai Salju
+341	Latihan
+342	Serbuan Perampok
+343	Tembok Tank
+344	Buru Elit
+345	Pantulan
+346	Serangan Udara
+347	Pengepungan
+348	Semilir
+349	Angin Silang
+350	Elit Badai
+351	Angin Buritan
+352	Topan
+353	Tanah Panas
+354	Retakan
+355	Elit Lebur
+356	Basal
+357	Kaldera
+358	Gravitasi rendah: dadu terbang lebih lama dan jauh, musuh terpental lebih jauh. Lempar lebih pelan.
+359	Penjaga memberi perisai ke musuh di sekitarnya. Hancurkan mereka dulu.
+360	Prisma kristal memantulkan dadumu dengan keras. Pantulkan lemparanmu ke sana.
+361	Tiap gelombang besar membawa elit dua kali lipat.
+362	Jalur sempit di antara dinding kristal. Pantulkan dadumu di sepanjangnya.
+363	Infanteri Kristal membawa perisai sendiri. Hancurkan perisainya, lalu prajuritnya.
+364	Semuanya sekaligus, di ladang kristal.
+365	Mesin pengepung kristal melayang di atas batu. Jatuhkan dia.
+366	Es membuat dadu meluncur lebih jauh. Lempar lebih pelan di atas es.
+367	Serangga berlapis baja pecah jadi serpihan saat mati. Serang dengan damage area.
+368	Balok es berjajar di tepi. Pantulkan dadumu ke sana.
+369	Jalur es yang sempit. Luncurkan dadumu ke tengah kawanan.
+370	Infanteri Es tak peduli dibekukan.
+371	Semuanya sekaligus, di tanah paling licin.
+372	Mesin pengepung beku menjaga bulan. Jatuhkan dia.
+373	Lempar dadumu ke kawanan. Isi sisi kosong dan gabungkan yang sama.
+374	Perampok bergerak zigzag dengan cepat. Lempar ke depan mereka.
+375	Tank Perisai menahan serangan dari depan. Lempar dadu ke atas mereka.
+376	Balok pantul mempersempit jalur. Pantulkan lemparanmu ke sana.
+377	Kurir Terbang berhenti dan menembak dari jauh. Jatuhkan mereka dulu.
+378	Semua menyerang sekaligus.
+379	Mesin pengepung kawanan sudah datang. Jatuhkan dia.
+380	Jalur angin mendorong dadu di udara. Perhatikan panahnya, atau gelindingkan rendah dengan lemparan Stabil.
+381	Penjelajah Angin meniup dadu yang terbang. Gelindingkan rendah, atau serang dengan sisi area.
+382	Dua jalur angin bertiup berlawanan arah. Belokkan dadumu ke dalam kawanan.
+383	Angin buritan di tengah membawa dadumu jauh. Lempar lebih pelan di sana.
+384	Kurir Badai menunggangi angin. Tangkap mereka di luar jalur angin.
+385	Semuanya sekaligus. Jalur tengah berembus kencang: tunggu sampai tenang.
+386	Mesin pengepung badai menunggangi angin kencang. Jatuhkan dia.
+387	Kawah lava meletus bergantian. Kawah yang meletus membakar musuh dan melempar dadumu.
+388	Anjing cepat yang tahan api. Bunuh sebelum mereka sampai di barikade: mereka meledak.
+389	Deretan kawah membelah arena. Tahan kawanan di atasnya.
+390	Pilar basal berjajar di tepi. Pantulkan dadumu ke sana.
+391	Perampok Lebur berjalan melewati kawah tanpa terluka.
+392	Semuanya sekaligus, di kawah paling panas.
+393	Mesin pengepung lebur bangkit dari kawah. Jatuhkan dia.
+394	HP Inti
+395	Pencari Kristal
+396	Benturan
+397	Kekuatan
+398	Isi Ulang
+399	Stabil
+400	Kartu Keempat
+401	Kartu Sisi Gratis
+402	Pemulung
+403	Start Cepat
+404	Perisai Awal
+405	Perbaikan Gelombang
+406	Bulan Markas
+407	BULAN MARKAS
+408	Bulan Es
+409	Dunia Vulkanik
+410	Batu Kristal
+411	Raksasa Badai
+412	Golem Rongsokan
+413	Rahang Gletser
+414	Kolosus Bara
+415	Titan Prisma
+416	Si Penjudi
+417	Infanteri
+418	Infanteri Elit
+419	Perampok
+420	Tank Perisai
+421	Tank Perisai Elit
+422	Kurir Terbang
+423	Infanteri Es
+424	Punggung Serpih
+425	Serpih
+426	Anjing Magma
+427	Perampok Lebur
+428	Infanteri Kristal
+429	Penjaga Prisma
+430	Penjelajah Angin
+431	Kurir Badai
+432	Perayap Rongsokan
+433	Kosong
+434	Ledakan Plasma
+435	Nova Beku
+436	Petir Berantai
+437	Gelombang Kejut
+438	Bom Fusi
+439	Awan Asam
+440	Perisai
+441	Menara Tembak
+442	Kembar
+443	Pusaran
+444	Muatan Lebih
+445	Rampasan
+446	Gletser
+447	Letusan
+448	Levitasi
+449	Angin Kencang
+450	Berbobot
+451	Genggaman Stabil
+452	Magnet
+453	Gema Beruntung
+454	Percikan Kosong
+455	PRC
+456	GMA
+457	MAG
+458	STB
+459	BRT
+460	Gema
+461	Berat
+462	Lengket
+463	×2
+464	×3
+465	Normal
+466	Bahaya
+467	Punggung Serpih
+468	Anjing Magma
+469	Perampok Lebur
+470	Penjaga Prisma
+471	Penjelajah Angin
+472	Kurir Badai
+473	KOMANDO
+474	BERES!
+475	LANJUT
+476	BERTAHAN!
+477	Inti
+478	Dadu
+479	Pos terakhir kita. Kawanan sudah di gerbang.
+480	Jantung markas kita. Jika Inti jatuh, markas jatuh.
+481	Satu-satunya senjata kita. Lempar, hancurkan kawanan, perkuat sisinya.
+482	INTI
+483	DADUMU
+484	Kawanan sampai di {0}. Pertahankan garis!
+485	MISI {0}/{1}
+486	MISI
+487	Tarik pendek: lemparan STABIL
+488	Tarik panjang: lemparan LIAR
+489	Tarik dari tengah, lempar jauh
+490	Pasang sisi baru di dadumu
+491	Tumpuk sisi yang sama untuk naik level
+492	Gelindingkan dadu lewat zona kekuatan
+493	Hancurkan satu Tank Perisai
+494	Misi selesai. Sekarang lindungi Inti!
+495	INTI: JAGA TETAP HIDUP
+496	DADU KEMBALI: LEMPAR LAGI
+497	DI BARIKADE, MEREKA MENYERANG INTI
+498	×2: KEKUATAN GANDA LEMPARAN INI
+499	×3: KEKUATAN TIGA KALI LEMPARAN INI
+500	LENGKET: DADU BERHENTI DI TEMPAT JATUH
+501	GEMA: SISI AKTIF DUA KALI
+502	BERAT: PUKUL LEBIH KERAS, DORONG LEBIH JAUH
+503	MEMBUNUH MEMBERI RONGSOKAN: BELANJAKAN DI SINI
+504	BAHAYA: LEVEL SAMA, LEBIH SULIT
+505	UPGRADE: NAIKKAN LEVEL SISI MANA SAJA
+506	PERBAIKAN: MEMULIHKAN INTI
+507	II, III: SISI LEBIH KUAT
+508	LEWATI: TANPA KARTU KALI INI
+509	KRISTAL MEMBELI KEKUATAN PERMANEN
+510	FLUX MEMBELI SISI PERMANEN
+511	DATANG TIAP HARI, DAPAT HADIAH
+512	KUMPULKAN BINTANG, BUKA PETI
+513	PILIH PLANET, PECAHKAN REKORMU
+514	KRISTAL: UPGRADE PERMANEN DI MARKET
+515	FLUX: SISI PERMANEN DI HANGAR, LANJUTKAN
+516	FLUX: LANJUTKAN · SISI PERMANEN DI HANGAR SETELAH BOS PERTAMA
+517	RONGSOKAN: DIDAPAT DARI MEMBUNUH, DIPAKAI DI PUTARAN INI
+518	KOMANDO · {0}
+519	KOMANDO · Kerja bagus. Markas masih berdiri.
+520	Hentikan mereka sebelum barikade. Jadi lebih kuat di Market.
+521	{0} menembus garis: lempar ke atasnya dan terus serang.
+522	{0} cepat: lempar ke depannya.
+523	{0} menahan dari depan: lempar ke atasnya.
+524	{0} menembak dari jauh: serang dia dulu.
+525	{0} meledak di barikade: hentikan lebih awal.
+526	{0} pecah saat mati: habisi pecahannya.
+527	{0} melindungi yang lain: hancurkan dia dulu.
+528	{0} punya perisai kristal: hancurkan dulu.
+529	{0} berjalan di angin: gelindingkan rendah ke arahnya.
+530	{0} tahan beku: pakai sisi damage.
+531	{0} memukul keras: jatuhkan dia dulu.
+532	{0} sampai di barikade: serang kerumunan lebih awal.
+533	Kosong: isi dengan kartu.
+534	Memperkuat lemparan berikutnya.
+535	Ledakan besar setelah sumbu pendek.
+536	Menyambar dari musuh ke musuh.
+537	Membuka kawah yang meledakkan area.
+538	Meledakkan musuh di tempat jatuh.
+539	Membekukan musuh di tempat.
+540	Jalur angin yang mendorong musuh mundur.
+541	Area es yang memperlambat musuh.
+542	Membiayai Pasokanmu.
+543	Mengangkat musuh, lalu membantingnya.
+544	Awan yang melukai seiring waktu.
+545	Melindungi Inti selama beberapa detik.
+546	Mengulur waktu: mendorong musuh mundur.
+547	Tetap di tempat dan menembak musuh di dekatnya.
+548	Dua lemparan dalam satu.
+549	Mengumpulkan musuh untuk pukulan berikutnya.
+550	CARA BERMAIN
+551	LEMPAR
+552	Tarik ke belakang dari mana saja di layar bawah, lalu lepas. Makin panjang tarikan, makin jauh dadu terbang.
+553	STABIL ATAU LIAR
+554	Tarik pendek: STABIL, sisi atas yang muncul. Tarik panjang: LIAR, terbang lebih jauh tapi sisinya acak.
+555	SISI DAN DRAFT
+556	Setelah tiap gelombang, pilih kartu dan pasang di sisi kosong dadu. Sisi itu aktif saat mendarat di atas.
+557	GABUNG
+558	Taruh sisi di atas sisi yang sama untuk naik level. II dan III lebih kuat.
+559	ZONA KEKUATAN
+560	Gelindingkan dadu lewat zona kekuatan di arena: ×2 dan ×3 kekuatan, Lengket berhenti, Gema mengulang, Berat memukul lebih keras.
+561	Musuh yang sampai di barikade menyerang Inti. Jika Inti jatuh, putaran berakhir. Serang mereka sebelum tiba.
+562	KRISTAL, FLUX, RONGSOKAN
+563	Kristal: upgrade permanen di Market. Flux: sisi permanen di Hangar. Rongsokan: Pasokan selama putaran.
+564	Tiap planet punya aturan: es, kawah lava, gravitasi rendah, angin. Bintang membuka peti; kalahkan bos untuk membuka Bahaya.
+565	TANPA AKHIR
+566	Tanpa Akhir
+567	Gelombang tak pernah berhenti. Berapa lama kamu bisa bertahan?
+568	Gelombang tak pernah berhenti. Tanpa hadiah, hanya rekor: seberapa jauh kamu bisa?
+569	TERBAIK: GELOMBANG {0}
+570	{0} BUNUH
+571	Pukulan terbaik {0}  ·  Terlama {1}
+572	Belum ada rekor
+573	Capai {0} di kampanye
+574	MAIN
+575	Tanpa Akhir  ·  Gelombang {0}
+576	Terbaik {0}
+577	REKOR BARU!
+578	REKOR BARU: GELOMBANG {0}
+579	REKOR BARU: {0} BUNUH
+580	REKOR BARU: PUKULAN TERBAIK {0}
+581	REKOR BARU: WAKTU {0}
+582	Gelombang {0}
+583	Keluar akan mengakhiri putaran; rekormu tetap tersimpan.
+584	MENGERTI
+585	Sisi permanen
+586	Sisi yang kamu beli di sini ada di dadumu di awal setiap level, menggantikan sisi kosong.
+587	Flux itu langka
+588	Flux didapat dari bos, peti bintang, Harian dan iklan di Market. Satu sisi seharga 120; Lanjutkan juga memakai Flux. Pilih sisi yang akan kamu pakai di banyak level.
+589	Ganti kapan saja
+590	Sisi dibeli sekali. Hanya di satu dadu pada satu waktu; pindahkan atau lepas kapan saja, gratis.
+591	Beli sisi di Hangar dengan Flux: sisi itu ada di dadu di setiap level. Flux itu langka; pindahkan atau lepas sisi kapan saja, gratis.
+592	Tahun lahirmu
+594	Masukkan tahun yang valid.
+595	Pemberitahuan privasi
+596	Pengendali data: Yemre Games\n\nGame ini menggunakan layanan Google AdMob untuk menampilkan iklan. Untuk tujuan ini, ID iklan perangkat Anda, perkiraan lokasi Anda yang diperoleh dari alamat IP, dan informasi tentang interaksi Anda dengan iklan dikumpulkan secara otomatis oleh Google dan diproses di server di luar negara Anda untuk menampilkan dan mengukur iklan serta mencegah penyalahgunaan. Progres game Anda hanya disimpan di perangkat Anda.\n\nIklan yang dipersonalisasi hanya ditampilkan jika Anda telah memberikan persetujuan eksplisit; iklan yang dipersonalisasi tidak ditampilkan kepada pengguna berusia di bawah 18 tahun. Jika Anda tidak memberikan persetujuan eksplisit, iklan tetap ditampilkan di game; namun iklan tersebut dipilih berdasarkan konten game dan perkiraan lokasi Anda, bukan minat Anda, dan ID iklan Anda hanya diproses untuk membatasi seberapa sering iklan ditampilkan, pelaporan agregat, dan pencegahan penyalahgunaan.\n\nJika Anda memberikan persetujuan eksplisit, informasi tentang cara Anda bermain dan laporan crash dikumpulkan, bersama pengenal aplikasi dan perangkat, melalui layanan Google Firebase (Google Analytics for Firebase dan Firebase Crashlytics) untuk meningkatkan game dan memperbaiki kesalahan, dan diproses di server di luar negara Anda. Data ini tidak dikumpulkan dari pengguna di bawah 18 tahun atau dari pengguna yang tidak memberikan persetujuan eksplisit. Saat game dimulai, game mengunduh file berisi pengaturan game (seperti nilai tingkat kesulitan) dari situs web kami; selain informasi koneksi teknis yang diperlukan untuk setiap permintaan internet (seperti alamat IP Anda), tidak ada pengenal yang dikirim dengan permintaan ini.\n\nPemrosesan data pribadi untuk iklan yang dipersonalisasi dan untuk data peningkatan game didasarkan pada persetujuan eksplisit Anda. Pemrosesan data pribadi untuk iklan yang tidak dipersonalisasi didasarkan pada kepentingan sah kami untuk mempertahankan game, yang ditawarkan secara gratis, melalui pendapatan iklan, sesuai Pasal 5(2)(f) Undang-Undang Perlindungan Data Pribadi Turki No. 6698 ("Undang-Undang").\n\nAnda dapat menggunakan hak Anda berdasarkan hukum perlindungan data yang berlaku, termasuk Pasal 11 Undang-Undang, dengan menulis ke alamat email di atas. Rincian lebih lanjut tersedia di Kebijakan Privasi.
+597	SAYA SUDAH MEMBACA
+598	Iklan yang dipersonalisasi
+600	SAYA SETUJU
+601	SAYA TIDAK SETUJU
+602	MOHON TUNGGU…
+603	PREFERENSI IKLAN
+604	Data peningkatan game
+606	PERLU INTERNET
+607	MEMUAT IKLAN…
+608	IKLAN BELUM ADA, COBA LAGI NANTI
+609	×2 KRISTAL  +{0}
+610	Iklan ×2
+611	KARTU BARU
+612	TONTON
+613	Gratis dengan iklan  ·  sisa {0}/{1} hari ini
+614	HADIAH HARIAN TERBUKA
+615	LISENSI
+616	SISI
+617	GAYA
+618	TARGET
+619	SKIN DADU
+620	Untuk dadu terpilih
+621	JEJAK LEMPARAN
+622	Semua dadu
+623	GARIS BIDIK
+624	PENGUASAAN SISI
+625	Pakai sisi di putaran, lalu kuasai dengan kristal. Hanya tampilan.
+626	DEFAULT
+627	DIKUASAI
+628	{0} sudah dikuasai penuh
+629	Pakai {0} {1} kali lagi di putaran
+630	Kuasai {0} (bos Bahaya III)
+631	Selesaikan {0} Tantangan Harian
+632	Hadiah pencapaian
+633	Kamu punya {0} Flux dan {1} kristal. Gaya hanya mengubah tampilan.
+634	Bara
+635	Beku
+636	Racun
+637	Hampa
+638	Emas
+639	Obsidian
+640	Batu Bulan
+641	Magma
+642	Prisma
+643	Penantang
+644	Juara
+645	Percikan
+646	Ion
+647	Plasma
+648	Hantu
+649	Komet
+650	Sian
+651	Limau
+652	Mawar
+653	TANTANGAN HARIAN
+654	MAIN LAGI
+655	Selesai hari ini.
+656	Beruntun {0} · Terbaik {1}
+657	Kalahkan bos {0} untuk membuka
+658	SELESAI!
+659	GAGAL
+660	BERUNTUN: {0} HARI
+661	TANTANGAN SELESAI: {0}
+662	SUDAH SELESAI HARI INI
+663	PENCAPAIAN: {0}
+664	GAYA BARU: {0}
+665	Tantangan baru besok.
+666	Coba lagi. Tantangan hari ini dihitung setelah kamu menang.
+667	Hadiah: {0}
+668	{0} dari {1} pencapaian
+669	Kemenangan Pertama
+670	Menangkan satu level
+671	Penghancur Bulan
+672	Kalahkan bos Bulan Markas
+673	Penakluk
+674	Kalahkan kelima bos planet
+675	Pengumpul Bintang
+676	Dapatkan 60 bintang
+677	Master Bintang
+678	Dapatkan semua 120 bintang
+679	Menuju Bahaya
+680	Selesaikan satu level Bahaya
+681	Master Planet
+682	Kuasai satu planet (bos Bahaya III)
+683	Grand Master
+684	Kuasai kelima planet
+685	Pembasmi
+686	Kalahkan 1.000 musuh
+687	Pemusnah
+688	Kalahkan 10.000 musuh
+689	Ketahanan
+690	Capai gelombang 20 di Tanpa Akhir
+691	Tak Terpatahkan
+692	Capai gelombang 40 di Tanpa Akhir
+693	Mahir
+694	Kuasai satu sisi
+695	Virtuoso
+696	Kuasai penuh satu sisi
+697	Petarung Harian
+698	Selesaikan 7 Tantangan Harian
+699	Beruntun
+700	Selesaikan Tantangan Harian 7 hari berturut-turut
+701	Kolektor
+702	Miliki 5 gaya
+703	Gudang Senjata
+704	Miliki 8 sisi permanen
+705	skin dadu
+706	jejak lemparan
+707	garis bidik
+708	NOTIFIKASI
+709	Mau kami kabari saat hadiah harianmu siap?
+710	Paling banyak sekali sehari, tidak pernah di hari kamu bermain.
+711	YA
+712	NANTI SAJA
+713	Hadiah harian
+714	Hadiah harian dan target berikutnya, paling banyak sekali sehari.
+715	Hadiah harian sudah siap
+716	Hadiah kalender, Peti Harian, dan Tantangan Harian menunggumu.
+717	Hadiah kalender dan Peti Harian menunggumu.
+718	Ada upgrade baru
+719	Kristalmu cukup untuk upgrade. Perkuat dadumu!
+720	Dadumu sudah siap
+721	Kembali ke pengepungan?
+722	Level {0} menunggumu.
+723	Bosnya masih berdiri: {0}
+724	Level Bahaya dan rekor Tanpa Akhir menunggumu.
+725	Menangkan level Bahaya
+726	Kalahkan satu bos
+727	Aktifkan sisi {0} kali
+728	Menang dengan sisi permanen
+729	Dapatkan {0} kristal
+730	Tugas baru: {0}
+731	Peti mingguan
+732	Peti mingguan: {0}
+733	Peti minggu lalu: +{0} kristal, +{1} Flux
+734	Peti minggu lalu: +{0} kristal
+735	Peti minggu lalu: +{0} Flux
+736	{0}  LV {1}
+737	Level sisi bersifat permanen. Tiap bos menaikkan batas level.
+738	{0} untuk menaikkan batas level
+739	Batas level tertinggi tercapai
+740	{0} sudah ada di sisi ini
+741	Mulai di dadu pada level {0} (Market).
+742	ULANGI DENGAN BANTUAN  -{0}%
+743	BANTUAN AKTIF: HP MUSUH -{0}%
+744	LEVEL SISI
+745	Upgrade sisimu di Market dengan kristal, dari level 1 sampai 5. Tiap bos yang kamu kalahkan menaikkan batas level.
+746	Lempar dadumu ke kawanan. Isi sisi kosong dengan yang baru.
+747	Tanpa aturan planet
+748	ULANGI LEVEL {0}
+749	VERSI BARU
+750	Versi baru Dice Bastion sudah siap.
+751	PERBARUI
+752	NANTI
+753	PEMBARUAN SIAP
+754	Mulai ulang game untuk menyelesaikan pembaruan.
+755	PERLU PEMBARUAN
+756	Versi ini tidak didukung lagi. Perbarui untuk terus bermain.
+757	TARIK PENDEK: STABIL  ·  SISI INI
+758	TARIK PANJANG: LIAR  ·  SISI ACAK
+759	Selamat datang!
+760	Tahun lahir
+761	Dice Bastion diterbitkan oleh Yemre Games. Game ini gratis dan didukung iklan; Google, yang menampilkan iklan, menggunakan beberapa informasi perangkat untuk itu.
+762	Pemberitahuan privasi ›
+763	Detail ›
+764	Dua pertanyaan singkat
+765	Satu pertanyaan singkat
+766	Mau iklan dipilih sesuai minatmu? Jika tidak, jumlah iklannya tetap sama, hanya tidak dipilih untukmu. (Google memakai ID iklanmu untuk ini; data diproses di luar negaramu.)
+767	Mau bantu kami meningkatkan game dengan mengirim statistik bermain dan laporan crash ke Google? (Data diproses di luar negaramu.)
+768	Kamu bisa mengubahnya kapan saja di Pengaturan > Preferensi Iklan.
+769	TIDAK
+770	×2 KEKUATAN
+771	×3 KEKUATAN
+772	LENGKET: BERHENTI DI TEMPAT JATUH
+773	GEMA: SISI DUA KALI
+774	BERAT: PUKUL LEBIH KERAS
+775	EFEK LAYAR
+776	DADU MENGHANTAM SEMUA DI JALURNYA
+777	SISI ATAS MELEPAS KEKUATANNYA
+778	Tarik pendek: dadu jatuh dekat dan cepat kembali.
+779	Tarik pendek menjaga sisi atas. Tarik panjang memberi sisi acak.
+780	Dadu melukai setiap musuh yang ditabraknya di jalurnya.
+781	Tingkatkan sisi dadumu di tab SISI di Market agar pukulannya lebih kuat.
+782	Gelindingkan dadu lewat zona ×2 dan ×3 agar lemparan itu lebih kuat.
+783	Kalah? Beli peningkatan permanen dengan kristal di Market.
+784	LATIHAN {0}/{1}
+785	Sentuh di atas dadu, tarik ke bawah, lalu lepas. Tarik panjang melempar jauh.
+786	Tarik panjang: dadu terbang jauh dan sisinya acak.
+787	Robot sudah dekat Inti! Tarik pendek melempar dadu dekat dan sisi atasnya tetap.
+788	Tarik pendek: sisi atas tetap sama.
+789	Giliranmu! Hentikan robotnya.
+790	Latihan selesai!
+791	Tahan jarimu, tarik ke bawah, lalu lepas.
+792	Tarik lebih jauh ke bawah untuk lemparan panjang.
+793	Terlalu jauh! Tarik ke bawah sedikit saja.
+794	Bidik robotnya: tarik lurus ke bawah.
+795	Lempar ke dekat robot dengan tarik pendek.
+796	Kontak Pertama
+797	Tarik jauh ke bawah, lalu lepas.
+798	Tarik pendek: sisi atas tetap.
+799	Ikon di cincin adalah sisi yang kamu dapat.
+800	Tiga pertanyaan singkat
+801	Bolehkah kami memberi tahu Meta (Facebook, Instagram) bahwa kamu memasang dan membuka game ini, agar kami bisa mengukur iklan kami di sana? (Meta memakai ID iklanmu; data diproses di luar negaramu.)
+802	Meta: Jika Anda berusia 18 tahun atau lebih, berada di luar EEA, Inggris, dan Swiss, serta memberikan persetujuan eksplisit, Meta SDK mengirimkan informasi bahwa Anda telah memasang dan membuka game ini, bersama ID iklan dan informasi perangkat Anda, kepada Meta Platforms untuk mengukur dan meningkatkan iklan kami di Facebook dan Instagram; data ini diproses di server di luar negara Anda. Dasar hukumnya adalah persetujuan eksplisit Anda. Tanpa persetujuan Anda, Meta SDK tidak dijalankan dan tidak ada data yang dikirim ke Meta. Anda dapat menarik persetujuan kapan saja di Pengaturan > Preferensi Iklan.
+803	Pilihanmu
+804	Jika kamu mengizinkan:
+805	Iklan dipilih sesuai minatmu (Google)
+806	Statistik permainan dan laporan error dikirim untuk meningkatkan game (Google)
+807	Info bahwa kamu memasang dan membuka game dibagikan untuk mengukur iklan kami (Meta: Facebook, Instagram)
+808	ID iklan dan pengenal perangkatmu digunakan; data diproses di luar negaramu. Jika kamu menolak, jumlah iklan tetap sama dan seluruh game tetap terbuka.
+809	TERIMA SEMUA
+810	TOLAK SEMUA
+811	Pilih satu per satu ›
+812	Berbagi data dengan Meta berhenti sepenuhnya saat kamu membuka game lagi.
+813	Kalahkan bos {0}
+814	Rekor Tanpa Batasmu menunggu.
+815	Setiap planet punya aturan: es, lubang lava, gravitasi rendah, angin. Bintang membuka peti; kalahkan bos untuk ke planet berikutnya.
+816	Sulit
+817	Sangat sulit
+818	Ekstrem
+819	Bekukan {0} dtk, {1} m, lalu perlambat\n{2} kerusakan
+820	Mengisi Overdrive {0}%\nOverdrive: keenam sisi menyerang
+821	OD
+822	SIAP
+823	KOMBO ×{0}
+824	MEGA KOMBO ×{0}
+825	ULTRA ×{0}
+826	KEMBAR!
+827	TRIPEL!
+828	Sisi yang sama di dua dadu
+829	Overdrive siap
+830	OVERDRIVE SIAP
+831	Dadumu berikutnya memanggil serangan orbit
+832	SERANGAN ORBIT
+833	OVERDRIVE SIAP! Lempar: kapal induk menyerang.
+834	Kalahkan robot untuk mengisi bar lagi.
+835	KOMANDAN
+836	Robot mendarat di bulan kita! Hentikan sebelum mencapai Inti.
+837	Lemparan bagus! Dari dekat, kamu memilih sisinya.
+838	Kapal induk di orbit. Saat bar penuh, panggil dia!
+839	Mereka datang. Pertahankan garis, Kadet!
+840	Kerja bagus, Kadet. Inti kini kau yang jaga.
+841	OVERDRIVE
+842	Kalahkan robot untuk mengisi bar di kiri. Saat penuh, dadumu berikutnya memanggil serangan orbit: keenam sisi menghantam dari langit.
+843	KEMBAR DAN KOMBO
+844	Dua dadu menunjukkan sisi yang sama: KEMBAR, sisi itu menyerang dua kali. Banyak robot sekaligus: KOMBO, dan bar terisi lebih cepat.
+845	Selesaikan level {0}
+846	Aurora
+847	Bara
+848	Kuarsa
+849	Guntur
+850	Tarik sedikit ke bawah, lalu lepas.
+851	Lagi! Sisi yang lain.
+852	Lagi, yang jauh!
+853	Di kejauhan, dadu berguling. Sisi apa pun bisa muncul!
+854	Lemparan bagus!
+855	DIBELI!
+856	ULANGI TUTORIAL
+857	PENGUASAAN
+858	Kamu punya {0} kristal. Penguasaan hanya mengubah tampilan.
+859	BOS: SISA NYAWA {0}%
+860	GELOMBANG TERAKHIR · SISA {0} ROBOT
+861	BERIKUTNYA · LEVEL {0}
+862	SISA LEVEL: {0}
+863	DADU TAMBAHAN
+864	PLANET BARU: {0}
+865	Besok: {0}
+866	BERIKUTNYA: {0}
+867	Hadiah berikutnya: {0}
+868	SUARA & NUANSA
+869	GAME
+870	PRIVASI
+871	SLOT HANGAR LV {0}
+872	SLOT HANGAR LV {0} TERBUKA
+873	+{0} KRISTAL
+874	SLOT LV {0}/{1}
+875	BERIKUTNYA: SISI +{0} LEVEL
+876	SISI +{0} LEVEL
+877	Selesaikan LEVEL {0} untuk membuka slot level {1}
+878	Mulai di dadu pada level {0} (Market {1} + slot {2}).
+879	KETUK UNTUK MEMBUKA
+880	AMBIL
+881	PETI BINTANG
+882	PETI PERTAMA
+883	PETI MINGGUAN
+884	TERBUKA!
+885	COBA HARI INI
+886	UPGRADE SISI
+887	KRISTAL + UPGRADE SISI
+888	Tingkatkan sisi dadumu di tab LEVEL SISI di Market agar pukulannya lebih kuat.
+889	Beli sisi di Hangar dengan Flux: sisi itu ada di dadu di setiap level. Tingkatkan slot dengan Flux agar sisi mulai di level lebih tinggi. Pindahkan atau lepas kapan saja, gratis.
+890	Upgrade sisimu di Market dengan kristal, dari level 1 sampai 5. Peti bintang juga memberi level gratis. Tiap bos yang kamu kalahkan menaikkan batas level.

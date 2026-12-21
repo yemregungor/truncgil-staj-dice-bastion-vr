@@ -1,0 +1,120 @@
+{
+ "out": "/home/claude/videoA/vA_lastthrow_en.mp4",
+ "work": "/home/claude/videoA/work_en",
+ "segments": [
+  {
+   "src": "/home/claude/videoA/vA_lastthrow_06.mp4",
+   "a": 0.0,
+   "b": 3.7,
+   "slow": [
+    1.75,
+    2.85,
+    0.5
+   ],
+   "flash": [
+    1.9
+   ],
+   "zoom": [
+    1.9,
+    1.2,
+    [
+     560,
+     1060
+    ]
+   ],
+   "events": "/home/claude/videoA/vA_06_events.json",
+   "captions": [
+    {
+     "text": "WAIT FOR THE",
+     "style": "white",
+     "size": 84,
+     "y": 400,
+     "t0": -0.15,
+     "t1": 1.95
+    },
+    {
+     "text": "LAST THROW…",
+     "style": "big",
+     "size": 112,
+     "y": 505,
+     "t0": -0.15,
+     "t1": 1.95
+    },
+    {
+     "text": "SAVED.",
+     "style": "big",
+     "size": 150,
+     "y": 470,
+     "t0": 2.08
+    }
+   ],
+   "vignette": [
+    0.0,
+    2.0,
+    0.5
+   ]
+  },
+  {
+   "src": "/home/claude/videoA/vA_lastthrow_06.mp4",
+   "a": 3.7,
+   "b": 7.0,
+   "card": {
+    "t0": 0.25,
+    "lines": [
+     [
+      "DICE BASTION",
+      "/home/claude/video/ChakraPetch-Bold.ttf",
+      116,
+      [
+       255,
+       255,
+       255,
+       255
+      ],
+      22
+     ],
+     [
+      "Dice roguelite tower defense",
+      "/home/claude/video/ChakraPetch-SemiBold.ttf",
+      48,
+      [
+       220,
+       225,
+       240,
+       255
+      ],
+      30
+     ]
+    ],
+    "button": "PLAY FREE",
+    "button_y": 1100
+   },
+   "captions": [
+    {
+     "text": "SAVED.",
+     "style": "big",
+     "size": 150,
+     "y": 470,
+     "t0": 0.0,
+     "t1": 0.3
+    },
+    {
+     "text": "Search \"Dice Bastion\" on Google Play",
+     "style": "white",
+     "size": 46,
+     "y": 1290,
+     "t0": 0.6
+    }
+   ]
+  }
+ ],
+ "transitions": [
+  {
+   "type": "fade",
+   "dur": 0.1
+  }
+ ],
+ "reuse": [
+  1
+ ]
+}

@@ -1,0 +1,19 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <!-- Duraklatma menüsü (12, 3b; 33: SETTINGS). Stiller: Menu.uss -->
+    <ui:VisualElement name="pause" class="screen menu">
+        <ui:VisualElement name="pause-safe" class="safe menu__center">
+            <ui:VisualElement class="menu__panel">
+                <ui:Label class="menu__title" text="PAUSED" />
+                <ui:Label name="pause-arena" class="menu__subtitle" text="Home Moon" />
+                <ui:VisualElement class="menu__buttons">
+                    <ui:Button name="pause-resume" class="button button--primary menu__button" text="RESUME" />
+                    <ui:Button name="pause-restart" class="button menu__button" text="RESTART" />
+                    <ui:Button name="pause-settings" class="button menu__button" text="SETTINGS" />
+                    <!-- 50 (K7): Nasıl oynanır -->
+                    <ui:Button name="pause-howto" class="button menu__button" text="HOW TO PLAY" />
+                    <ui:Button name="pause-arenas" class="button menu__button" text="PLANETS" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

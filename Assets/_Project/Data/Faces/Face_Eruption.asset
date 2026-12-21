@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9459862f45c66554f8846cb49e33a852, type: 3}
+  m_Name: Face_Eruption
+  m_EditorClassIdentifier: DiceSiege.Runtime::DiceSiege.Data.Faces.EruptionFace
+  id: eruption
+  displayName: Eruption
+  blurb: Opens a vent that blasts the area.
+  color: {r: 0.95, g: 0.45, b: 0.08, a: 1}
+  faceMaterial: {fileID: 2100000, guid: 11ae1693549999945bc1aaf35e372028, type: 2}
+  icon: {fileID: 2800000, guid: 9766380c3774d124a85df82c69215000, type: 3}
+  cue: {fileID: 11400000, guid: d5a0726971d2d2b49b1e08c7dfad6986, type: 2}
+  sky: 0
+  basePower: 25
+  levelMultipliers:
+  - 0.75
+  - 1
+  - 1.3
+  - 1.65
+  - 2
+  draftWeight: 1
+  radius: 1.8
+  delay: 0.8
+  eruptTime: 1.2
+  burnPerSecond: 20
+  pushDistance: 1.5
+  backBias: 0.4
+  pushDuration: 0.35
+  pushHop: 0.4
+  hitsFlying: 1
+  ventMaterial: {fileID: 2100000, guid: 987603011e018c64cb746748d5ac8def, type: 2}
+  eruptCue: {fileID: 11400000, guid: 2d959f7cac04a1f40be4114934b89bb2, type: 2}
+  rainCue: {fileID: 11400000, guid: 25bf5101f8ceb3b42a0534b2fbef3e8b, type: 2}
