@@ -96,6 +96,9 @@ keystore.properties
 local.properties
 .env
 .env.*
+# Meta XR SDK: generated per machine, holds an access token and the local IP address
+/Assets/Resources/DevAgentSettings.asset
+/Assets/Resources/DevAgentSettings.asset.meta
 
 # OS files
 .DS_Store
