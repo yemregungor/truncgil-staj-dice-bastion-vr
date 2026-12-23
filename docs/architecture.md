@@ -38,7 +38,8 @@ Rules:
 - Dependencies point only toward `Domain`. Assembly definitions enforce this at compile time.
 - MonoBehaviours stay thin: they read Unity state, call a rule and show the result.
 - One script has one reason to change. New scripts stay under 300 lines.
-- `DiceSiege.Runtime` may use `Domain` and `Application`. It must not reference VR code.
+- `DiceSiege.Runtime` may use `Domain` and `Application`. It must not reference VR code; `Presentation` may reference `DiceSiege.Runtime`, never the other way round.
+- A thin composition root in the `Boot` scene creates the `Infrastructure` implementations and passes them to the `Application` interfaces. It is the only place that knows every layer.
 
 ### Folders and assemblies
 
@@ -50,6 +51,7 @@ Assets/_Project/
     Application/                DiceBastion.Application
     Presentation/               DiceBastion.Presentation
     Infrastructure/             DiceBastion.Infrastructure
+    Bootstrap/                  DiceBastion.Bootstrap (composition root)
     Tests/                      DiceBastion.Domain.Tests (EditMode)
 ```
 
@@ -83,6 +85,10 @@ Scaling the rig has a side effect. Gravity in the project is 29.43 units/s². Se
 
 The scale is one setting on the rig. These three values are compared in the first VR scene, and the final value is recorded here.
 
+The same test also checks what else changes with the rig scale: near clip plane, shadow bias, and the width and reach of the controller ray.
+
+If the dice still feel too slow at the chosen scale, the fallback is a gravity multiplier for the dice only. Launch speed then has to grow with the square root of that multiplier to keep the same throw distance, and impact damage has to be checked again.
+
 ### D3. Controller throws use the existing power value
 
 **Decision:** The controller's direction and speed at release are converted to the direction and 0–1 power that `DieThrower` already uses.
@@ -115,10 +121,12 @@ The UI is built with UI Toolkit (42 scripts). Unity 6.2 and later can render UI 
 | `ControllerThrowInput` | Presentation | New: grab, release velocity, aim |
 | `DiceHand` | Existing code, later Application | Slots, dice count, return timing |
 | `DiceStatus` | Existing code, later Domain | Frozen, swallowed, stolen, held on table |
-| `DieReturnFlight` | Presentation | Return arc, trail, squash |
+| `DieReturnFlight` | Existing code | Return arc, trail, squash |
 | `DiceLoadout` | Existing code, later Domain | Start faces, permanent and taster faces |
 
 `DieThrower` remains as a thin coordinator, so the 40 or so scripts that use it do not all change at once.
+
+The dependency goes one way: `ControllerThrowInput` sends a `ThrowRequest` to `DieThrower`. `DieReturnFlight` stays in `DiceSiege.Runtime` because `DieThrower` starts it directly; placing it in `Presentation` would create an assembly cycle.
 
 ## Order of the next splits
 
@@ -146,3 +154,4 @@ Every split keeps the behaviour unchanged and has its own `refactor/…` pull re
 - Final rig scale (D2), after the first VR scene
 - World-space UI approach (D4), week 3
 - New package name and product identity, before the first store build
+- Meta App ID and entitlement check for the Alpha channel, before week 6

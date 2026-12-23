@@ -121,6 +121,7 @@ One task is one issue, one branch and one pull request. At most two pull request
 | No headset on the developer side | Simulator every day; a build for the mentor whenever the feel of the game changes |
 | Dice look slow at tabletop scale (see D2 in the architecture) | Compare several scales in the first VR scene before other work depends on one |
 | 42 scripts use UI Toolkit | One screen as a prototype before moving the rest |
+| The prototype shows that the screens must be rebuilt in uGUI (D4) | Week 4 is limited to the screens needed to play: HUD, draft, main menu, level select and result. The other screens move after the MVP |
 | Refactoring breaks a published game's behaviour | Small pull requests, behaviour unchanged, play test after each split |
 | 72 FPS on Quest 3 | Measure from the first device build, not only in week 5 |
 
