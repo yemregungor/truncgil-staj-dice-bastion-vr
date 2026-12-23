@@ -6,7 +6,7 @@
             <ui:VisualElement name="settings-main" class="menu__panel settings__panel">
                 <ui:Label class="menu__title settings__title" text="SETTINGS" />
                 <!-- 75 (4.5): üç başlık: SES VE HİS · OYUN · GİZLİLİK (geliştirici: "benzer ayarları bir kategori içinde toplayabiliriz").
-                     Adlar kod için aynı kaldı (SettingsScreen); titreşim hücresi iOS'ta gizlenir, bildirim satırı anahtar kapalıysa -->
+                     Adlar kod için aynı kaldı (SettingsScreen); titreşim hücresi iOS'ta gizlenir -->
                 <ui:Label class="settings__section" text="SOUND AND FEEL" />
                 <ui:VisualElement class="settings__head">
                     <ui:Label class="settings__label" text="MUSIC" />
@@ -34,10 +34,6 @@
                     <!-- 71 (1.2): yedi dil: tek düğme (o anki dilin adı), dokununca dil listesi sayfası -->
                     <ui:Button name="settings-lang" class="button settings__lang-pick settings__lang-pick--row no-loc" text="" />
                 </ui:VisualElement>
-                <ui:VisualElement name="settings-notify-cell" class="settings__row settings__row--tight">
-                    <ui:Label class="settings__label settings__label--row" text="NOTIFICATIONS" />
-                    <ui:Button name="settings-notify" class="button settings__toggle" text="" />
-                </ui:VisualElement>
                 <ui:VisualElement class="settings__pair settings__pair--buttons">
                     <!-- 50 (K7): Nasıl oynanır -->
                     <ui:Button name="settings-howto" class="button settings__tips settings__half" text="HOW TO PLAY" />
@@ -48,8 +44,6 @@
                 <ui:VisualElement class="settings__pair settings__pair--buttons">
                     <!-- 44: Play şartı (42): uygulamanın içinde gizlilik politikası bağlantısı; sayfayı tarayıcıda açar (SettingsScreen.PrivacyUrl) -->
                     <ui:Button name="settings-privacy" class="button settings__tips settings__half" text="PRIVACY POLICY" />
-                    <!-- 46 (Adım 4): reklam tercihleri (AB'de Google'ın formu, 18+ başka yerde rıza ekranı, 18 altında aydınlatma; PrivacyScreen) -->
-                    <ui:Button name="settings-ads" class="button settings__tips settings__half" text="AD PREFERENCES" />
                 </ui:VisualElement>
                 <ui:Button name="settings-close" class="button button--primary settings__close" text="CLOSE" />
                 <ui:Label name="settings-about" class="settings__about" text="" />

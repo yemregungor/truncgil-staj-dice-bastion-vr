@@ -16,7 +16,7 @@ namespace DiceSiege.Economy
     /// <para><b>Giriş takvimi:</b> günde bir kez sıradaki gün alınır; kaçırılan gün sıfırlamaz; 7'den sonra başa döner.</para>
     /// <para><b>Görevler:</b> her gün şablon havuzundan 3 farklı (gün numarasıyla tohumlu); ilerleme RunController.LevelEnded ve
     /// Market alımıyla; ödül dokunarak alınır; üçü bitince Flux bonusu.</para>
-    /// <para><b>Günlük Sandık:</b> günde bir (reklam Adım 7'de; o gelene kadar düğme): kristal + Flux + tadım yüzü (henüz açılmamış
+    /// <para><b>Günlük Sandık:</b> günde bir: kristal + Flux + tadım yüzü (henüz açılmamış
     /// bir yüz; o günün sıradaki ilk koşusunda en çok Blank'i olan zarın bir Blank'ine Sv1 gelir, DieThrower.SetTasterFace).</para>
     /// Kayıt: ProgressData.daily. Ekran: DailyScreen; ana ekranda DAILY düğmesi ve rozet (<see cref="Claimable"/>).
     /// <para>61 (Design Session #61): görevlerin şartı (<see cref="DailyTaskGate"/>: Market dolunca Market görevi çıkmaz) ve 5 yeni
@@ -374,30 +374,6 @@ namespace DiceSiege.Economy
             D.tasterUsed = true;
             if (logDaily) Debug.Log("[DAILY] taster " + f.displayName + " on this run");
             Commit();
-        }
-
-        // ------------------------------------------------------------------ Market'te reklamla Flux (46, Adım 5)
-
-        private int AdFluxPerDay => run != null && run.Economy != null ? Mathf.Max(0, RemoteConfig.AdFluxPerDay(run.Economy.adFluxPerDay)) : 0;   // 55: uzaktan ayar
-
-        /// <summary>Bir reklamın Flux'u (EconomyConfig.adFlux).</summary>
-        public int FluxAdAmount => run != null && run.Economy != null ? Mathf.Max(0, RemoteConfig.AdFlux(run.Economy.adFlux)) : 0;   // 55: uzaktan ayar
-
-        /// <summary>Günlük hak (EconomyConfig.adFluxPerDay).</summary>
-        public int FluxAdsPerDay => AdFluxPerDay;
-
-        /// <summary>Bugün kalan reklamla Flux hakkı.</summary>
-        public int FluxAdsLeft => D == null ? 0 : Math.Max(0, AdFluxPerDay - (D.fluxAdDay == Today ? D.fluxAds : 0));
-
-        /// <summary>Reklam izlendi (ödül geldi): Flux'u verir, günün sayacını artırır, kaydeder. Hak yoksa false.</summary>
-        public bool GrantFluxAd()
-        {
-            if (D == null || FluxAdsLeft <= 0 || FluxAdAmount <= 0) return false;
-            var d = D;
-            if (d.fluxAdDay != Today) { d.fluxAdDay = Today; d.fluxAds = 0; }
-            d.fluxAds++;
-            Grant(0, FluxAdAmount, "ad flux " + d.fluxAds + "/" + AdFluxPerDay);
-            return true;
         }
 
         // ------------------------------------------------------------------ ortak

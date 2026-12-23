@@ -164,7 +164,6 @@ namespace DiceSiege.Utils
             c._snapshot = snapshot;
             EnemyManager.LegacySeparationForTest = legacySeparation;
             Current = c;
-            DiceSiege.UI.PrivacyScreen.SkipForAutomation();   // 46 (Adım 4): yaş / rıza ekranı botları durdurmasın
             return "started " + name + " " + t + " L" + c._from + "-" + to + " " + c._sc;
         }
 

@@ -1,4 +1,3 @@
-using DiceSiege.Ads;
 using DiceSiege.Core;
 using DiceSiege.Data;
 using DiceSiege.Data.Faces;
@@ -16,9 +15,6 @@ namespace DiceSiege.UI
     /// 14: kazanılan kristal ve kırılımı (dalga, zafer, yeni yıldız, Heroic / basamak ilk zaferi, çarpanlar), toplam kristal.
     /// 24: seviye ("LEVEL 3 · Home Moon 3/8 · TANK WALL"), açılanlar (sıradaki seviye / gezegen, yeni yüz / eşya,
     /// Supply Drop), seviyenin ilk geçiş kristali, NEXT LEVEL. Ekranın yeni düzeni Adım 5'te.
-    /// 46 (Adım 5): Ganimet ×2: kristal kutusunun başlığında "×2 KRİSTAL +n" (ödüllü reklam; ayrı satır panele sığmadı); koşu payını (dalga + zafer, çarpanlarıyla)
-    /// <see cref="EconomyConfig.lootAdMultiplier"/> katına çıkarır (geliştirici: "Dalga + zafer"); ilk geçiş / yıldız / basamak
-    /// bonusları katlanmaz. Seviye sonunda bir kez; sonsuz modda ve ilk Market dersinde yok.
     /// 69 (K5): MARKET ana düğme satırında: kazanınca [NEXT LEVEL | MARKET], kaybedince (ya da sıradaki yoksa) [RETRY | MARKET],
     /// altta PLANETS (ve sıradaki varsa RETRY). Alınabilir yükseltme varsa düğmede kırmızı nokta. Market'ten "PLAY / RETRY LEVEL n"
     /// ile dönülür (yanında küçük BACK özete döner). Kristal kutusundaki küçük MARKET (53 G) buraya taşındı. Sonsuz, Meydan Okuma
@@ -46,7 +42,7 @@ namespace DiceSiege.UI
         // (kristal + Plazma +1 seviye; açılış ekranı ChestReveal). Uzak ayar l1UpgradeCard kartla birlikte bunu da kapatır.
         private bool _firstChest;
         private VisualElement _cardChest;
-        /// <summary>75 (3.4): kart yenilgi özetinin kartı (Ganimet ×2 teklifi kalır, analiz olayı ayrı).</summary>
+        /// <summary>75 (3.4): kart yenilgi özetinin kartı (analiz olayı ayrı).</summary>
         private bool _defeatCard;
 
         /// <summary>75 (#6): kartın BUY düğmesi (kart görünür ve alınmamışken; FtueSystem eli buraya koyar).</summary>
@@ -78,21 +74,7 @@ namespace DiceSiege.UI
         public VisualElement MainRow => _mainRow;
         private float _showAt = -1f;
 
-        // 46 (Adım 5): Ganimet ×2
-        private Button _double;
-        private AdButton _doubleBtn;
-        // 64-C: destek (2–3 kayıpta reklamla düşman canı −%15)
-        private Button _assist;
-        private AdButton _assistBtn;
-        private bool _assistBusy, _assistOn;
-        private bool _doubled, _doubleBusy;
-        private int _doubleBonus;
         private CrystalReward _lastCrystals;
-
-        /// <summary>Test: Ganimet ×2 düğmesi ve bu özetteki bonus.</summary>
-        public Button DoubleButton => _double;
-        public int DoubleBonus => _doubleBonus;
-        public bool Doubled => _doubled;
 
         protected override string ViewName => "summary";
 
@@ -138,26 +120,7 @@ namespace DiceSiege.UI
                 _arenas.AddToClassList("summary__half--r");
             }
 
-            // 46 (Adım 5): Ganimet ×2 (kristal kutusunun başlığına FillCrystals koyar)
-            _double = new Button { name = "summary-double" };
-            _double.AddToClassList("button");
-            _double.AddToClassList("summary__double");
-            _doubleBtn = new AdButton(_double, AdPlacement.DoubleLoot) { IsOpen = () => IsShown };   // 54
-            _double.clicked += OnDouble;
-
-            // 64-C (C4): üst üste kaybedene destek; TEKRAR / GEZEGENLER satırının üstünde, yalnız sunulunca
-            _assist = new Button { name = "summary-assist" };
-            _assist.AddToClassList("button");
-            _assist.AddToClassList("button--primary");
-            _assist.AddToClassList("menu__button");
-            _assist.AddToClassList("summary__assist");
-            _assist.style.display = DisplayStyle.None;
-            var buttonRow = _retry.parent;
-            if (buttonRow != null && buttonRow.parent != null) buttonRow.parent.Insert(buttonRow.parent.IndexOf(buttonRow), _assist);
-            _assistBtn = new AdButton(_assist, AdPlacement.Assist) { IsOpen = () => IsShown };
-            _assist.clicked += OnAssist;
-
-            // 69 (K5): ana satır [NEXT LEVEL | MARKET]; destek (gösterilince) en üstte
+            // 69 (K5): ana satır [NEXT LEVEL | MARKET]
             _retryRow = v.Q("summary-row-buttons");
             _mainRow = v.Q("summary-row-main");
             if (_mainRow == null && stack != null && _next.parent == stack)
@@ -178,7 +141,6 @@ namespace DiceSiege.UI
                 _marketDot.style.display = DisplayStyle.None;
                 _market.Add(_marketDot);
                 _mainRow.Add(_market);
-                if (_assist.parent == stack) stack.Insert(stack.IndexOf(_mainRow), _assist);
             }
             else if (_mainRow != null)
             {
@@ -355,8 +317,6 @@ namespace DiceSiege.UI
             if (_next != null) _next.clicked -= OnNext;
             if (_retry != null) _retry.clicked -= OnRetry;
             if (_arenas != null) _arenas.clicked -= OnArenas;
-            if (_double != null) _double.clicked -= OnDouble;
-            if (_assist != null) _assist.clicked -= OnAssist;
             if (_market != null) _market.clicked -= OnMarket;
             if (_cardBuy != null) _cardBuy.clicked -= OnCardBuy;
         }
@@ -368,7 +328,6 @@ namespace DiceSiege.UI
             run.StateChanged += OnStateChanged;
             run.CrystalsChanged += OnCrystalsChanged;
             if (upgrades != null) upgrades.Closed += OnMarketClosed;
-            if (AdService.Instance != null) AdService.Instance.Changed += OnAdsChanged;
             OnStateChanged(run.State);
         }
 
@@ -380,14 +339,13 @@ namespace DiceSiege.UI
                 run.CrystalsChanged -= OnCrystalsChanged;
             }
             if (upgrades != null) upgrades.Closed -= OnMarketClosed;
-            if (AdService.Instance != null) AdService.Instance.Changed -= OnAdsChanged;
             base.OnDisable();
         }
 
         private void OnCrystalsChanged()
         {
             if (_crystalTotal != null) _crystalTotal.text = Loc.F("Crystals: {0}", run.Crystals);
-            if (IsShown) RefreshMarketDot();   // 69 (K5): Ganimet ×2 sonrası nokta yenilensin
+            if (IsShown) RefreshMarketDot();   // 69 (K5)
         }
 
         private void OnStateChanged(RunState s)
@@ -406,14 +364,11 @@ namespace DiceSiege.UI
         {
             if (_showAt < 0f || Time.unscaledTime < _showAt) return;
             _showAt = -1f;
-            // 46 (Adım 6): bitiş beklemesi doldu; kurallar izin veriyor ve reklam hazırsa önce geçiş reklamı, kapanınca özet
-            if (run != null && InterstitialPolicy.TryShow(run.InEarlyLevelsForAd, Open)) return;
             Open();
         }
 
         private void Open()
         {
-            // reklam sırasında koşu bittiyse (menü / tekrar) özet açılmaz
             if (run == null || (run.State != RunState.Victory && run.State != RunState.Defeated)) return;
             Fill(run.LastResult);
             SetShown(true);
@@ -600,10 +555,6 @@ namespace DiceSiege.UI
 
         private void Fill(RunResult r)
         {
-            _doubled = false;
-            _doubleBusy = false;
-            _doubleBonus = 0;
-            _lastEndless = r.Endless || r.Challenge;   // 59: Meydan Okuma'da da Ganimet ×2 yok (kristal yok)
             _cardNode = null;   // 75 (#6): önceki özetin kartı kalmasın (aşağıda yeniden seçilir)
             _cardBought = false;
             _defeatCard = false;
@@ -645,7 +596,7 @@ namespace DiceSiege.UI
                 lines.Add(r.PlanetUnlocked && pl != null ? Loc.F("{0} UNLOCKED!", Loc.TU(pl.displayName)) : Loc.F("LEVEL {0} UNLOCKED", run.Campaign.Number(r.UnlockedLevel)));
             }
             AddGoalLines(lines);   // 59
-            // 64-C: sıradaki denemede destek varsa (4+ kayıp ya da reklamla açıldı)
+            // 64-C: sıradaki denemede destek varsa (4+ kayıp)
             if (!r.Victory && r.Level != null)
             {
                 // 75 (3.4): ne kadar yaklaşıldı (dürüst sayı): boss sahadaysa canı, son dalgadaysa kalan düşman
@@ -685,8 +636,6 @@ namespace DiceSiege.UI
             _hint.EnableInClassList("summary__hint--command", command);
 
             _lastCrystals = r.Crystals;
-            int mult = run.Economy != null ? Mathf.Max(1, run.Economy.lootAdMultiplier) : 2;
-            _doubleBonus = run.Economy != null ? Mathf.Max(0, r.Crystals.RunTotal * (mult - 1)) : 0;
             _marketLesson = ftue != null && upgrades != null && ftue.MarketLessonPending(r);
             // 75 (#6): Level 1'in ilk zaferi: tek yükseltme kartı (görüldü işaretlenir: bir kez)
             _cardNode = ftue != null ? ftue.UpgradeCardNode(r) : null;
@@ -707,8 +656,6 @@ namespace DiceSiege.UI
         /// <summary>NEXT LEVEL (varsa) ana düğme; 30 (K6): ilk Market dersinde ana düğme MARKET.</summary>
         private void RefreshButtons(RunResult r)
         {
-            RefreshDouble(r);
-            RefreshAssist(r);
             if (r.Endless || r.Challenge)   // 49: sonsuzda yalnız TEKRAR / ana ekran; 59: Meydan Okuma da
             {
                 _next.style.display = DisplayStyle.None;
@@ -729,7 +676,7 @@ namespace DiceSiege.UI
             if (next && _cardNode != null && run.Campaign != null)   // 75 (#6): kartlı özette "PLAY LEVEL 2"
                 _next.text = Loc.F("PLAY LEVEL {0}", run.Campaign.Number(run.NextTarget()));
             _next.style.display = next ? DisplayStyle.Flex : DisplayStyle.None;
-            _retry.EnableInClassList("button--primary", !next && !_assistOn);   // 64-C: destek sunulunca öne çıkan o
+            _retry.EnableInClassList("button--primary", !next);
             // 75 (#6): Market ilk kez Level 3'ün özetinde (Level 1–2 zaferinde yok; yenilgide ve Market'i görmüşte var)
             bool marketHidden = ftue != null && ftue.MarketHiddenInSummary(r);
             PlaceMarket(upgrades != null && Meta != null && !marketHidden, !next);
@@ -796,82 +743,17 @@ namespace DiceSiege.UI
             }
         }
 
-        // ------------------------------------------------------------------ 46 (Adım 5): Ganimet ×2
-
-        private bool _lastEndless;
-
-        /// <summary>Ganimet ×2 sunulur mu: reklam var, bonus var, henüz izlenmedi, sonsuz değil, ilk Market dersi değil.</summary>
-        private bool DoubleOffered => run != null && run.AdsAvailable && !_lastEndless && _doubleBonus > 0 && !_doubled && !_marketLesson
-                                      && (_cardNode == null || _defeatCard);   // 75 (#6): kartlı ilk özette reklam teklifi yok; 75 (3.4): yenilgi kartında var
-
-        /// <summary>Market dersi bitince (ya da izlenince) kutu yeniden kurulur: düğme başlığa girer / çıkar.</summary>
-        private void RefreshDouble(RunResult r)
-        {
-            if (_double == null || r.Endless || r.Challenge) return;
-            bool inBox = _double.parent != null;
-            if (inBox != DoubleOffered) FillCrystals(_lastCrystals, _doubled ? _doubleBonus : 0);
-        }
-
-        private void OnAdsChanged()
-        {
-            if (IsShown && _doubleBtn != null && _double.parent != null && !_doubleBusy) _doubleBtn.Refresh();
-            if (IsShown && _assistBtn != null && _assist.resolvedStyle.display == DisplayStyle.Flex && !_assistBusy) _assistBtn.Refresh();
-        }
-
-        // ------------------------------------------------------------------ 64-C (C4): destek
-
-        /// <summary>Yenilgide, geçilmemiş seviyede 2–3 kayıptan sonra: "DESTEKLE TEKRAR" (ödüllü reklam).</summary>
-        private void RefreshAssist(RunResult r)
-        {
-            if (_assist == null) return;
-            bool on = !r.Victory && !r.Endless && !r.Challenge && run.AdsAvailable && run.AssistAdOffer;
-            _assistOn = on;
-            _assist.style.display = on ? DisplayStyle.Flex : DisplayStyle.None;
-            if (on && !_assistBusy) _assistBtn.SetReady(Loc.F("RETRY WITH ASSIST  -{0}%", Mathf.RoundToInt(AssistRules.AdCut * 100f)));
-        }
-
-        private void OnAssist()
-        {
-            if (_assistBusy || _assistBtn == null || !_assistBtn.CanPress || !run.AssistAdOffer) return;
-            _assistBusy = true;
-            _assistBtn.Show(res =>
-            {
-                _assistBusy = false;
-                if (res != AdResult.Rewarded) { _assistBtn.Refresh(); return; }
-                run.UnlockAssist();
-                run.Retry();
-            });
-        }
-
-        private void OnDouble()
-        {
-            if (_doubled || _doubleBusy || _doubleBonus <= 0 || _doubleBtn == null || !_doubleBtn.CanPress) return;   // 54: hazır değilse düğme kısa bekler
-            _doubleBusy = true;
-            int bonus = _doubleBonus;
-            _doubleBtn.Show(res =>
-            {
-                _doubleBusy = false;
-                if (res != AdResult.Rewarded || _doubled) { _doubleBtn.Refresh(); return; }
-                _doubled = true;
-                run.Grant(bonus, 0, "ad: loot x" + (run.Economy != null ? run.Economy.lootAdMultiplier : 2));
-                FillCrystals(_lastCrystals, bonus);   // düğme kalkar, "Reklam ×2" satırı ve yeni toplam
-                Sfx.Emit(SfxId.CrystalTotal);
-                Haptics.Play(HapticKind.Success);
-            });
-        }
-
         /// <summary>30 (K2, K6): Market kapandı: ana düğme MARKET yalnız bir kez (alım yapılmadıysa da NEXT LEVEL'e döner).</summary>
         private void OnMarketClosed()
         {
             if (!IsShown) return;
             _marketLesson = false;
-            FillCrystals(_lastCrystals, _doubled ? _doubleBonus : 0);   // 53 (G): kutudaki MARKET geri gelir (69: ana satırda)
+            FillCrystals(_lastCrystals);
             RefreshButtons(run.LastResult);   // 69 (K5): nokta da yenilenir (alım yapıldıysa)
         }
 
         // 14: kristal kırılımı
-        /// <param name="adBonus">46 (Adım 5): Ganimet ×2'nin eklediği (izlendiyse; satır + başlıktaki toplam).</param>
-        private void FillCrystals(CrystalReward c, int adBonus = 0)
+        private void FillCrystals(CrystalReward c)
         {
             if (_crystals == null) return;
             _crystals.Clear();
@@ -882,22 +764,9 @@ namespace DiceSiege.UI
             var head = new VisualElement { pickingMode = PickingMode.Ignore };
             head.AddToClassList("summary__crystal-head");
             head.Add(Icon("crystal", "summary__crystal-icon"));
-            var gain = new Label("+" + (c.Total + Mathf.Max(0, adBonus))) { pickingMode = PickingMode.Ignore };
+            var gain = new Label("+" + c.Total) { pickingMode = PickingMode.Ignore };
             gain.AddToClassList("summary__crystal-gain");
             head.Add(gain);
-            // 46 (Adım 5): Ganimet ×2 başlığın sağında
-            if (_double != null)
-            {
-                _double.RemoveFromHierarchy();
-                if (DoubleOffered)
-                {
-                    var spacer = new VisualElement { pickingMode = PickingMode.Ignore };
-                    spacer.style.flexGrow = 1f;
-                    head.Add(spacer);
-                    head.Add(_double);
-                    if (!_doubleBusy) _doubleBtn.SetReady(Loc.F("×2 CRYSTALS  +{0}", _doubleBonus));
-                }
-            }
             _crystals.Add(head);
 
             CrystalRow(Loc.F("Waves reached ({0})", c.WavesReached), c.Waves, true);   // 28: gezegen çarpanıyla, "× 5" yazmıyor
@@ -905,7 +774,6 @@ namespace DiceSiege.UI
             CrystalRow(Loc.T("First clear"), c.LevelFirst, false);   // 24
             CrystalRow(c.NewStarCount == 1 ? Loc.T("New star") : Loc.F("New stars ({0})", c.NewStarCount), c.NewStars, false);
             CrystalRow(Loc.F("Upgrades +{0}%", Mathf.RoundToInt((c.MetaMultiplier - 1f) * 100f)), c.MetaBonus, false);
-            CrystalRow(Loc.T("Ad ×2"), Mathf.Max(0, adBonus), false);   // 46 (Adım 5)
 
             var foot = new VisualElement { pickingMode = PickingMode.Ignore };
             foot.AddToClassList("summary__crystal-foot");

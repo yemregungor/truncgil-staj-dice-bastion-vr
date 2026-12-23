@@ -525,18 +525,3 @@
     -unity-font-style: bold;
     -unity-text-align: middle-center;
 }
-
-/* ---------------------------------------------------------------- 46 (Adım 5): Draft Yenile (ödüllü reklam) */
-
-.draft__reroll {
-    align-self: center;
-    height: 104px;
-    min-width: 440px;
-    margin-top: 18px;
-    font-size: 40px;
-}
-
-.draft__reroll .adbtn__icon {
-    width: 48px;
-    height: 48px;
-}

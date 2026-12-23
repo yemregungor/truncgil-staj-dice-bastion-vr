@@ -40,8 +40,7 @@ namespace DiceSiege.Data
 
     /// <summary>
     /// 28 (Design Session #28, K10): günlük döngünün sayıları. Giriş takvimi (7 gün; kaçırınca sıfırlanmaz, 7'den sonra başa
-    /// döner), günde 3 görev (şablon havuzundan, gün numarasıyla tohumlu), üçü bitince Flux, Günlük Sandık (reklam Adım 7'de;
-    /// kristal + Flux + o günün ilk koşusunda denenecek bir yüz). İlk değerler; denge sonra.
+    /// döner), günde 3 görev (şablon havuzundan, gün numarasıyla tohumlu), üçü bitince Flux, Günlük Sandık (kristal + Flux + o günün ilk koşusunda denenecek bir yüz). İlk değerler; denge sonra.
     /// <para>61 (Design Session #61): görev şartları ve 5 yeni görev, günde 1 ücretsiz değiştirme, haftalık sandık (3 / 6 / 9 görev).</para>
     /// </summary>
     [CreateAssetMenu(menuName = "DiceSiege/Daily Config", fileName = "DailyConfig")]
