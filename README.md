@@ -11,12 +11,12 @@ This project is developed during an internship at Trunçgil Teknoloji.
 | Phase | State |
 |---|---|
 | Baseline: mobile project imported, ads / analytics / notifications removed | 🚧 In progress |
-| XR setup (OpenXR + Meta XR SDK), tabletop camera and scale | ⏳ Planned |
+| XR setup (OpenXR + Meta XR SDK), tabletop camera and scale | 🚧 In progress (packages installed) |
 | Controller input: dice grab and throw, ray selection | ⏳ Planned |
 | World-space UI | ⏳ Planned |
 | Performance (72 FPS on Meta Quest 3) and VRC checklist | ⏳ Planned |
 
-The detailed plan (`IMPLEMENTATION_PLAN.md`) and the architecture (`docs/architecture.md`) will be added after the first design session.
+See the [implementation plan](IMPLEMENTATION_PLAN.md) for the schedule and the [architecture](docs/architecture.md) for the technical decisions.
 
 ## Target platform
 
@@ -25,7 +25,7 @@ The detailed plan (`IMPLEMENTATION_PLAN.md`) and the architecture (`docs/archite
 | Device | Meta Quest 3 / 3S |
 | Engine | Unity 6000.3.18f1 (Unity 6.3 LTS) |
 | Render pipeline | URP |
-| XR | OpenXR + Meta XR SDK (planned) |
+| XR | OpenXR 1.19.0 + Meta XR Core SDK 210.0.0 |
 | Build | Android, IL2CPP, ARM64 |
 | Performance target | 72 FPS sustained |
 
@@ -35,7 +35,7 @@ The existing game logic lives in large MonoBehaviour classes. It will be split s
 
 | Layer | Contents |
 |---|---|
-| `Domain` | Pure C# game rules: dice, turns, damage, economy. No Unity references; covered by NUnit tests. |
+| `Domain` | Pure C# game rules: dice, damage, economy, progression. No Unity references; covered by NUnit tests. |
 | `Application` | Game flow: runs, levels, waves, rewards. |
 | `Presentation` | VR input and visuals: controllers, dice interaction, world-space UI. |
 | `Infrastructure` | Saving, settings, platform services. |
@@ -45,6 +45,8 @@ Each split is a separate `refactor/…` pull request, so the history shows every
 ## Repository layout
 
 ```
+IMPLEMENTATION_PLAN.md  Scope, schedule, success criteria
+docs/architecture.md    Layers and technical decisions
 Assets/_Project/        Game content (scripts, scenes, prefabs, UI, audio, VFX)
   Scripts/              Runtime code (assembly: DiceSiege.Runtime, name kept from the mobile project)
   Scenes/               Boot.unity → Main.unity
