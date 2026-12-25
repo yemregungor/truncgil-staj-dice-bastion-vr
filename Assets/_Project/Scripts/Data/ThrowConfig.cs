@@ -1,3 +1,4 @@
+using DiceBastion.Domain;
 using UnityEngine;
 
 namespace DiceSiege.Data
@@ -84,19 +85,18 @@ namespace DiceSiege.Data
         [Tooltip("Zar ele her donuste rastgele bir yuzu ustte gosterir (02 Adim 4). Kapaliysa hep ayni yon.")]
         public bool randomHandOrientation = true;
 
+        /// <summary>Atisin kurallari (guc, hiz, Steady): saf C#, DiceBastion.Domain. Degerler bu varliktan.</summary>
+        public ThrowRules Rules => new ThrowRules(new ThrowSettings(deadZoneCm, maxDragCm, minSpeed, maxSpeed, powerExponent,
+            launchAngleDeg, minSpin, maxSpin, steadyMaxPower, steadyCapPower));
 
         /// <summary>0-1 cekme oranini 0-1 guce cevirir.</summary>
-        public float EvaluatePower(float t) => Mathf.Pow(Mathf.Clamp01(t), powerExponent);
+        public float EvaluatePower(float t) => Rules.Power(t);
 
-        public float SpeedFor(float power01) => Mathf.Lerp(minSpeed, maxSpeed, power01);
-        public float SpinFor(float power01) => Mathf.Lerp(minSpin, maxSpin, power01);
+        public float SpeedFor(float power01) => Rules.Speed(power01);
+        public float SpinFor(float power01) => Rules.Spin(power01);
         /// <summary>15: Steady esigi: taban + bonus (meta, zar esyasi; kademe kurali eksi olabilir), 0 ile tavan arasi.</summary>
-        public float SteadyLimit(float bonus = 0f) => Mathf.Clamp(steadyMaxPower + bonus, 0f, steadyCapPower);
+        public float SteadyLimit(float bonus = 0f) => Rules.SteadyLimit(bonus);
         /// <summary>15: bu gucte atis Steady mi (eldeki ust yuz kesin gelir). bonus: meta + zarin esyalari.</summary>
-        public bool IsSteady(float power01, float bonus = 0f)
-        {
-            float limit = SteadyLimit(bonus);
-            return limit > 0f && power01 <= limit;
-        }
+        public bool IsSteady(float power01, float bonus = 0f) => Rules.IsSteady(power01, bonus);
     }
 }

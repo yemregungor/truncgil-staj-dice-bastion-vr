@@ -837,9 +837,8 @@ namespace DiceSiege.Dice
         /// <summary>Bu yon ve gucte atisin baslangic hizi (atis ve 09 kilavuzu ayni formulu kullanir).</summary>
         public Vector3 LaunchVelocity(Vector3 dir, float power)
         {
-            float speed = config.SpeedFor(power) * PlanetPhysics.ThrowSpeedScale;   // 25: gezegenin fiziği (Crystal Rock)
-            float rad = config.launchAngleDeg * Mathf.Deg2Rad;
-            return dir * (Mathf.Cos(rad) * speed) + Vector3.up * (Mathf.Sin(rad) * speed);
+            config.Rules.Launch(power, PlanetPhysics.ThrowSpeedScale, out float forward, out float up);   // 25: gezegenin fiziği (Crystal Rock)
+            return dir * forward + Vector3.up * up;
         }
 
         private void CancelDrag()
