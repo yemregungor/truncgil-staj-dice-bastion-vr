@@ -1,6 +1,6 @@
 <ui:UXML xmlns:ui="UnityEngine.UIElements">
     <!-- 69 (K7): güncelleme kartı (UpdateScreen). Başlık, metin ve düğme yazıları koddan (yeni sürüm / indi / zorunlu).
-         Stiller: Menu.uss ("notify" sınıfları, bildirim penceresiyle aynı kart) -->
+         Stiller: Menu.uss ("notify" sınıfları) -->
     <ui:VisualElement name="update" class="screen menu">
         <ui:VisualElement name="update-safe" class="safe menu__center">
             <ui:VisualElement class="menu__panel notify__panel">

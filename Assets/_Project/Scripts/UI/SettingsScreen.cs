@@ -13,11 +13,9 @@ namespace DiceSiege.UI
     /// kaydında değil (K12). Android geri tuşu kapatır (<see cref="BackKey.SettingsPriority"/>).
     /// <para>44: PRIVACY POLICY düğmesi yayındaki gizlilik politikasını tarayıcıda açar (Google Play şartı: mağaza girişinde ve uygulamada
     /// bağlantı; 42). Ana ekrandan ve duraklatmadan açılınca görünür.</para>
-    /// <para>57: LICENSES bağlantısı (sürüm satırının altında) Ayarlar panelinin yerine Lisanslar sayfasını açar (Chakra Petch OFL 1.1 tam metni, Kenney CC0,
-    /// üçüncü taraf yazılımlar ve Apache 2.0 tam metni; <c>Resources/Licenses/Licenses.txt</c>, İngilizce). GERİ ya da Android
+    /// <para>57: LICENSES bağlantısı (sürüm satırının altında) Ayarlar panelinin yerine Lisanslar sayfasını açar (Chakra Petch OFL 1.1 tam metni, Kenney CC0;
+    /// <c>Resources/Licenses/Licenses.txt</c>, İngilizce). GERİ ya da Android
     /// geri tuşu Ayarlar'a döner.</para>
-    /// <para>Faz 3 (K13): reklam izni, satın alımları geri yükleme, bildirim izni buraya satır olarak.</para>
-    /// <para>60: BİLDİRİMLER AÇIK / KAPALI, Titreşim'le aynı satırda (iki sütun; <see cref="NotificationSystem"/>).</para>
     /// </summary>
     public class SettingsScreen : UiScreen
     {
@@ -35,13 +33,11 @@ namespace DiceSiege.UI
         private Slider _music, _effects;
         private Label _musicValue, _effectsValue, _tipsNote, _about;
         private Button _screenFx;   // 71
-        private Button _vibration, _notify, _lang, _tips, _privacy, _close, _howTo, _ads;
+        private Button _vibration, _lang, _tips, _privacy, _close, _howTo;
         // 71: dil listesi sayfası
         private VisualElement _langPage, _langList;
         private Button _langBack;
         private bool _fromRun;
-        private VisualElement _notifyCell;   // 60
-        private NotificationSystem _notifySys;
 
         // 57: Lisanslar sayfası
         public const string LicensesResource = "Licenses/Licenses";
@@ -61,10 +57,8 @@ namespace DiceSiege.UI
         public Slider MusicSlider => _music;
         public Slider EffectsSlider => _effects;
         public Button VibrationButton => _vibration;
-        public Button NotifyButton => _notify;   // 60
         public Button TipsButton => _tips;
         public Button PrivacyButton => _privacy;
-        public Button AdsButton => _ads;
         public Button LicensesButton => _licenses;
         public Button LicensesBackButton => _licBack;
         public bool LicensesOpen => _licPage != null && _licPage.style.display == DisplayStyle.Flex;
@@ -78,9 +72,7 @@ namespace DiceSiege.UI
             _musicValue = v.Q<Label>("settings-music-value");
             _effectsValue = v.Q<Label>("settings-effects-value");
             _vibration = v.Q<Button>("settings-vibration");
-            _notify = v.Q<Button>("settings-notify");   // 60
             _screenFx = v.Q<Button>("settings-screenfx");   // 71
-            _notifyCell = v.Q<VisualElement>("settings-notify-cell");
             _lang = v.Q<Button>("settings-lang");   // 71
             _langPage = v.Q<VisualElement>("settings-lang-page");
             _langList = v.Q<VisualElement>("langs-list");
@@ -91,7 +83,6 @@ namespace DiceSiege.UI
             _about = v.Q<Label>("settings-about");
             _close = v.Q<Button>("settings-close");
             _howTo = v.Q<Button>("settings-howto");   // 50 (K7)
-            _ads = v.Q<Button>("settings-ads");   // 46 (Adım 4)
             _mainPanel = v.Q<VisualElement>("settings-main");   // 57
             _licPage = v.Q<VisualElement>("settings-licenses-page");
             _licBody = v.Q<VisualElement>("licenses-body");
@@ -111,7 +102,6 @@ namespace DiceSiege.UI
             _effects.RegisterValueChangedCallback(OnEffects);
             _effects.RegisterCallback<PointerUpEvent>(OnEffectsReleased, TrickleDown.TrickleDown);
             _vibration.clicked += OnVibration;
-            if (_notify != null) _notify.clicked += OnNotify;
             if (_screenFx != null) _screenFx.clicked += OnScreenFx;   // 71
             _lang.clicked += OpenLanguages;   // 71
             if (_langBack != null) _langBack.clicked += CloseLanguages;
@@ -119,7 +109,6 @@ namespace DiceSiege.UI
             _tips.clicked += OnTips;
             if (_privacy != null) _privacy.clicked += OnPrivacy;
             if (_howTo != null) _howTo.clicked += OnHowTo;
-            if (_ads != null) _ads.clicked += OnAds;
             if (_licenses != null) _licenses.clicked += OpenLicenses;
             if (_licBack != null) _licBack.clicked += CloseLicenses;
             _close.clicked += Close;
@@ -134,7 +123,6 @@ namespace DiceSiege.UI
                 _effects.UnregisterCallback<PointerUpEvent>(OnEffectsReleased, TrickleDown.TrickleDown);
             }
             if (_vibration != null) _vibration.clicked -= OnVibration;
-            if (_notify != null) _notify.clicked -= OnNotify;
             if (_screenFx != null) _screenFx.clicked -= OnScreenFx;   // 71
             if (_lang != null) _lang.clicked -= OpenLanguages;
             if (_langBack != null) _langBack.clicked -= CloseLanguages;
@@ -142,15 +130,8 @@ namespace DiceSiege.UI
             if (_privacy != null) _privacy.clicked -= OnPrivacy;
             if (_close != null) _close.clicked -= Close;
             if (_howTo != null) _howTo.clicked -= OnHowTo;
-            if (_ads != null) _ads.clicked -= OnAds;
             if (_licenses != null) _licenses.clicked -= OpenLicenses;
             if (_licBack != null) _licBack.clicked -= CloseLicenses;
-        }
-
-        /// <summary>46 (Adım 4): REKLAM TERCİHLERİ.</summary>
-        private void OnAds()
-        {
-            if (PrivacyScreen.Main != null) PrivacyScreen.Main.OpenPreferences();
         }
 
         protected override void OnEnable()
@@ -158,14 +139,11 @@ namespace DiceSiege.UI
             base.OnEnable();
             Main = this;
             BackKey.Register(BackKey.SettingsPriority, OnBack);
-            _notifySys = NotificationSystem.Main != null ? NotificationSystem.Main : FindFirstObjectByType<NotificationSystem>();
-            if (_notifySys != null) _notifySys.Changed += OnNotifyChanged;
         }
 
         protected override void OnDisable()
         {
             BackKey.Unregister(OnBack);
-            if (_notifySys != null) _notifySys.Changed -= OnNotifyChanged;
             if (Main == this) Main = null;
             base.OnDisable();
         }
@@ -222,17 +200,6 @@ namespace DiceSiege.UI
                 _screenFx.EnableInClassList("button--off", !sfx);
             }
 
-            // 60: bildirimler (kapatma anahtarı kapalıysa sütun gizli)
-            if (_notify != null)
-            {
-                bool active = _notifySys != null && _notifySys.Active;
-                if (_notifyCell != null) _notifyCell.style.display = active ? DisplayStyle.Flex : DisplayStyle.None;
-                bool non = active && _notifySys.WillNotify;
-                _notify.text = Loc.T(non ? "ON" : "OFF");
-                _notify.EnableInClassList("button--primary", non);
-                _notify.EnableInClassList("button--off", !non);
-            }
-
             _lang.text = Loc.Upper(Loc.NativeName(Loc.Current)) + "  ›";   // 71
             RefreshLanguages();
 
@@ -282,26 +249,6 @@ namespace DiceSiege.UI
             ScreenEffects.Enabled = !ScreenEffects.Enabled;
             if (!ScreenEffects.Enabled) DiceSiege.Fx.ScreenFx.Clear();
             Refresh(keepTipsNote: true);
-        }
-
-        /// <summary>60: AÇIK → izin yoksa Android'in penceresi (kalıcı retse telefonun bildirim ayarı); KAPALI → planlanmaz.</summary>
-        private void OnNotify()
-        {
-            if (_notifySys == null) return;
-            if (_notifySys.WillNotify) _notifySys.TurnOff();
-            else _notifySys.TurnOn(NotificationSystem.Moment.None);
-            Refresh(keepTipsNote: true);
-        }
-
-        private void OnNotifyChanged()
-        {
-            if (IsShown) Refresh(keepTipsNote: true);
-        }
-
-        // 60: telefonun ayarından dönünce izin değişmiş olabilir
-        private void OnApplicationFocus(bool focus)
-        {
-            if (focus && IsShown) Refresh(keepTipsNote: true);
         }
 
         // ------------------------------------------------------------------ 71: dil listesi

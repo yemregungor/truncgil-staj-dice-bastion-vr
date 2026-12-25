@@ -65,10 +65,7 @@ namespace DiceSiege.UI
         public enum Page { Faces, Style, Goals }
         private Button _tabFaces, _tabStyle, _tabGoals;
         private VisualElement _pageFaces, _pageStyle, _pageGoals;
-        private FluxAdRow _flux;   // 75 (4.8): reklamla Flux satırı Market'ten buraya (Flux burada harcanıyor)
 
-        /// <summary>Test: reklamla Flux satırı ve düğmesi.</summary>
-        public VisualElement FluxRow => _flux != null ? _flux.Root : null;
         private Page _page = Page.Faces;
         private StylePanel _stylePanel;
         private bool _styleBuilt;
@@ -114,14 +111,6 @@ namespace DiceSiege.UI
             _pageFaces = v.Q("hangar-page-faces");
             _pageStyle = v.Q("hangar-page-style");
             _pageGoals = v.Q("hangar-page-goals");
-            // 75 (4.8): YÜZLER sayfasının başında reklamla Flux
-            if (_pageFaces != null)
-            {
-                _flux = new FluxAdRow(run, sfx, () => BodyShown);
-                _flux.Granted += Refresh;
-                _pageFaces.Insert(0, _flux.Root);
-                if (isActiveAndEnabled) _flux.Attach();
-            }
             if (_tabFaces != null) _tabFaces.clicked += OnTabFaces;
             if (_tabStyle != null) _tabStyle.clicked += OnTabStyle;
             if (_tabGoals != null) _tabGoals.clicked += OnTabGoals;
@@ -137,7 +126,6 @@ namespace DiceSiege.UI
             ReturnBody();
             _cards.Clear();
             _tabs.Clear();
-            if (_flux != null) { _flux.Detach(); _flux = null; }   // 75 (4.8)
         }
 
         protected override void OnEnable()
@@ -147,7 +135,6 @@ namespace DiceSiege.UI
             if (run != null) run.CrystalsChanged += Refresh;   // 59: ustalık kristalle
             if (style != null) style.Changed += Refresh;
             if (goals != null) goals.Changed += Refresh;
-            if (_flux != null) _flux.Attach();   // 75 (4.8)
         }
 
         protected override void OnDisable()
@@ -156,7 +143,6 @@ namespace DiceSiege.UI
             if (run != null) run.CrystalsChanged -= Refresh;
             if (style != null) style.Changed -= Refresh;
             if (goals != null) goals.Changed -= Refresh;
-            if (_flux != null) _flux.Detach();
             base.OnDisable();
         }
 
@@ -177,7 +163,6 @@ namespace DiceSiege.UI
             if (View == null || hangar == null || _body == null || parent == null) return;
             if (_body.parent != parent) parent.Add(_body);
             _warning = null;
-            if (_flux != null) _flux.Request();   // 75 (4.8; 53 C): sayfa açılınca reklam yüklensin
             if (_cards.Count == 0) Build();
             SetPage(_page);
             SetDie(Mathf.Min(_die, Mathf.Max(0, hangar.DiceCount - 1)));
@@ -462,7 +447,6 @@ namespace DiceSiege.UI
             if (_page == Page.Style && _stylePanel != null) _stylePanel.Refresh();   // 59
             RefreshGoals();
 
-            if (_flux != null && _page == Page.Faces) _flux.Refresh();
             // 75 (4.8, geliştirici: "O aşağıda mesela elinde 400 flux var falan yazmasına gerek yok"): alttaki ipucu satırı yok;
             // Flux / kristal üst çubukta görünüyor. Yalnız uyarı kısa bildirim olarak.
             bool warn = _warning != null && Time.unscaledTime < _warningUntil;

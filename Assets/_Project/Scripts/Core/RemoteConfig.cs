@@ -8,15 +8,13 @@ namespace DiceSiege.Core
     /// <summary>
     /// 55 (K3, geliştirici: "Kendi GitHub dosyamız (Önerilen)"): oyunu güncellemeden denge ayarı. Açılışta GitHub Pages'teki sabit
     /// bir JSON dosyası indirilir (<see cref="Url"/>); kimlik göndermez (yalnız her internet isteğinin bağlantı bilgisi; User-Agent
-    /// yalnız oyunun adı ve sürümü), rıza gerekmez (aydınlatmada yazılı), herkes aynı değeri alır.
+    /// yalnız oyunun adı ve sürümü), herkes aynı değeri alır.
     /// <list type="bullet">
-    /// <item>Dosya yoksa / indirilemezse / bozuksa oyun kendi değerleriyle oynar (varsayılanlar bugünkü denge: çarpanlar 1,
-    /// geçiş reklamı 180 sn ve 2 seviye, reklamla Flux 10 ve günde 3). Son geçerli dosya cihazda saklanır (PlayerPrefs) ve sonraki
+    /// <item>Dosya yoksa / indirilemezse / bozuksa oyun kendi değerleriyle oynar (varsayılanlar bugünkü denge:
+    /// çarpanlar 1). Son geçerli dosya cihazda saklanır (PlayerPrefs) ve sonraki
     /// açılışta internet olmasa da kullanılır.</item>
-    /// <item>Değerler sınırlanır (çarpanlar 0.5–2, geçiş reklamı 60–900 sn ve 1–10 seviye, reklamla Flux 0–100, günlük hak 0–10):
-    /// dosyadaki bir hata oyunu bozamaz.</item>
+    /// <item>Değerler sınırlanır (çarpanlar 0.5–2): dosyadaki bir hata oyunu bozamaz.</item>
     /// <item>Gezegen çarpanları seviye kurulurken okunur (<c>LevelDirector</c>): koşu ortasında değişmez; sonsuz mod etkilenmez.</item>
-    /// <item>Ganimet ×2 dosyada yok: düğme ve özet metinleri "×2" yazıyor.</item>
     /// <item>Editörde varsayılan kapalı (mevcut testler etkilenmesin): <see cref="EditorEnabled"/> ya da <see cref="ApplyJson"/>.</item>
     /// </list>
     /// </summary>
@@ -43,11 +41,6 @@ namespace DiceSiege.Core
         {
             public int version;
             public PlanetTuning[] planets = new PlanetTuning[0];
-            public float interstitialSeconds = -1f;
-            public int interstitialLevels = -1;
-            public int adFlux = -1;
-            public int adFluxPerDay = -1;
-            public int notifications = -1;   // 60: 0 kapalı, 1 açık, -1 oyunun değeri
             public int minVersionCode = 0;   // 69 (K7): zorunlu güncelleme; 0 / yok = kapalı
             // 75 (1.11): yeni eğitimin build'siz ayarları (-1 / yok = oyunun değeri)
             public float ftueOdPrefill = -1f;   // kalabalık dalgasında Overdrive çubuğunun başlangıcı (0,3–1)
@@ -219,23 +212,6 @@ namespace DiceSiege.Core
             return Mathf.Clamp(v, MinMultiplier, MaxMultiplier);
         }
 
-        /// <summary>Geçiş reklamları arası en az süre (sn).</summary>
-        public static float InterstitialSeconds(float fallback) =>
-            _data != null && _data.interstitialSeconds > 0f && !float.IsNaN(_data.interstitialSeconds) ? Mathf.Clamp(_data.interstitialSeconds, 60f, 900f) : fallback;
-
-        /// <summary>Geçiş reklamları arası en az seviye.</summary>
-        public static int InterstitialLevels(int fallback) =>
-            _data != null && _data.interstitialLevels > 0 ? Mathf.Clamp(_data.interstitialLevels, 1, 10) : fallback;
-
-        /// <summary>Market'te reklamla Flux miktarı.</summary>
-        public static int AdFlux(int fallback) => _data != null && _data.adFlux >= 0 ? Mathf.Clamp(_data.adFlux, 0, 100) : fallback;
-
-        /// <summary>Market'te reklamla Flux günlük hakkı.</summary>
-        public static int AdFluxPerDay(int fallback) => _data != null && _data.adFluxPerDay >= 0 ? Mathf.Clamp(_data.adFluxPerDay, 0, 10) : fallback;
-
-        /// <summary>60: yerel bildirimler (uzaktan kapatma anahtarı; yoksa oyunun değeri).</summary>
-        public static bool Notifications(bool fallback) => _data != null && _data.notifications >= 0 ? _data.notifications > 0 : fallback;
-
         /// <summary>
         /// 69 (K7): zorunlu güncelleme anahtarı ("minVersionCode"; yoksa / 0 kapalı). Yalnız bu açılışta internetten gelen dosyadan
         /// (önbellekten değil): internet yoksa oyun kilitlenmez. Kartı <c>UpdateScreen</c> ancak Play yeni sürümü gerçekten verirse açar.
@@ -266,10 +242,7 @@ namespace DiceSiege.Core
                 sb.Append(kv.Key).Append(" hp ").Append(EnemyHp(kv.Key).ToString("0.##", System.Globalization.CultureInfo.InvariantCulture))
                   .Append(" speed ").Append(EnemySpeed(kv.Key).ToString("0.##", System.Globalization.CultureInfo.InvariantCulture))
                   .Append(" count ").Append(EnemyCount(kv.Key).ToString("0.##", System.Globalization.CultureInfo.InvariantCulture)).Append("; ");
-            sb.Append("interstitial ").Append(InterstitialSeconds(-1f).ToString("0", System.Globalization.CultureInfo.InvariantCulture)).Append(" s / ")
-              .Append(InterstitialLevels(-1)).Append(" levels; ad flux ").Append(AdFlux(-1)).Append(" x").Append(AdFluxPerDay(-1))
-              .Append("; notifications ").Append(_data.notifications < 0 ? "default" : _data.notifications > 0 ? "on" : "off")
-              .Append("; min version ").Append(_data.minVersionCode > 0 ? _data.minVersionCode.ToString() : "off")
+            sb.Append("min version ").Append(_data.minVersionCode > 0 ? _data.minVersionCode.ToString() : "off")
               .Append("; ftue prefill ").Append(FtueOdPrefill(-1f).ToString("0.##", System.Globalization.CultureInfo.InvariantCulture))
               .Append(" pulses ").Append(FtueCrowdPulses(-1)).Append(" card ").Append(_data.l1UpgradeCard < 0 ? "default" : _data.l1UpgradeCard > 0 ? "on" : "off");
             return sb.ToString();

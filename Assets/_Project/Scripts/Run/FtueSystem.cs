@@ -196,7 +196,6 @@ namespace DiceSiege.Run
         // 50
         private bool _briefOpen, _coreTipPending, _planetSayPending;
         private bool _hangarIntroOpen;   // 51 (K11)
-        private bool _briefAfterPrivacy;   // 46 (Adım 4)
         private string _missionShown;
         private Mission[] _missionSet;
         private bool _missionsSaid;
@@ -424,7 +423,6 @@ namespace DiceSiege.Run
             }
             if (meta != null) meta.Bought += OnMetaBought;
             if (hangar != null) hangar.Changed += OnHangarChanged;
-            PrivacyScreen.FlowDone += OnPrivacyDone;   // 46 (Adım 4)
             if (castle != null) castle.Damaged += OnCoreDamaged;   // 50
             if (buffs != null) buffs.Collected += OnBuffCollected;   // 50
         }
@@ -460,7 +458,6 @@ namespace DiceSiege.Run
             }
             if (meta != null) meta.Bought -= OnMetaBought;
             if (hangar != null) hangar.Changed -= OnHangarChanged;
-            PrivacyScreen.FlowDone -= OnPrivacyDone;
             if (castle != null) castle.Damaged -= OnCoreDamaged;
             if (buffs != null) buffs.Collected -= OnBuffCollected;
             foreach (var d in _hooked)
@@ -519,15 +516,7 @@ namespace DiceSiege.Run
             if (n == 2) Step(11, "level2_start");
             // 50 (K1): ilk açılışın brifingi. 71: Çekirdek'in işareti seviye başında değil, Çekirdek ilk hasar alınca (OnCoreDamaged)
             if (Level1Lessons && n == 1 && !Seen(BriefSeen) && briefing != null)   // 72: Level 1 artık ders değil (eğitim)
-            {
-                // 46 (Adım 4): ilk açılışın yaş / rıza ekranı açıksa brifing onun bitmesini bekler
-                if (PrivacyScreen.Blocking)
-                {
-                    _briefAfterPrivacy = true;
-                    if (thrower != null) thrower.InputLocked = true;   // atış dersinin eli yaş / rıza ekranının üstünde görünmesin
-                }
-                else OpenBriefing();
-            }
+                OpenBriefing();
             // 50 (K1): gezegene ilk varış (Home Moon'u brifing anlatır)
             _planetSayPending = pl != null && r.level == 0 && r.planet > 0 && !Seen(PlanetBriefPrefix + pl.id);
         }
@@ -563,7 +552,6 @@ namespace DiceSiege.Run
             _steadyCardPending = false;
             _steadyCardOpen = false;
             _briefOpen = false;
-            _briefAfterPrivacy = false;   // 46
             if (thrower != null && s == RunState.Menu) thrower.InputLocked = false;
             _missionShown = null;
             _waveAt = -1f;
@@ -1083,9 +1071,8 @@ namespace DiceSiege.Run
             else _marketLessonSince = -1f;
             if (upgrades != null) upgrades.SetLessonGlow(marketLesson && Time.unscaledTime - _marketLessonSince >= MarketGlowDelay);
 
-            // K6: özetten Market'e. 72: rıza soruları (Level 1'in özetinde) açıkken el yok; cevaplanınca gelir
-            if (PrivacyScreen.Showing || PrivacyScreen.Pending) { }
-            else if (summary != null && summary.InMarketLesson && (upgrades == null || !upgrades.IsShown))
+            // K6: özetten Market'e
+            if (summary != null && summary.InMarketLesson && (upgrades == null || !upgrades.IsShown))
             {
                 var b = summary.PrimaryButton;
                 want = "summary-market";
@@ -1353,7 +1340,7 @@ namespace DiceSiege.Run
         /// <summary>Test: brifing açık.</summary>
         public bool BriefingOpen => _briefOpen;
 
-        /// <summary>60: ana ekranda FTUE işareti (el, yazı, spot, anlatım) yok; bildirim izni penceresi bunu bekler.</summary>
+        /// <summary>60: ana ekranda FTUE işareti (el, yazı, spot, anlatım) yok.</summary>
         public bool Calm => overlay == null || (overlay.SpotKey == null && overlay.HandKey == null && overlay.CalloutIds.Length == 0
                                                 && !_briefOpen && !_hangarIntroOpen);
 
@@ -1650,16 +1637,6 @@ namespace DiceSiege.Run
                 if (any) return new Vector3(b.center.x, b.max.y, b.center.z);
             }
             return castle.transform.position + Vector3.up * 1.2f;
-        }
-
-        /// <summary>46 (Adım 4): yaş / rıza akışı bitti; bekleyen brifing açılır (hâlâ Level 1'deysek).</summary>
-        private void OnPrivacyDone()
-        {
-            if (!_briefAfterPrivacy) return;
-            _briefAfterPrivacy = false;
-            bool playing = run != null && run.State == RunState.Playing;
-            if (playing && run.LevelNumber == 1 && !Seen(BriefSeen) && briefing != null) OpenBriefing();
-            else if (playing && thrower != null) thrower.InputLocked = false;
         }
 
         private void OnBriefDone(bool skipped)

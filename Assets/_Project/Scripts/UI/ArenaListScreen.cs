@@ -367,7 +367,7 @@ namespace DiceSiege.UI
         }
 
         // 28: Flux çipi ve Hangar sekmesi. 56 (geliştirici: "fluxu da ilk seviyelerden itibaren menüde göstermeye başlayalım"):
-        // çip baştan görünür (0 da olsa; Market'teki reklamla Flux, Günlük ve Devam Et L1–L8'de de var), Hangar sekmesi
+        // çip baştan görünür (0 da olsa; Günlük ve Devam Et L1–L8'de de var), Hangar sekmesi
         // eskisi gibi Hangar açılınca (HangarVisible).
         private void OnFluxChanged()
         {
@@ -994,7 +994,7 @@ namespace DiceSiege.UI
                 _feature.text = Loc.F("LEVEL {0}", c.Number(target)) + "  ·  " + Loc.TU(lv.featureName)
                                 + (lv.kind == LevelKind.Boss ? "" : lv.kind == LevelKind.Elite ? "  ·  " + Loc.T("ELITE") : "");
                 _featureText.text = Loc.T(lv.featureText);
-                // 64-C: destek açıksa (4+ kayıp ya da reklamla açıldı) seviye kartında da yazar
+                // 64-C: destek açıksa (4+ kayıp) seviye kartında da yazar
                 float assistCut = run != null ? run.AssistCutFor(lv) : 0f;
                 if (assistCut > 0f) _featureText.text += "\n" + Loc.F("ASSIST ON: ENEMY HP -{0}%", Mathf.RoundToInt(assistCut * 100f));
                 _forceLevelInfo = assistCut > 0f;   // destek bilgisi gizlenmez

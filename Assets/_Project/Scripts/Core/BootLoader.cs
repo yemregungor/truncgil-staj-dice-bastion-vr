@@ -10,7 +10,6 @@ namespace DiceSiege.Core
     /// çubuğu gösterir, oyun sahnesini (Main) arka planda yükler; Main ilk karesini çizince ekran yumuşakça kaybolur.
     /// Unity'nin açılış ekranı kapalı (Android 12+ önce sistemin ikonlu açılış ekranını gösterir, sonra bu ekran).
     /// Editörde Main'den doğrudan Play'e girilirse bu sınıf hiç çalışmaz; Main, Boot'a bağlı değil.
-    /// Faz 3'te reklam onayı ve Firebase başlatma da burada yapılabilir.
     /// 72: 2. açılıştan itibaren çubuğun altında dönen bir ipucu (<see cref="Tips"/>); ipucu varken ekran en az
     /// <see cref="TipMinSeconds"/> sn kalır.
     /// </summary>
