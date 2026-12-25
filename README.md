@@ -10,7 +10,7 @@ This project is developed during an internship at Trunçgil Teknoloji.
 
 | Phase | State |
 |---|---|
-| Baseline: mobile project imported, ads / analytics / notifications removed | 🚧 In progress |
+| Baseline: mobile project imported, ads / analytics / notifications removed | ✅ Done |
 | XR setup (OpenXR + Meta XR SDK), tabletop camera and scale | 🚧 In progress (packages installed) |
 | Controller input: dice grab and throw, ray selection | ⏳ Planned |
 | World-space UI | ⏳ Planned |
