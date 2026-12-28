@@ -2,6 +2,7 @@
     "name": "DiceSiege.Runtime",
     "rootNamespace": "DiceSiege",
     "references": [
+        "DiceBastion.Domain",
         "Unity.RenderPipelines.Core.Runtime",
         "Unity.RenderPipelines.Universal.Runtime"
     ],

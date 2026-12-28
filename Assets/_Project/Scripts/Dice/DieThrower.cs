@@ -1,7 +1,6 @@
 using System.Collections.Generic;
 using DiceSiege.Combat;
 using DiceSiege.Data;
-using DiceSiege.UI;
 using DiceSiege.Waves;
 using UnityEngine;
 
@@ -108,9 +107,7 @@ namespace DiceSiege.Dice
 
         private int _active = -1;
         private int _count;
-        private Vector2 _startScreen;
-        private Vector3 _lastDir = Vector3.forward;
-        private Plane _ground = new Plane(Vector3.up, Vector3.zero);
+        private TouchThrowInput _touch;
 
         /// <summary>Olusturulan tum zarlar (etkin olmayanlar dahil; sistemler Start'ta hepsine baglanir). Oyundaki zarlar ilk Count tanesi.</summary>
         public IReadOnlyList<DieBody> Dice => _dice;
@@ -259,6 +256,7 @@ namespace DiceSiege.Dice
         private void Awake()
         {
             if (cam == null) cam = Camera.main;
+            _touch = new TouchThrowInput(this, cam, maxSideAngleDeg);
             if (waves == null) waves = FindFirstObjectByType<WaveSpawner>();   // 32
             int n = Mathf.Max(BaseCount, maxDice);
             _count = BaseCount;
@@ -324,7 +322,7 @@ namespace DiceSiege.Dice
         {
             n = Mathf.Clamp(n, 1, _dice.Count);
             if (n == _count) return;
-            CancelDrag();
+            CancelAim();
             _count = n;
             for (int i = 0; i < _dice.Count; i++)
             {
@@ -412,7 +410,7 @@ namespace DiceSiege.Dice
         {
             if (i < 0 || i >= _count || _dice[i].State != DieState.Held || seconds <= 0f) return false;
             _frozenUntil[i] = Mathf.Max(_frozenUntil[i], Time.time + seconds);
-            if (_active == i) CancelDrag();
+            if (_active == i) CancelAim();
             FrozenDice++;
             return true;
         }
@@ -505,7 +503,7 @@ namespace DiceSiege.Dice
         public bool StealDie(int i, float seconds)
         {
             if (i < 0 || i >= _count || _stolen[i] || _dice[i].State != DieState.Held || IsFrozen(i)) return false;
-            if (_active == i) CancelDrag();
+            if (_active == i) CancelAim();
             _stolen[i] = true;
             _returnAt[i] = -1f;                                   // kendiliğinden ele dönmez
             _resolvedAt[i] = Time.time;                           // eldeki halka: çalınmadan beri
@@ -563,67 +561,57 @@ namespace DiceSiege.Dice
             UpdateFlights();   // 75 (1.9)
             if (InputLocked)
             {
-                if (_active >= 0) CancelDrag();
+                if (_active >= 0) CancelAim();
                 return;
             }
 
-            if (_active >= 0 && _dice[_active].State != DieState.Held) CancelDrag();
+            if (_active >= 0 && _dice[_active].State != DieState.Held) CancelAim();
+            _touch.Tick();
+        }
 
-            if (_active < 0 && Input.GetMouseButtonDown(0))
-            {
-                Vector2 p = Input.mousePosition;
-                // arayuz elemanina (dugme) dokunus zar atmaz (07)
-                if ((!config.bottomHalfOnly || p.y < Screen.height * 0.5f) && !UiInput.IsPointerOverUI(p))
-                {
-                    int pick = PickDie(p);
-                    if (pick >= 0)
-                    {
-                        _active = pick;
-                        _startScreen = p;
-                    }
-                }
-            }
-            if (_active < 0) { IsAiming = false; return; }
+        // ------------------------------------------------------------------ nisan (girdi siniflari cagirir: TouchThrowInput)
 
-            Vector2 cur = Input.mousePosition;
-            float dragCm = (cur - _startScreen).magnitude / Dpi() * 2.54f;
-            bool armed = dragCm >= config.deadZoneCm;
-            float t = Mathf.Clamp01((dragCm - config.deadZoneCm)
-                                    / Mathf.Max(0.01f, config.maxDragCm - config.deadZoneCm));
-            float power = config.EvaluatePower(t);
-            Vector3 dir = ThrowDirection(_startScreen, cur);
+        /// <summary>Bir zar nisan icin tutuluyor mu (olu bolge icinde de true).</summary>
+        public bool HasActiveDie => _active >= 0;
 
+        /// <summary>Nisan baslar: zar elde ve donmamis olmali. Olmazsa false.</summary>
+        public bool BeginAim(int i)
+        {
+            if (i < 0 || i >= _count || _dice[i].State != DieState.Held || IsFrozen(i)) return false;
+            _active = i;
+            return true;
+        }
+
+        /// <summary>Nisan guncellenir. armed: birakilirsa atilir (cekme olu bolgeyi gecti).</summary>
+        public void SetAim(bool armed, Vector3 dir, float power)
+        {
+            if (_active < 0) return;
             IsAiming = armed;
             AimDirection = dir;
             AimPower = power;
             UpdateArrow(armed, dir, power);
-
-            if (Input.GetMouseButtonUp(0))
-            {
-                int i = _active;
-                _active = -1;
-                IsAiming = false;
-                if (arrow != null) arrow.enabled = false;
-                if (armed)
-                {
-                    if (ThrowFilter == null || ThrowFilter(i, power)) Throw(i, dir, power);   // 72: eğitimde reddedilen atış
-                }
-                else TapReleased?.Invoke(i);   // 72
-            }
         }
 
-        /// <summary>Dokunulan noktaya ekranda (x) en yakin hazir zar. Hazir zar yoksa -1.</summary>
-        private int PickDie(Vector2 screen)
+        /// <summary>Birakildi: nisan hazirsa zar atilir, degilse yalniz dokunma sayilir.</summary>
+        public void ReleaseAim()
         {
-            int best = -1;
-            float bestDx = float.MaxValue;
-            for (int i = 0; i < _count; i++)
+            if (_active < 0) return;
+            int i = _active;
+            bool armed = IsAiming;
+            CancelAim();
+            if (armed)
             {
-                if (_dice[i].State != DieState.Held || IsFrozen(i)) continue;   // 26: donmuş zar seçilmez
-                float dx = Mathf.Abs(cam.WorldToScreenPoint(_dice[i].Body.position).x - screen.x);
-                if (dx < bestDx) { bestDx = dx; best = i; }
+                if (ThrowFilter == null || ThrowFilter(i, AimPower)) Throw(i, AimDirection, AimPower);   // 72: eğitimde reddedilen atış
             }
-            return best;
+            else TapReleased?.Invoke(i);   // 72
+        }
+
+        /// <summary>Nisani atis yapmadan birakir.</summary>
+        public void CancelAim()
+        {
+            _active = -1;
+            IsAiming = false;
+            if (arrow != null) arrow.enabled = false;
         }
 
         private void UpdateReturns()
@@ -776,40 +764,6 @@ namespace DiceSiege.Dice
             _dice[i].Launch(v, w, power, steady);
         }
 
-        private Vector3 ThrowDirection(Vector2 start, Vector2 cur)
-        {
-            if (TryGround(start, out var a) && TryGround(cur, out var b))
-            {
-                Vector3 d = a - b;   // sapan: cekilen yonun tersi
-                d.y = 0f;
-                if (d.sqrMagnitude > 1e-6f)
-                {
-                    float ang = Vector3.SignedAngle(Vector3.forward, d.normalized, Vector3.up);
-                    ang = Mathf.Clamp(ang, -maxSideAngleDeg, maxSideAngleDeg);
-                    _lastDir = Quaternion.Euler(0f, ang, 0f) * Vector3.forward;
-                }
-            }
-            return _lastDir;
-        }
-
-        private bool TryGround(Vector2 screen, out Vector3 point)
-        {
-            var ray = cam.ScreenPointToRay(screen);
-            if (_ground.Raycast(ray, out float enter)) { point = ray.GetPoint(enter); return true; }
-            point = default;
-            return false;
-        }
-
-        private float Dpi()
-        {
-#if UNITY_EDITOR
-            // Editorde Screen.dpi monitoru olcer; Game view'i telefon gibi olcmek icin:
-            return Screen.width / Mathf.Max(0.5f, config.editorPhoneWidthInches);
-#else
-            return Screen.dpi > 1f ? Screen.dpi : config.fallbackDpi;
-#endif
-        }
-
         private void UpdateArrow(bool armed, Vector3 dir, float power)
         {
             if (arrow == null) return;
@@ -837,19 +791,11 @@ namespace DiceSiege.Dice
         /// <summary>Bu yon ve gucte atisin baslangic hizi (atis ve 09 kilavuzu ayni formulu kullanir).</summary>
         public Vector3 LaunchVelocity(Vector3 dir, float power)
         {
-            float speed = config.SpeedFor(power) * PlanetPhysics.ThrowSpeedScale;   // 25: gezegenin fiziği (Crystal Rock)
-            float rad = config.launchAngleDeg * Mathf.Deg2Rad;
-            return dir * (Mathf.Cos(rad) * speed) + Vector3.up * (Mathf.Sin(rad) * speed);
+            config.Rules.Launch(power, PlanetPhysics.ThrowSpeedScale, out float forward, out float up);   // 25: gezegenin fiziği (Crystal Rock)
+            return dir * forward + Vector3.up * up;
         }
 
-        private void CancelDrag()
-        {
-            _active = -1;
-            IsAiming = false;
-            if (arrow != null) arrow.enabled = false;
-        }
-
-        private void OnDisable() => CancelDrag();
+        private void OnDisable() => CancelAim();
 
         /// <summary>
         /// Tum zarlarin yuzlerini baslangic dizilimine dondurur, esyalari siler (yeniden baslatma, 07 / 11: draft degisiklikleri silinir).
@@ -915,7 +861,7 @@ namespace DiceSiege.Dice
         /// <summary>Atislari iptal eder, tum zarlari hemen ele alir (R tusu, yeniden baslatma).</summary>
         public void ResetToHand()
         {
-            CancelDrag();
+            CancelAim();
             _pendingUntil = -1f;
             for (int i = 0; i < _count; i++) ReturnToHand(i);
         }
