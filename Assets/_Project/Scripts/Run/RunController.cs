@@ -1,6 +1,5 @@
 using System;
 using DiceSiege.Combat;
-using DiceSiege.Ads;
 using DiceSiege.Core;
 using DiceSiege.Data;
 using DiceSiege.Data.Faces;
@@ -14,9 +13,6 @@ using UnityEngine.Serialization;
 
 namespace DiceSiege.Run
 {
-    /// <summary>28 (K11): Devam Et'in ödemesi.</summary>
-    public enum ContinuePay { Ad, Flux }
-
     /// <summary>Koşu durumu. Duraklatma ayrı bir bayrak (IsPaused): durum değişmez, draft ve sahadaki buff'lar kalır.</summary>
     public enum RunState { Playing, Defeated, Victory, Menu }
 
@@ -95,11 +91,10 @@ namespace DiceSiege.Run
     /// duraklatır / devam ettirir; 32: önce açık pencereler işler (BackKey). Editörde Enter = Tekrar (özet ekranında).
     /// 14: koşu bitince kristal (CrystalRewards; kaybedince de dalga payı), kayıtta birikir; meta ağacı harcar (SpendCrystals).
     /// 24: Devam Et kancası: offerContinue açıkken Core düşünce yenilgiden önce oyun donar ve teklif açılır (ContinueOffer);
-    /// arayüz (reklam / Flux, monetizasyon paketinde) AcceptContinue (Core %50, barikata yakın düşmanlar temizlenir, aynı dalgadan
+    /// arayüz (Flux'la) AcceptContinue (Core %50, barikata yakın düşmanlar temizlenir, aynı dalgadan
     /// devam) ya da DeclineContinue (normal yenilgi) çağırır. Teklif sırasında durum Playing kalır (koşu sıfırlanmaz).
-    /// 28 (Design Session #28, K7, K11): Flux (premium para; boss'un ilk geçişi, 24★ sandığı; SpendFlux). Devam Et iki türlü:
-    /// reklamla (denemede maxContinues; reklam Adım 7'de, AdsAvailable) ve Flux'la (denemede fluxContinues, reklamlıdan sonra ya da
-    /// reklam yokken). Teklif yalnız bir seçenek varsa açılır (ContinueScreen).
+    /// 28 (Design Session #28, K7, K11): Flux (premium para; boss'un ilk geçişi, 24★ sandığı; SpendFlux). Devam Et Flux'la
+    /// (denemede fluxContinues). Teklif yalnız hak varsa ve Flux yetiyorsa açılır (ContinueScreen).
     /// Görevler için olaylar: LevelStarted, LevelEnded (sonuç kayda işlendikten sonra), Continued, ChestClaimed.
     /// 49 (sonsuz mod, Design Session #49): <see cref="PlayEndless"/> ulaşılan gezegenin arenasında sonsuz koşu başlatır. Zafer yok;
     /// koşu yenilgiyle (Devam Et teklifinden sonra) ya da menüye dönüşle biter. Ödül yok, yalnız rekor (arena başına: en iyi dalga,
@@ -129,12 +124,9 @@ namespace DiceSiege.Run
         [SerializeField] private EconomyConfig economy;
 
         [Header("Devam Et (24)")]
-        [Tooltip("Core düşünce yenilgiden önce Devam Et teklifi. Arayüzü (reklam / Flux) monetizasyon paketinde; o gelene kadar kapalı " +
-                 "(kapalıyken doğrudan yenilgi).")]
+        [Tooltip("Core düşünce yenilgiden önce Devam Et teklifi. Kapalıyken doğrudan yenilgi.")]
         [SerializeField] private bool offerContinue;
-        [Tooltip("Bir denemede reklamla Devam Et sayısı (28, K11: 1; reklam Adım 7'de).")]
-        [SerializeField, Min(0)] private int maxContinues = 1;
-        [Tooltip("28 (K11): bir denemede Flux'la Devam Et sayısı (reklamlıdan sonra ya da reklam yokken). Fiyat EconomyConfig'te.")]
+        [Tooltip("28 (K11): bir denemede Flux'la Devam Et sayısı. Fiyat EconomyConfig'te.")]
         [SerializeField, Min(0)] private int fluxContinues = 1;
         [Tooltip("Devam edince Core canı = azami × bu oran.")]
         [SerializeField, Range(0.1f, 1f)] private float continueHpFraction = 0.5f;
@@ -188,20 +180,9 @@ namespace DiceSiege.Run
         /// <summary>64-C: bu koşunun destek indirimi (düşman canı; 0 yok).</summary>
         public float AssistCut { get; private set; }
 
-        /// <summary>64-C: kurulu (son oynanan) seviyede reklamla destek sunulur mu (yalnız normal basamak).</summary>
-        public bool AssistAdOffer => Level != null && !IsEndless && !IsChallenge && Tier == 0 && AssistRules.AdOffer(_progress.GetLevel(Level.id));
-
         /// <summary>64-C: bir seviyede sıradaki koşunun destek indirimi (0 yok; ekranlar gösterir).</summary>
         public float AssistCutFor(LevelConfig lv) => lv != null ? AssistRules.Cut(_progress.GetLevel(lv.id)) : 0f;
 
-        /// <summary>64-C: reklam izlendi: kurulu seviyede destek açılır (seviye geçilene kadar).</summary>
-        public void UnlockAssist()
-        {
-            if (!AssistAdOffer) return;
-            _progress.GetLevel(Level.id).assist = 1;
-            SaveNow();
-            Analytics.Event("assist_unlock", "level", LevelNumber, "planet", PlanetId(Planet));
-        }
         /// <summary>Basamağın adı ("Normal", "Hard", "Very hard", "Extreme").</summary>
         public string TierName => TierConfig.NameOf(Tier);
         /// <summary>Meydan Okuma'nın en yüksek basamağı.</summary>
@@ -254,46 +235,20 @@ namespace DiceSiege.Run
 
         /// <summary>Devam Et teklifi açık (oyun donuk; durum Playing).</summary>
         public bool ContinuePending { get; private set; }
-        /// <summary>Bu denemede kullanılan Devam Et sayısı (reklam + Flux).</summary>
-        public int ContinuesUsed => AdContinuesUsed + FluxContinuesUsed;
-        /// <summary>28: bu denemede reklamla / Flux'la kullanılan Devam Et.</summary>
-        public int AdContinuesUsed { get; private set; }
-        public int FluxContinuesUsed { get; private set; }
-        /// <summary>
-        /// 46 (Adım 5): bu oturumda reklam var mı (reklam servisi kurulu; bot koşularında kapalı). Reklamın şu an hazır olup
-        /// olmadığından bağımsız: hazır değilse düğme soluk görünür ("İnternet gerekli" / "Reklam yükleniyor").
-        /// </summary>
-        public bool AdsAvailable => AdService.Instance != null && !AdService.Disabled;
-        /// <summary>46 (Adım 5): yerin reklamı şu an gösterilebilir mi.</summary>
-        public static bool AdReady(AdPlacement p) => AdService.Instance != null && !AdService.Disabled && AdService.Instance.IsReady(p);
+        /// <summary>Bu denemede kullanılan Devam Et sayısı (Flux'la).</summary>
+        public int ContinuesUsed { get; private set; }
         /// <summary>28: Flux'la Devam Et'in fiyatı.</summary>
         public int ContinueFluxPrice => economy != null ? Mathf.Max(0, economy.continueFluxPrice) : 30;
-        /// <summary>28 (K11) + 46 (Adım 5): bu denemede reklamlı Devam Et hakkı kaldı (reklam hazır olmayabilir: düğme soluk).</summary>
-        public bool AdContinueLeft => AdsAvailable && AdContinuesUsed < maxContinues;
-        /// <summary>28 (K11): reklamlı Devam Et hakkı var ve reklam hazır.</summary>
-        public bool CanAdContinue => AdContinueLeft && AdReady(AdPlacement.Continue);
-        /// <summary>
-        /// 28 (K11) + 46 (Adım 5; geliştirici: "ilkinde reklam izleyerek ikinci de flux"): Flux'la Devam Et hakkı var: reklamlı
-        /// kullanıldıysa, reklam yoksa ya da teklif açılırken reklam hazır değildiyse / gösterilemediyse (çevrimdışı oyun açık). Flux
-        /// yetmeyebilir.
-        /// </summary>
-        public bool CanFluxContinue => FluxContinuesUsed < fluxContinues
-                                       && (!AdContinueLeft || (ContinuePending ? _fluxOpenedThisOffer : !CanAdContinue));
+        /// <summary>28 (K11): bu denemede Flux'la Devam Et hakkı kaldı (Flux yetmeyebilir).</summary>
+        public bool CanFluxContinue => ContinuesUsed < fluxContinues;
         /// <summary>28: Flux'la Devam Et hakkı var ve Flux yetiyor.</summary>
         public bool CanAffordFluxContinue => CanFluxContinue && Flux >= ContinueFluxPrice;
-        /// <summary>Core düşerse teklif açılır mı (açık ve bir seçenek var: reklam hazır ya da Flux yetiyor).</summary>
-        /// <remarks>
-        /// 53 (geliştirici: "İlk seviyelerden itibaren ölünce reklam izleme çıksın ilk seçenek olarak sonra flux harcansın"):
-        /// reklamlı hak kaldıysa reklam hazır olmasa da teklif açılır (düğme "Reklam yükleniyor" / "İnternet gerekli", teklif
-        /// açıkken yüklenir); önce reklam hazır değilse ve Flux yetmiyorsa teklif hiç açılmıyordu (L3, zayıf internet).
-        /// </remarks>
-        public bool CanOfferContinue => offerContinue && (AdContinueLeft || CanAffordFluxContinue);
+        /// <summary>Core düşerse teklif açılır mı (açık, hak var ve Flux yetiyor).</summary>
+        public bool CanOfferContinue => offerContinue && CanAffordFluxContinue;
         /// <summary>Test / arayüz: teklifi aç / kapat (monetizasyon paketi gelince sahnede açılacak).</summary>
         public bool OfferContinueEnabled { get => offerContinue; set => offerContinue = value; }
 
-        private bool _fluxOpenedThisOffer;   // 46 (Adım 5): teklif açılırken reklam hazır değildi (ya da sonra gösterilemedi)
-
-        /// <summary>72: Level 1 geçildi (rıza soruları bundan sonra; geliştirici: "ilk seviyeden sonra sorsun").</summary>
+        /// <summary>72: Level 1 geçildi.</summary>
         public bool FirstLevelCleared
         {
             get
@@ -305,46 +260,12 @@ namespace DiceSiege.Run
             }
         }
 
-        /// <summary>46 (Adım 6): Level 1–3 geçildi (geçiş reklamı ancak bundan sonra).</summary>
-        public bool EarlyLevelsCleared
-        {
-            get
-            {
-                var c = Campaign;
-                if (c == null || _progress == null) return false;
-                var lv = c.Level(c.FromNumber(InterstitialPolicy.ProtectedLevels));
-                return lv != null && Progression.IsCleared(_progress, lv);
-            }
-        }
-
-        /// <summary>
-        /// 46 (Adım 6): biten koşudan sonra geçiş reklamı için hâlâ ilk seviyeler mi: Level 1–3 geçilmedi ya da bu koşu onlardan
-        /// birinin ilk geçişiydi (Level 3'ün ilk zaferinde de reklam yok).
-        /// </summary>
-        public bool InEarlyLevelsForAd
-        {
-            get
-            {
-                if (!EarlyLevelsCleared) return true;
-                var r = LastResult;
-                return !r.Endless && r.Tier == 0 && r.FirstClear && r.Number <= InterstitialPolicy.ProtectedLevels;
-            }
-        }
-
-        /// <summary>46 (Adım 5): Devam Et reklamı gösterilemedi: bu teklifte Flux'lı devam da açılır.</summary>
-        public void ContinueAdFailed()
-        {
-            if (!ContinuePending || _fluxOpenedThisOffer) return;
-            _fluxOpenedThisOffer = true;
-            if (logRuns) Debug.Log("[RUN] continue ad failed: flux continue opened");
-        }
-
         // ------------------------------------------------------------------ yaşam döngüsü
 
         private void Awake()
         {
             ReloadProgress();
-            // 55: kullanıcı özellikleri (Firebase; yalnız oyuncunun açık rızası varsa gider)
+            // 55: kullanıcı özellikleri
             Analytics.MaxLevelSource = () =>
             {
                 var c = Campaign;
@@ -356,7 +277,6 @@ namespace DiceSiege.Run
 
         private void OnEnable()
         {
-            AdService.Busy = AdsBusy;   // 53: dalga sürerken reklam yüklenmez
             if (castle != null) castle.Destroyed += OnCastleDestroyed;
             if (waves != null)
             {
@@ -372,7 +292,6 @@ namespace DiceSiege.Run
 
         private void OnDisable()
         {
-            if (AdService.Busy == (Func<bool>)AdsBusy) AdService.Busy = null;
             if (castle != null) castle.Destroyed -= OnCastleDestroyed;
             if (waves != null)
             {
@@ -386,23 +305,8 @@ namespace DiceSiege.Run
             }
         }
 
-        /// <summary>
-        /// 53 (performans): oyun meşgul mü (reklam yüklemesi beklesin): seviye oynanıyor ve süre akıyor. Draft, dükkan,
-        /// duraklatma, Devam Et teklifi, brifing (süre durur), menü ve özet sakin sayılır.
-        /// </summary>
-        private bool AdsBusy() => State == RunState.Playing && !IsPaused && !ContinuePending && Time.timeScale > 0f;
-
-        /// <summary>53: bütün reklam yerleri baştan istenir (menüde sırayla yüklenir; önceden seviye başında hepsi birden).</summary>
-        private void WarmAllAds()
-        {
-            if (!AdsAvailable) return;
-            AdService.Instance.Warm(AdPlacement.Continue, AdPlacement.DoubleLoot, AdPlacement.DraftReroll, AdPlacement.DailyChest, AdPlacement.Flux);
-            if (InterstitialPolicy.WorthWarming(!EarlyLevelsCleared)) AdService.Instance.Warm(AdPlacement.LevelEnd);
-        }
-
         private void Start()
         {
-            WarmAllAds();   // 53
             var first = Campaign != null ? Campaign.FromNumber(1) : LevelRef.None;
             if (firstLaunchStraightToLevel && _progress.IsFresh && first.IsValid) Play(first);
             else EnterMenu();
@@ -716,8 +620,7 @@ namespace DiceSiege.Run
             _seconds = 0f;
             _statsCommitted = false;
             ContinuePending = false;
-            AdContinuesUsed = 0;
-            FluxContinuesUsed = 0;
+            ContinuesUsed = 0;
             var lv = Level;
             if (IsEndless)
             {
@@ -742,19 +645,8 @@ namespace DiceSiege.Run
                 }
             }
             if (!IsEndless && lv != null && !IsChallenge && !Practice) _progress.GetLevel(lv.id).plays++;   // 59: Meydan Okuma seviyenin denemesi sayılmaz; 75: alıştırma da
-            // 64-C: bu koşu kaybedilirse özette destek reklamı sunulabilir; önceden yüklensin
-            if (AdsAvailable && lv != null && !IsEndless && !IsChallenge && Tier == 0)
-            {
-                var lp = _progress.GetLevel(lv.id);
-                if (!AssistRules.Cleared(lp) && lp.assist == 0 && lp.plays >= AssistRules.AdLosses && lp.plays < AssistRules.FreeLosses)
-                    AdService.Instance.Warm(AdPlacement.Assist);
-            }
             if (!Practice) _progress.totals.runs++;
             State = RunState.Playing;
-            // 46 (Adım 5): seviyenin ödüllü reklamları önceden yüklenir (Devam Et, Draft Yenile, özetteki Ganimet ×2)
-            if (AdsAvailable) AdService.Instance.Warm(AdPlacement.Continue, AdPlacement.DraftReroll, AdPlacement.DoubleLoot);
-            // 46 (Adım 6): seviye sonu geçiş reklamı yalnız gösterilebilecekse (ilk oturum değil, Level 1–3 geçilmiş)
-            if (InterstitialPolicy.WorthWarming(!EarlyLevelsCleared)) AdService.Instance.Warm(AdPlacement.LevelEnd);
             if (logRuns)
             {
                 if (IsEndless) Debug.Log("[RUN] start ENDLESS " + (Planet != null ? Planet.displayName : "?") + " (best wave " + _endlessStart.bestWave + ")");
@@ -801,8 +693,6 @@ namespace DiceSiege.Run
             }
             State = RunState.Menu;
             Practice = false;   // 75 (#6): alıştırma biter (kayıt yukarıda atlandı)
-            // 46 (Adım 5): ana ekranın ödüllü reklamları (Günlük Sandık, Market'te +Flux); 53: hepsi (menüde sırayla yüklenir)
-            WarmAllAds();
             if (wasPaused) PauseChanged?.Invoke(false);
             StateChanged?.Invoke(State);
             Time.timeScale = 1f;
@@ -819,37 +709,26 @@ namespace DiceSiege.Run
 
         private void OpenContinueOffer()
         {
-            _fluxOpenedThisOffer = !CanAdContinue;   // 46 (Adım 5): reklam hazır değilse Flux'lı devam hemen
-            if (AdContinueLeft && !CanAdContinue) AdService.Instance.Request(AdPlacement.Continue);   // 53: teklif açıkken yüklensin
             ContinuePending = true;
             _timeScaleBeforeOffer = Time.timeScale;
             Time.timeScale = 0f;
             enemies.Paused = true;
             if (waves != null) waves.Running = false;
             if (thrower != null) thrower.enabled = false;
-            if (logRuns) Debug.Log("[RUN] continue offered (ad " + (CanAdContinue ? "yes" : AdContinueLeft ? "not ready" : "no") + ", flux " + (CanAffordFluxContinue ? ContinueFluxPrice + "/" + Flux : "no")
-                                   + "; used " + ContinuesUsed + ")");
+            if (logRuns) Debug.Log("[RUN] continue offered (flux " + ContinueFluxPrice + "/" + Flux + "; used " + ContinuesUsed + ")");
             ContinueOffer?.Invoke();
         }
 
         /// <summary>
         /// Devam Et (arayüz): Core azami × continueHpFraction, kale hattına yakın ve kuşatan düşmanlar ölür (boss geri savrulur),
-        /// oyun aynı dalgadan sürer. 28 (K11): <paramref name="pay"/> Ad: reklam izlendikten sonra (hak sayılır); Flux: fiyat burada
-        /// düşülür. Teklif yoksa, hak kalmadıysa ya da Flux yetmiyorsa false.
+        /// oyun aynı dalgadan sürer. 28 (K11): Flux'un fiyatı burada düşülür.
+        /// Teklif yoksa, hak kalmadıysa ya da Flux yetmiyorsa false.
         /// </summary>
-        public bool AcceptContinue(ContinuePay pay = ContinuePay.Ad)
+        public bool AcceptContinue()
         {
             if (!ContinuePending || State != RunState.Playing) return false;
-            if (pay == ContinuePay.Flux)
-            {
-                if (!CanFluxContinue || !SpendFlux(ContinueFluxPrice, "continue")) return false;
-                FluxContinuesUsed++;
-            }
-            else
-            {
-                if (AdContinuesUsed >= maxContinues) return false;
-                AdContinuesUsed++;
-            }
+            if (!CanFluxContinue || !SpendFlux(ContinueFluxPrice, "continue")) return false;
+            ContinuesUsed++;
             ContinuePending = false;
             int cleared = 0, pushed = 0;
             float line = castle.FrontZ;
@@ -874,9 +753,9 @@ namespace DiceSiege.Run
             if (waves != null) waves.Running = true;
             if (thrower != null && !IsPaused) thrower.enabled = true;
             if (logRuns) Debug.Log(string.Format(System.Globalization.CultureInfo.InvariantCulture,
-                "[RUN] continue {0} ({1}): core {2:0}/{3:0}, cleared {4}, boss pushed {5}{6}", ContinuesUsed, pay == ContinuePay.Flux ? "flux" : "ad",
-                castle.Hp, castle.MaxHp, cleared, pushed, pay == ContinuePay.Flux ? ", flux left " + Flux : ""));
-            Analytics.Event("continue_used", "level", IsEndless ? 0 : LevelNumber, "type", pay == ContinuePay.Flux ? "flux" : "ad",
+                "[RUN] continue {0}: core {1:0}/{2:0}, cleared {3}, boss pushed {4}, flux left {5}", ContinuesUsed,
+                castle.Hp, castle.MaxHp, cleared, pushed, Flux));
+            Analytics.Event("continue_used", "level", IsEndless ? 0 : LevelNumber, "type", "flux",
                 "count", ContinuesUsed, "endless", IsEndless ? 1 : 0);   // 55
             Continued?.Invoke();
             return true;
@@ -969,7 +848,6 @@ namespace DiceSiege.Run
                     "[RUN] ENDLESS END {0}: wave {1} (best {2}{3}), kills {4}, best hit {5:0}, {6:0.0}s, continues {7}",
                     r.Planet != null ? r.Planet.displayName : "?", r.Wave, Mathf.Max(r.Wave, r.PrevBestWave), r.NewBestWave ? ", NEW" : "",
                     r.Kills, r.BestHit, r.Seconds, r.Continues));
-            InterstitialPolicy.LevelFinished();   // 46 (Adım 6)
             _runOpen = false;   // 55
             Analytics.Event("endless_end", "planet", PlanetId(r.Planet), "result", "lose", "wave", r.Wave, "kills", r.Kills,
                 "duration_s", Mathf.RoundToInt(r.Seconds), "best_wave", r.PrevBestWave, "new_best", r.NewBestWave ? 1 : 0, "continues", r.Continues);
@@ -1023,7 +901,6 @@ namespace DiceSiege.Run
                 Debug.Log(string.Format(System.Globalization.CultureInfo.InvariantCulture,
                     "[RUN] CHALLENGE {0} LEVEL {1} {2}: wave {3}/{4}, kills {5}, {6:0.0}s, continues {7}",
                     victory ? "VICTORY" : "DEFEAT", r.Number, TierConfig.NameOf(r.Tier).ToUpperInvariant(), r.Wave, r.TotalWaves, r.Kills, r.Seconds, r.Continues));
-            InterstitialPolicy.LevelFinished();
             _runOpen = false;
             Analytics.Event("challenge_end", "level", r.Number, "tier", r.Tier, "result", victory ? "win" : "lose", "wave", r.Wave,
                 "duration_s", Mathf.RoundToInt(r.Seconds), "continues", r.Continues);
@@ -1164,7 +1041,6 @@ namespace DiceSiege.Run
                     victory ? "VICTORY" : "DEFEAT", r.Number, "", r.Stars,
                     hpFrac * 100f, r.Wave, r.TotalWaves, r.Kills, r.BestHit, r.Seconds, unlocked, r.Crystals.Total, _progress.crystals));
             }
-            InterstitialPolicy.LevelFinished();   // 46 (Adım 6)
             // 55: analiz olayları
             _runOpen = false;
             LogLevelEnd(r.Number, r.Planet, r.Tier, victory ? "win" : "lose", r.Wave, r.TotalWaves, r.Seconds, r.HpFraction, r.Stars, r.Continues);
@@ -1178,7 +1054,7 @@ namespace DiceSiege.Run
             LevelEnded?.Invoke(r);
         }
 
-        // ------------------------------------------------------------------ 55: analiz olayları (Firebase; yalnız açık rızayla gider)
+        // ------------------------------------------------------------------ 55: analiz olayları
 
         /// <summary>Elde başlayan zar sayısı (temel + boss ödülleri).</summary>
         private int DiceInHand() => (thrower != null ? thrower.BaseCount : 2) + Progression.BonusDice(Campaign, _progress);

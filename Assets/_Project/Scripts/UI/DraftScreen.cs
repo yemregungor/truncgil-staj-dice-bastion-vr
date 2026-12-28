@@ -1,5 +1,4 @@
 using System.Collections.Generic;
-using DiceSiege.Ads;
 using DiceSiege.Core;
 using DiceSiege.Data;
 using DiceSiege.Data.Faces;
@@ -53,10 +52,6 @@ namespace DiceSiege.UI
         private VisualElement _screen, _cards, _dice, _ghost;
         private Label _wave, _title, _hint, _ghostText;
         private Button _undo, _skip, _continue;
-        // 46 (Adım 5): Draft Yenile (ödüllü reklam), ipucu satırının altında
-        private Button _reroll;
-        private AdButton _rerollBtn;
-        private bool _rerollSlot, _rerollBusy;
         private readonly List<VisualElement> _cardEls = new List<VisualElement>(4);
         private readonly List<Label> _cardTags = new List<Label>(4);
         private readonly List<Cell> _cells = new List<Cell>(28);
@@ -103,8 +98,6 @@ namespace DiceSiege.UI
         public VisualElement ContinueButton => _continue;
         /// <summary>50: SKIP düğmesi (ilk görünüşte işaret).</summary>
         public Button SkipButton => _skip;
-        /// <summary>46 (Adım 5): Draft Yenile düğmesi (test).</summary>
-        public Button RerollButton => _reroll;
 
         // ------------------------------------------------------------------ kurulum
 
@@ -150,18 +143,8 @@ namespace DiceSiege.UI
             _undo.AddToClassList(UiRoot.CustomSoundClass);
             _skip.AddToClassList(UiRoot.CustomSoundClass);
             _continue.AddToClassList(UiRoot.CustomSoundClass);
-            _reroll = new Button { name = "draft-reroll" };
-            _reroll.AddToClassList("button");
-            _reroll.AddToClassList("draft__reroll");
-            _rerollBtn = new AdButton(_reroll, AdPlacement.DraftReroll) { IsOpen = () => IsShown };   // 54
-            _reroll.clicked += OnReroll;
-            _reroll.style.display = DisplayStyle.None;
-            // ipucu satırının altında (kartların altındaki ilk ziyaret işaretleriyle çakışmasın)
-            var anchor = _hint != null && _hint.parent != null ? (VisualElement)_hint : _cards;
-            if (anchor.parent != null) anchor.parent.Insert(anchor.parent.IndexOf(anchor) + 1, _reroll);
             draft.Rerolled += OnRerolled;
             draft.BonusPick += OnBonusPick;   // 75 (1b)
-            if (AdService.Instance != null) AdService.Instance.Changed += OnAdsChanged;
             draft.Opened += OnOpened;
             draft.PendingChanged += OnPendingChanged;
             draft.Closed += OnClosed;
@@ -183,8 +166,6 @@ namespace DiceSiege.UI
             if (_undo != null) _undo.clicked -= OnUndo;
             if (_skip != null) _skip.clicked -= OnSkip;
             if (_continue != null) _continue.clicked -= OnContinue;
-            if (_reroll != null) _reroll.clicked -= OnReroll;
-            if (AdService.Instance != null) AdService.Instance.Changed -= OnAdsChanged;
             if (IsShown) UiCover.Set(this, false);
             if (_screen != null)
             {
@@ -207,8 +188,6 @@ namespace DiceSiege.UI
             _quietHint = false;
             EndPress();
             SetHeader(d);
-            _rerollBusy = false;
-            _rerollSlot = AdService.Instance != null && !AdService.Disabled && d.CanReroll;   // 46 (Adım 5): yer bu draft boyunca ayrılı
             BuildCards();
             BuildDice();
             Refresh();
@@ -239,18 +218,6 @@ namespace DiceSiege.UI
 
         // ------------------------------------------------------------------ 46 (Adım 5): Draft Yenile
 
-        private void OnReroll()
-        {
-            if (_rerollBusy || _rerollBtn == null || !draft.CanReroll || !_rerollBtn.CanPress) return;   // 54: hazır değilse düğme kısa bekler
-            _rerollBusy = true;
-            _rerollBtn.Show(r =>
-            {
-                _rerollBusy = false;
-                if (r == AdResult.Rewarded && draft.IsOpen && draft.Reroll()) return;   // OnRerolled kartları kurar
-                Refresh();
-            });
-        }
-
         private void OnRerolled(DraftController d)
         {
             if (_screen == null) return;
@@ -276,11 +243,6 @@ namespace DiceSiege.UI
             Refresh();
             UiMotion.Enter(_cards, 1f, 0f, 10f, UiMotion.SheetMs, 0.4f);
             Sfx.Emit(SfxId.DraftOpen);
-        }
-
-        private void OnAdsChanged()
-        {
-            if (IsShown && _rerollSlot && !_rerollBusy) Refresh();
         }
 
         private void OnClosed(DraftController d, bool applied) => Hide();
@@ -969,14 +931,6 @@ namespace DiceSiege.UI
             // 48: satın alınan kartta aynı düğme İptal (Scrap geri, kart dükkâna döner)
             _skip.text = Loc.T(draft.CanCancel ? "CANCEL" : "SKIP");
             _skip.style.display = draft.CanCancel || (draft.CanSkip && draft.Lesson != DraftLesson.FirstPlace) ? DisplayStyle.Flex : DisplayStyle.None;
-            // 46 (Adım 5): Draft Yenile: yer draft boyunca ayrılı; kart konunca / hak bitince görünmez
-            if (_reroll != null)
-            {
-                _reroll.style.display = _rerollSlot ? DisplayStyle.Flex : DisplayStyle.None;
-                bool can = _rerollSlot && draft.CanReroll;
-                _reroll.style.visibility = can ? Visibility.Visible : Visibility.Hidden;
-                if (can && !_rerollBusy) _rerollBtn.SetReady(Loc.T("NEW CARDS"));
-            }
         }
 
         private void RefreshFaceCell(Cell c, DraftPlacement pending, bool facePending, int active, CardKind activeKind)

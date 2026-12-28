@@ -193,7 +193,7 @@ namespace DiceSiege.Run
         /// <summary>30: son kapanan draft'ın dersi (Closed dinleyicileri için).</summary>
         public DraftLesson LastLesson { get; private set; }
 
-        /// <summary>46 (Adım 5): kartlar reklamla yenilendi (ekran kartları yeniden kurar).</summary>
+        /// <summary>46 (Adım 5): kartlar yenilendi (ekran kartları yeniden kurar).</summary>
         public event Action<DraftController> Rerolled;
 
         /// <summary>46 (Adım 5): bu seviyede kalan Draft Yenile hakkı (EconomyConfig.draftRerollsPerLevel).</summary>
@@ -210,7 +210,7 @@ namespace DiceSiege.Run
                                       && run.Progress != null && !Progression.IsCleared(run.Progress, run.Level);
 
         /// <summary>
-        /// 46 (Adım 5): Draft Yenile (reklam izlendikten sonra): aynı kurallarla yeni kartlar (seviyenin tanıtım yüzü korunur; aynı
+        /// 46 (Adım 5): Draft Yenile (VR sürümünde düğmesi yok; reklam düğmesiyle kalktı): aynı kurallarla yeni kartlar (seviyenin tanıtım yüzü korunur; aynı
         /// set gelirse yeniden çekilir). Yenilenemiyorsa false.
         /// </summary>
         public bool Reroll()

@@ -1,5 +1,4 @@
 using System.Collections.Generic;
-using DiceSiege.Ads;
 using DiceSiege.Core;
 using DiceSiege.Data;
 using DiceSiege.Economy;
@@ -13,7 +12,7 @@ namespace DiceSiege.UI
     /// Daily penceresi (28, Design Session #28, K10). Ana ekranın üst çubuğundaki DAILY düğmesiyle açılır (<see cref="Open"/>).
     /// <para><b>Giriş takvimi:</b> 7 kare (gün, ödül); alınmışlar soluk, bugünkü kehribar ("CLAIM", dokununca alınır), 7. gün büyük.</para>
     /// <para><b>Görevler:</b> 3 satır (metin, ilerleme çubuğu, ödül, CLAIM / "1/3" / DONE) + "Complete all 3 tasks" Flux bonusu.</para>
-    /// <para><b>Günlük Sandık:</b> OPEN (reklam Adım 7'de); açılınca ödül ve tadım yüzü ("Try VORTEX on your next level").</para>
+    /// <para><b>Günlük Sandık:</b> OPEN; açılınca ödül ve tadım yüzü ("Try VORTEX on your next level").</para>
     /// Üstte yeni güne kalan süre. Mantık DailySystem'de.
     /// <para>61: görev satırlarında değiştir düğmesi (günde 1 ücretsiz), görevlerin altında haftalık sandık satırı (n/9, 3 / 6 / 9
     /// basamak çizgileri, AL); geçen haftanın kendiliğinden verilen ödülü açılışta ipucu satırında.</para>
@@ -74,8 +73,8 @@ namespace DiceSiege.UI
             _hint = v.Q<Label>("daily-hint");
             _chestOpen = v.Q<Button>("daily-chest-open");
             _close = v.Q<Button>("daily-close");
-            _chestOpen.clicked += OnChest;
-            _chestBtn = new AdButton(_chestOpen, AdPlacement.DailyChest) { IsOpen = () => IsShown };   // 46 (Adım 5); 54
+            _chestOpen.clicked += OpenChest;
+            _chestOpen.AddToClassList(Loc.NoLocClass);   // yazıyı Refresh yazar
             _close.clicked += Close;
             // 59: Günlük Meydan Okuma
             _chal = v.Q("daily-challenge");
@@ -89,7 +88,7 @@ namespace DiceSiege.UI
 
         protected override void Unbind()
         {
-            if (_chestOpen != null) _chestOpen.clicked -= OnChest;
+            if (_chestOpen != null) _chestOpen.clicked -= OpenChest;
             if (_close != null) _close.clicked -= Close;
             if (_chalPlay != null) _chalPlay.clicked -= OnChallenge;
             _tick?.Pause();
@@ -101,7 +100,6 @@ namespace DiceSiege.UI
             base.OnEnable();
             if (daily != null) daily.Changed += Refresh;
             if (run != null) run.StateChanged += OnStateChanged;
-            if (AdService.Instance != null) AdService.Instance.Changed += OnAdsChanged;
             BackKey.Register(BackKey.DailyPriority, OnBack);   // 32: Android geri tuşu pencereyi kapatır
         }
 
@@ -109,7 +107,6 @@ namespace DiceSiege.UI
         {
             if (daily != null) daily.Changed -= Refresh;
             if (run != null) run.StateChanged -= OnStateChanged;
-            if (AdService.Instance != null) AdService.Instance.Changed -= OnAdsChanged;
             BackKey.Unregister(OnBack);
             base.OnDisable();
         }
@@ -131,12 +128,10 @@ namespace DiceSiege.UI
         {
             if (View == null || daily == null) return;
             daily.Refresh();
-            if (run != null && run.AdsAvailable) AdService.Instance.Request(AdPlacement.DailyChest);   // 53: sandık reklamı sıradaki yükleme
             if (_days.Count == 0) Build();
             _hint.text = "";
             if (!string.IsNullOrEmpty(daily.LastWeekGrant)) { _hint.text = daily.LastWeekGrant; daily.LastWeekGrant = ""; }   // 61
             Refresh();
-            _claimableAtOpen = daily.Claimable;   // 60: kapanınca bir şey alındı mı
             SetShown(true);
             if (_tick == null) _tick = View.schedule.Execute(UpdateReset).Every(1000);
             else _tick.Resume();
@@ -147,12 +142,7 @@ namespace DiceSiege.UI
             if (!IsShown) return;
             _tick?.Pause();
             SetShown(false);
-            // 60 (K4): Günlük penceresi bir ödül alınıp kapanınca bildirim izni sorulabilir (NotifyScreen ana ekran sakinken açar)
-            if (DiceSiege.Core.NotificationSystem.Main != null && daily != null)
-                DiceSiege.Core.NotificationSystem.Main.OnDailyClosed(daily.Claimable < _claimableAtOpen);
         }
-
-        private int _claimableAtOpen;
 
         /// <summary>
         /// 61 (açık işler 4): dil pencere açıkken değişince kodun yazdığı metinler (takvim, görevler, haftalık sandık, Günlük Sandık,
@@ -427,34 +417,7 @@ namespace DiceSiege.UI
         public Button TaskButton(int i) => i >= 0 && i < _rows.Count ? _rows[i].Button : null;
         public string HintText => _hint != null ? _hint.text : "";
 
-        private AdButton _chestBtn;
-        private bool _chestBusy;
-
-        private void OnAdsChanged()
-        {
-            if (IsShown && !_chestBusy) Refresh();
-        }
-
-        /// <summary>46 (Adım 5; geliştirici: "Reklamla açılır"): sandık ödüllü reklamla açılır; reklamsız oturumda (botlar) doğrudan.</summary>
-        private void OnChest()
-        {
-            if (daily == null || !daily.CanOpenChest || _chestBusy) return;
-            if (run != null && run.AdsAvailable)
-            {
-                if (_chestBtn == null || !_chestBtn.CanPress) return;   // 54: hazır değilse düğme kısa bekler
-                _chestBusy = true;
-                _chestBtn.Show(r =>
-                {
-                    _chestBusy = false;
-                    if (r == AdResult.Rewarded) OpenChestNow();
-                    else Refresh();
-                });
-                return;
-            }
-            OpenChestNow();
-        }
-
-        private void OpenChestNow()
+        private void OpenChest()
         {
             if (daily == null || !daily.OpenChest()) { Refresh(); return; }
             var r = daily.Config.chest;
@@ -602,13 +565,8 @@ namespace DiceSiege.UI
                     ? Loc.F("{0} was on your first level today. Come back tomorrow.", Loc.T(taster.displayName))
                     : Loc.F("Try {0} on your next level!", Loc.TU(taster.displayName));
             else _chestDesc.text = Loc.T("Come back tomorrow.");
-            // 46 (Adım 5): reklamlı oturumda REKLAM İZLE (hazır değilse soluk "İnternet gerekli"); reklamsızda AÇ
-            if (_chestBtn != null)
-            {
-                if (!canChest) _chestBtn.SetPlain(Loc.T("DONE"));
-                else if (run != null && run.AdsAvailable) { if (!_chestBusy) _chestBtn.SetReady(Loc.T("WATCH")); }   // 200 px düğme: ▶ İZLE
-                else _chestBtn.SetPlain(Loc.T("OPEN"), true);
-            }
+            _chestOpen.text = Loc.T(canChest ? "OPEN" : "DONE");
+            _chestOpen.SetEnabled(canChest);
             _chestOpen.EnableInClassList("button--primary", canChest);
             _chestOpen.EnableInClassList("button--off", !canChest);
         }

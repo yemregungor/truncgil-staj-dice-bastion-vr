@@ -24,7 +24,7 @@ namespace DiceSiege.Run
     /// <item>Uzun atış: üç robot (sütun) uzağa yürüyüp donar; yalnız uzun çekiş kabul.</item>
     /// <item>Kısa atış: beş robot Çekirdeğe yakın donar, A zarının üstünde Plasma Blast; yalnız kısa çekiş (Kontrollü); üst yüz korunur.</item>
     /// <item>Serbest: yakın ve uzak gelen robotlar (iki atış da tekrar edilir), el ve sınır yok.</item>
-    /// <item>"Eğitim tamamlandı" → rıza soruları (PrivacyScreen; 18+, cevapsızsa) → Level 1'in kendi geri sayımı ve dalgaları.</item>
+    /// <item>"Eğitim tamamlandı" → Level 1'in kendi geri sayımı ve dalgaları.</item>
     /// </list>
     /// Eğitim bitince kayıtta <see cref="TrainingDone"/> ve Level 1'in eski ders kimlikleri görülmüş olur. Koşu eğitim sürerken
     /// biterse (menü) eğitim iptal olur, sonraki Level 1'de baştan.
@@ -53,20 +53,16 @@ namespace DiceSiege.Run
     {
         public const string TrainingDone = "training_done";
 
-        public enum Phase { Off, Wait, LongIntro, Long, LongEval, ShortIntro, Short, ShortEval, Free, Complete, Consent,
+        public enum Phase { Off, Wait, LongIntro, Long, LongEval, ShortIntro, Short, ShortEval, Free, Complete,
                             OdIntro, Od, OdEval }   // 75 (2.0): Overdrive dersi (kısa atıştan sonra)
 
         /// <summary>Sahnedeki eğitim (FtueSystem kendine ekler).</summary>
         public static TrainingSystem Main { get; private set; }
-        /// <summary>Eğitim şu an sürüyor (rıza bekleyişi dahil).</summary>
+        /// <summary>Eğitim şu an sürüyor.</summary>
         public static bool Active => Main != null && Main._phase != Phase.Off;
-        /// <summary>Eğitim bitti, rıza soruları bekleniyor (PrivacyScreen bu sırada sorar).</summary>
-        public static bool ConsentWindow => Main != null && Main._phase == Phase.Consent;
         /// <summary>75 (2.0): Overdrive bu adımlarda çalışır (Overdrive dersi ve serbest dalga); öteki adımlarda kapalı.</summary>
         public static bool OverdriveOn => Main != null && (Main._phase == Phase.OdIntro || Main._phase == Phase.Od
                                                            || Main._phase == Phase.OdEval || Main._phase == Phase.Free);
-        /// <summary>Kayıtta eğitim bitmiş.</summary>
-        public static bool IsDone => Main != null && Main._ftue != null && Main._ftue.Seen(TrainingDone);
 
         // ayarlar (sahne değeri gerekmesin diye sabit)
         private const float RobotHpScale = 0.45f;   // L1 Infantry 20 → 9: zarın çarpması (10) tek vuruşta öldürür
@@ -120,7 +116,6 @@ namespace DiceSiege.Run
         private bool _poolRead;
         private float _settledAt = -1f, _nextStepAt = -1f;
         private Phase _afterWait = Phase.LongIntro;
-        private float _consentCheckAt;
         private int _hitsAtLaunch;
         private bool _slowDone;
         private float _slowUntil = -1f;
@@ -240,11 +235,6 @@ namespace DiceSiege.Run
             if (!ok) { _replayRequested = false; run.Practice = false; }
             return ok;
         }
-
-        /// <summary>75 (1.7d): sorulacak rıza sorusu kalmadı (yaş var; 18 altı ya da reklam + analiz cevaplı).</summary>
-        private static bool ConsentAnswered =>
-            DiceSiege.Ads.PrivacyPrefs.HasAge && (DiceSiege.Ads.PrivacyPrefs.UnderAge
-                || (DiceSiege.Ads.PrivacyPrefs.HasConsentAnswer && !DiceSiege.Ads.PrivacyPrefs.NeedsAnalyticsAnswer));
 
         /// <summary>Huni adımı (tekrar oynanırken yazılmaz).</summary>
         private void Step(int n, string name)
@@ -400,7 +390,7 @@ namespace DiceSiege.Run
             {
                 case Phase.Wait:
                     SetDim(0f);
-                    if (PrivacyScreen.Blocking || PrivacyScreen.Showing || UiCover.Covered || Time.timeScale <= 0f) return;
+                    if (UiCover.Covered || Time.timeScale <= 0f) return;
                     if (_die == null || _die.State != DieState.Held) return;
                     if (_nextStepAt >= 0f && Time.time < _nextStepAt) return;   // adım arası: "TAMAM" okunsun
                     _nextStepAt = -1f;
@@ -451,13 +441,7 @@ namespace DiceSiege.Run
                     break;
                 case Phase.Complete:
                     SetDim(0f);
-                    if (Time.time - _phaseAt >= CompleteSeconds) { ShowText(null); SetPhase(Phase.Consent); }
-                    break;
-                case Phase.Consent:
-                    // PrivacyScreen soruları ConsentWindow açıkken ~1,2 sn sonra açar; cevap gerekmiyorsa Pending hiç olmaz
-                    if (PrivacyScreen.Showing || PrivacyScreen.Pending) return;
-                    if (Time.unscaledTime < _consentCheckAt && !Replaying) return;
-                    Finish();
+                    if (Time.time - _phaseAt >= CompleteSeconds) { ShowText(null); Finish(); }
                     break;
             }
             if (_focus != null) _focus.Tick();
@@ -466,7 +450,7 @@ namespace DiceSiege.Run
         /// <summary>Eğitim robotları donacakları çizgiye gelince durur (animasyon da); serbest dalgada yürürler.</summary>
         private void HoldRobots()
         {
-            if (_phase == Phase.Free || _phase == Phase.Complete || _phase == Phase.Consent) return;
+            if (_phase == Phase.Free || _phase == Phase.Complete) return;
             foreach (var e in _mine)
             {
                 if (e == null || !e.IsAlive) continue;
@@ -726,7 +710,7 @@ namespace DiceSiege.Run
         {
             if (_slowUntil < 0f || Time.unscaledTime < _slowUntil) return;
             _slowUntil = -1f;
-            if (Mathf.Approximately(Time.timeScale, SlowScale)) Time.timeScale = 1f;   // duraklatma / rıza açtıysa dokunma
+            if (Mathf.Approximately(Time.timeScale, SlowScale)) Time.timeScale = 1f;   // duraklatma açtıysa dokunma
         }
 
         private void UpdateEval()
@@ -865,8 +849,6 @@ namespace DiceSiege.Run
                     _ftue.Mark(id, false);
                 _ftue.Mark(TrainingDone);
             }
-            // PrivacyScreen'in 1,2 sn'lik oturma süresi; 75 (1.7d): rıza başta cevaplandıysa (2.0'da hep) bekleme yok
-            _consentCheckAt = Time.unscaledTime + (ConsentAnswered ? 0f : CompleteSeconds + 1.6f);
             SetPhase(Phase.Complete);
             Debug.Log(string.Format("[TRAINING] complete: taps {0}, long rejects {1}, aim rejects {5}, short rejects {2}, misses {3}, {4:0} s",
                                     Taps, LongRejects, ShortRejects, Misses, Time.time - _startAt, AimRejects));

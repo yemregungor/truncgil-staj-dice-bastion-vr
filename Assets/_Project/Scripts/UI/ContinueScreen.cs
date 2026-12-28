@@ -1,4 +1,3 @@
-using DiceSiege.Ads;
 using DiceSiege.Core;
 using DiceSiege.Run;
 using UnityEngine;
@@ -8,21 +7,15 @@ namespace DiceSiege.UI
 {
     /// <summary>
     /// Devam Et penceresi (28, Design Session #28, K11; kanca 24'te: RunController.ContinueOffer). Core düşünce oyun donar
-    /// (timeScale 0), pencere açılır: <b>WATCH AD</b> (reklamlı, denemede 1; reklam Adım 7'de, o gelene kadar gizli),
-    /// <b>CONTINUE ◆ 30</b> (Flux'la, denemede 1; reklamlıdan sonra ya da reklam yokken), <b>GIVE UP</b> (normal yenilgi).
-    /// Teklif yalnız bir seçenek varsa açılır (RunController.CanOfferContinue).
-    /// 46 (Adım 5): WATCH AD reklamı gösterir (<see cref="AdButton"/>), ödül gelince AcceptContinue(Ad); reklam hazır değilse düğme
-    /// soluk ("İnternet gerekli" / "Reklam yükleniyor") ve Flux'lı devam hemen açılır; geliştirici: "ilkinde reklam izleyerek
-    /// ikinci de flux … ilk seviyeden itibaren". 54: reklam düğmesi hep basılabilir; hazır değilse kısa bekler (AdButton).
+    /// (timeScale 0), pencere açılır: <b>CONTINUE ◆ 30</b> (Flux'la, denemede 1), <b>GIVE UP</b> (normal yenilgi).
+    /// Teklif yalnız hak varsa ve Flux yetiyorsa açılır (RunController.CanOfferContinue).
     /// </summary>
     public class ContinueScreen : UiScreen
     {
         [SerializeField] private RunController run;
 
         private Label _level, _price, _balance;
-        private Button _ad, _flux, _giveUp;
-        private AdButton _adBtn;
-        private bool _adBusy;
+        private Button _flux, _giveUp;
 
         protected override string ViewName => "continue";
 
@@ -38,18 +31,14 @@ namespace DiceSiege.UI
             _level = v.Q<Label>("continue-level");
             _price = v.Q<Label>("continue-flux-price");
             _balance = v.Q<Label>("continue-balance");
-            _ad = v.Q<Button>("continue-ad");
             _flux = v.Q<Button>("continue-flux");
             _giveUp = v.Q<Button>("continue-giveup");
-            _adBtn = new AdButton(_ad, AdPlacement.Continue) { IsOpen = () => IsShown };   // 54
-            _ad.clicked += OnAd;
             _flux.clicked += OnFlux;
             _giveUp.clicked += OnGiveUp;
         }
 
         protected override void Unbind()
         {
-            if (_ad != null) _ad.clicked -= OnAd;
             if (_flux != null) _flux.clicked -= OnFlux;
             if (_giveUp != null) _giveUp.clicked -= OnGiveUp;
         }
@@ -62,7 +51,6 @@ namespace DiceSiege.UI
             run.Continued += OnClosed;
             run.StateChanged += OnStateChanged;
             run.FluxChanged += Refresh;
-            if (AdService.Instance != null) AdService.Instance.Changed += OnAdsChanged;
         }
 
         protected override void OnDisable()
@@ -74,7 +62,6 @@ namespace DiceSiege.UI
                 run.StateChanged -= OnStateChanged;
                 run.FluxChanged -= Refresh;
             }
-            if (AdService.Instance != null) AdService.Instance.Changed -= OnAdsChanged;
             base.OnDisable();
         }
 
@@ -86,11 +73,6 @@ namespace DiceSiege.UI
         }
 
         private void OnClosed() => SetShown(false);
-
-        private void OnAdsChanged()
-        {
-            if (IsShown) Refresh();
-        }
 
         private void OnStateChanged(RunState s)
         {
@@ -106,9 +88,6 @@ namespace DiceSiege.UI
                 _level.text = run.Waves != null
                     ? Loc.F("LEVEL {0}  ·  WAVE {1}/{2}", run.LevelNumber, Mathf.Max(1, run.Waves.CurrentWave), run.Waves.TotalWaves)
                     : Loc.F("LEVEL {0}  ·  WAVE {1}", run.LevelNumber, 1);
-            bool adLeft = run.AdContinueLeft;
-            _ad.style.display = adLeft ? DisplayStyle.Flex : DisplayStyle.None;
-            if (adLeft && _adBtn != null) _adBtn.SetReady(Loc.T("WATCH AD"));
             bool flux = run.CanFluxContinue;
             _flux.style.display = flux ? DisplayStyle.Flex : DisplayStyle.None;
             _flux.SetEnabled(run.CanAffordFluxContinue);
@@ -117,27 +96,9 @@ namespace DiceSiege.UI
             _balance.style.display = flux ? DisplayStyle.Flex : DisplayStyle.None;
         }
 
-        // 46 (Adım 5): reklam izlenince (ödül) devam; kapatılırsa teklif durur, gösterilemezse Flux'lı devam da açılır
-        private void OnAd()
-        {
-            if (run == null || !run.AdContinueLeft || _adBusy || _adBtn == null || !_adBtn.CanPress) return;   // 54: hazır değilse düğme kısa bekler
-            _adBusy = true;
-            _adBtn.Show(r =>
-            {
-                _adBusy = false;
-                if (run == null || !run.ContinuePending) return;
-                if (r == AdResult.Rewarded) run.AcceptContinue(ContinuePay.Ad);
-                else
-                {
-                    if (r == AdResult.Failed) run.ContinueAdFailed();
-                    Refresh();
-                }
-            });
-        }
-
         private void OnFlux()
         {
-            if (run != null && !run.AcceptContinue(ContinuePay.Flux)) Refresh();
+            if (run != null && !run.AcceptContinue()) Refresh();
         }
 
         private void OnGiveUp()

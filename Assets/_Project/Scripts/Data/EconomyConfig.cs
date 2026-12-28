@@ -44,7 +44,7 @@ namespace DiceSiege.Data
         [Header("Flux (28, Design Session #28: K7, K8, K11)")]
         [Tooltip("Hangar'da kalıcı yüzün fiyatı (bir kez alınır, bir zara takılır).")]
         [Min(0)] public int permanentFacePrice = 120;
-        [Tooltip("Flux'la Devam Et (reklamlı Devam Et'ten sonra ya da reklam yokken; denemede 1).")]
+        [Tooltip("Flux'la Devam Et (denemede 1).")]
         [Min(0)] public int continueFluxPrice = 30;
         [Tooltip("75 (4.4): Hangar yuvasını yükseltme fiyatı (Flux): [0] Sv1 → Sv2, [1] Sv2 → Sv3. Sv2'de kalıcı yüz Market " +
                  "seviyesinin 1, Sv3'te 2 üstünde başlar (yüzün tavanını aşmaz). Sv açılışı seviyelerde (LevelConfig.unlocksHangarSlot).")]
@@ -54,15 +54,9 @@ namespace DiceSiege.Data
         [Tooltip("75 (4.9): Level 1'den sonraki İLK SANDIK'ın kristali (yanında Plazma +1 seviye).")]
         [Min(0)] public int firstChestCrystals = 50;
 
-        [Header("Ödüllü reklamlar (46, Adım 5; ilk değerler, denge sonra)")]
-        [Tooltip("Ganimet ×2: özetteki koşu payının (dalga + zafer, çarpanlarıyla) çarpanı. İlk geçiş / yıldız / basamak bonusları katlanmaz.")]
-        [Min(1)] public int lootAdMultiplier = 2;
-        [Tooltip("Draft Yenile: seviye (sonsuzda koşu) başına reklamla yenileme hakkı.")]
+        [Header("Draft")]
+        [Tooltip("Draft Yenile: seviye (sonsuzda koşu) başına yenileme hakkı.")]
         [Min(0)] public int draftRerollsPerLevel = 1;
-        [Tooltip("Market'te reklamla Flux: bir reklamın Flux'u.")]
-        [Min(0)] public int adFlux = 10;
-        [Tooltip("Market'te reklamla Flux: günlük hak.")]
-        [Min(0)] public int adFluxPerDay = 3;
 
         [Header("Yüz seviyeleri (64, Design Session #64; ilk değerler, denge sonra)")]
         [Tooltip("Market'te yüz seviyesinin fiyatı: [0] Sv1→Sv2, [1] Sv2→Sv3, [2] Sv3→Sv4, [3] Sv4→Sv5.")]

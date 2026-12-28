@@ -24,7 +24,7 @@ namespace DiceSiege.Core
         public int wins;
         /// <summary>Ulaşılan en ileri dalga.</summary>
         public int bestWave;
-        /// <summary>64-C: destek reklamla açıldı (1; seviye geçilene kadar). AssistRules.</summary>
+        /// <summary>Mobil sürümün alanı (reklamla açılan destek); VR sürümünde kullanılmaz, kayıt biçimi aynı kalsın diye duruyor.</summary>
         public int assist;
     }
 
@@ -97,7 +97,7 @@ namespace DiceSiege.Core
         public string taster = "";
         public int tasterDay = -1;
         public bool tasterUsed;
-        /// <summary>46 (Adım 5): Market'te reklamla Flux'un günü ve o gün izlenen sayısı (eski kayıtta -1 / 0).</summary>
+        /// <summary>Mobil sürümün alanları (reklamla Flux); VR sürümünde kullanılmaz, kayıt biçimi aynı kalsın diye duruyor.</summary>
         public int fluxAdDay = -1;
         public int fluxAds;
         /// <summary>61 (K1): haftalık sandık: haftanın sırası (pazartesi başlar), bu hafta alınan görev, alınan basamaklar (bit).

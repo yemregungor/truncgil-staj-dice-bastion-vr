@@ -100,9 +100,8 @@
     margin-top: 20px;
 }
 
-/* 71 (1.2): uzun listede (ÇEKİRDEK / YÜZLER) katman şeridi, Flux satırı ve sekmeler ezilmesin; yalnız liste küçülür */
+/* 71 (1.2): uzun listede (ÇEKİRDEK / YÜZLER) katman şeridi ve sekmeler ezilmesin; yalnız liste küçülür */
 .market__tier,
-.market__flux,
 .market__tabs {
     flex-shrink: 0;
 }
@@ -917,68 +916,6 @@
 
 .hstyle--progress .hface__price {
     font-size: 30px;
-}
-
-/* ---------------------------------------------------------------- 46 (Adım 5): reklamla Flux (katman şeridinin altı) */
-
-.market__flux {
-    flex-direction: row;
-    align-items: center;
-    margin-top: 10px;
-    margin-bottom: 4px;
-    padding: 14px 20px 14px 24px;
-    background-image: url("../Sprites/T_UI_PanelDim.png");
-    -unity-slice-left: 40;
-    -unity-slice-top: 40;
-    -unity-slice-right: 40;
-    -unity-slice-bottom: 40;
-}
-
-.market__flux-icon {
-    flex-shrink: 0;
-    width: 76px;
-    height: 76px;
-}
-
-.market__flux-text {
-    flex-grow: 1;
-    flex-shrink: 1;
-    margin: 0 16px 0 20px;
-}
-
-.market__flux-title {
-    font-size: 40px;
-    -unity-font-style: bold;
-    letter-spacing: 3px;
-    color: var(--violet);
-}
-
-.market__flux-info {
-    margin-top: 2px;
-    font-size: 30px;
-    white-space: normal;
-    color: var(--color-text-dim);
-}
-
-.market__flux-btn {
-    flex-shrink: 0;
-    width: 290px;
-    min-width: 0;
-    height: 104px;
-    margin: 0;
-    padding: 0 16px;
-    font-size: 40px;
-}
-
-.market__flux-btn .adbtn__icon {
-    width: 46px;
-    height: 46px;
-    margin-right: 12px;
-}
-
-.market__flux--done .market__flux-icon,
-.market__flux--done .market__flux-title {
-    opacity: 0.5;
 }
 
 /* 64 (Design Session #64): YÜZLER sekmesi: yüz ikonu dokudan (kod); açılmamış yüz soluk */

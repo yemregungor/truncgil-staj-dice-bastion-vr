@@ -1050,7 +1050,6 @@ MonoBehaviour:
   logRuns: 1
   economy: {fileID: 11400000, guid: 193972bf96a7f564da2d48a57600ce1e, type: 2}
   offerContinue: 1
-  maxContinues: 1
   fluxContinues: 1
   continueHpFraction: 0.5
   continueClearDepth: 5
@@ -2639,8 +2638,6 @@ GameObject:
   - component: {fileID: 1203152414}
   - component: {fileID: 1203152416}
   - component: {fileID: 1203152415}
-  - component: {fileID: 1203152417}
-  - component: {fileID: 1203152418}
   - component: {fileID: 1203152419}
   - component: {fileID: 1203152420}
   - component: {fileID: 1203152421}
@@ -2956,35 +2953,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: DiceSiege.Runtime::DiceSiege.UI.BriefingScreen
   layout: {fileID: 9197481963319205126, guid: 562fe69770687a1449522a418463a765, type: 3}
---- !u!114 &1203152417
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1203152398}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c134ffa3c595c9045a1fa3d0fc9f8fd6, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: DiceSiege.Runtime::DiceSiege.UI.PrivacyScreen
-  layout: {fileID: 9197481963319205126, guid: 90b3a9fc676910b408efca0ad8559557, type: 3}
---- !u!114 &1203152418
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1203152398}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: eecc039cb03955444aeda5098cc44f58, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: DiceSiege.Runtime::DiceSiege.UI.NotifyScreen
-  layout: {fileID: 9197481963319205126, guid: 56e09e1e51d4da648b7eba6244b353b6, type: 3}
-  run: {fileID: 423952360}
-  ftue: {fileID: 1111526453}
-  calmSeconds: 1
 --- !u!114 &1203152419
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4615,7 +4583,6 @@ GameObject:
   - component: {fileID: 2135121892}
   - component: {fileID: 2135121893}
   - component: {fileID: 2135121894}
-  - component: {fileID: 2135121895}
   m_Layer: 0
   m_Name: Meta
   m_TagString: Untagged
@@ -4751,26 +4718,6 @@ MonoBehaviour:
   veryHardChance: 35
   extremeChance: 15
   logGoals: 1
---- !u!114 &2135121895
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2135121888}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: df62cc4278e7f884185b1e9dd52508d0, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: DiceSiege.Runtime::DiceSiege.Core.NotificationSystem
-  run: {fileID: 423952360}
-  meta: {fileID: 2135121890}
-  ftue: {fileID: 1111526453}
-  goals: {fileID: 2135121894}
-  notificationsEnabled: 1
-  hour: 19
-  days: 010000000300000007000000
-  logNotifications: 1
 --- !u!4 &2135396131 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4431481886138307573, guid: ba5a11894ea7d2146b1e243ccab684ba, type: 3}

@@ -1,6 +1,6 @@
 <ui:UXML xmlns:ui="UnityEngine.UIElements">
-    <!-- Devam Et (24'ün kancası; 28, Design Session #28, K11): Core düşünce oyun donar, bu pencere açılır. WATCH AD (reklam
-         Adım 7'de; o gelene kadar gizli), CONTINUE + Flux fiyatı (reklamlıdan sonra ya da reklam yokken), GIVE UP. Stiller: Menu.uss -->
+    <!-- Devam Et (24'ün kancası; 28, Design Session #28, K11): Core düşünce oyun donar, bu pencere açılır.
+         CONTINUE + Flux fiyatı, GIVE UP. Stiller: Menu.uss -->
     <ui:VisualElement name="continue" class="screen menu">
         <ui:VisualElement name="continue-safe" class="safe menu__center">
             <ui:VisualElement class="menu__panel">
@@ -8,7 +8,6 @@
                 <ui:Label name="continue-level" class="menu__subtitle" text="" />
                 <ui:Label class="continue__info" text="Keep going from this wave: core back to 50%, enemies at the wall cleared." />
                 <ui:VisualElement class="menu__buttons">
-                    <ui:Button name="continue-ad" class="button button--primary menu__button" text="WATCH AD" />
                     <ui:Button name="continue-flux" class="button button--primary menu__button continue__flux">
                         <ui:Label class="continue__flux-text" text="CONTINUE" picking-mode="Ignore" />
                         <ui:VisualElement class="icon icon--flux continue__flux-icon" picking-mode="Ignore" />

@@ -32,9 +32,6 @@ MonoBehaviour:
   hangarSlotPrices: 960000002c010000
   chestFaceFallbackCrystals: 100
   firstChestCrystals: 50
-  lootAdMultiplier: 2
   draftRerollsPerLevel: 1
-  adFlux: 10
-  adFluxPerDay: 3
   faceUpgradePrices: 46000000960000000e010000c2010000
   faceLevelCaps: 0200000003000000040000000500000005000000

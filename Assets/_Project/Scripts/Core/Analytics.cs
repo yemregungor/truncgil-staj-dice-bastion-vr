@@ -6,16 +6,16 @@ namespace DiceSiege.Core
 {
     /// <summary>
     /// 30 (Design Session #30, K11): analitik olaylarının tek kapısı (GDD 13.5). Editörde / geliştirme build'inde günlüğe yazar
-    /// ("[ANALYTICS] ftue_step step=3 name=first_kill"). 55: <see cref="Sink"/> ve <see cref="PropertySink"/>'a
-    /// <see cref="FirebaseGate"/> bağlanır; olay yalnız oyuncunun açık rızası varsa gider (gerisini kapı karar verir).
+    /// ("[ANALYTICS] ftue_step step=3 name=first_kill"). VR sürümünde <see cref="Sink"/> ve
+    /// <see cref="PropertySink"/> boş: olay cihazdan çıkmaz.
     /// Olay adları ve parametreler GDD'deki listeyle aynı biçimde (küçük harf, alt çizgi). Kişisel veri, yaş, konum gönderilmez.
     /// </summary>
     public static class Analytics
     {
-        /// <summary>Olayın gideceği yer (null: yalnız günlük). 55: <see cref="FirebaseGate"/>.</summary>
+        /// <summary>Olayın gideceği yer (null: yalnız günlük).</summary>
         public static System.Action<string, string[], object[]> Sink { get; set; }
 
-        /// <summary>55: kullanıcı özelliğinin gideceği yer (ad, değer). <see cref="FirebaseGate"/>.</summary>
+        /// <summary>55: kullanıcı özelliğinin gideceği yer (ad, değer).</summary>
         public static System.Action<string, string> PropertySink { get; set; }
 
         /// <summary>55: kullanıcı özellikleri (dil, en yüksek seviye, zar sayısı) için değer kaynakları; ilerleme sistemi bağlar.</summary>
@@ -84,7 +84,6 @@ namespace DiceSiege.Core
         /// cihazda tutup sonra yükler): ilk oturumun özeti <c>first_session_end</c> {sec, last_step, last_step_name, levels_played,
         /// levels_won}, oyunun ilk açılışında uygulama ilk kez arka plana gidince (ya da kapanınca) bir kez. Kayıtlar cihazda
         /// (PlayerPrefs; kişisel veri değil): ilk açılış zamanı, açılış sayısı, deneme grubu (0–99), gönderildi işareti.
-        /// Olaylar her zamanki kapıdan geçer: rıza yoksa gitmez (<see cref="FirebaseGate"/>).
         /// </summary>
         public static long MsSinceFirstOpen
         {

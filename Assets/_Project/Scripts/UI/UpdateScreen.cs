@@ -17,7 +17,7 @@ namespace DiceSiege.UI
     /// <item><b>Zorunlu</b>: <see cref="RemoteConfig.MinVersionCode"/> kurulu sürümden büyük VE Play yeni sürümü gerçekten veriyorsa
     /// (internetsiz ya da Play'de sürüm yokken kilitlemez). Yalnız UPDATE; anında güncelleme, izinli değilse mağaza sayfası.
     /// Geri tuşu kartı kapatmaz.</item>
-    /// <item>Yalnız ana ekran sakinken (başka pencere, FTUE işareti yok; <see cref="NotifyScreen"/> ile aynı kural); koşu sırasında asla.</item>
+    /// <item>Yalnız ana ekran sakinken (başka pencere, FTUE işareti yok); koşu sırasında asla.</item>
     /// </list>
     /// </summary>
     public class UpdateScreen : UiScreen

@@ -1,6 +1,5 @@
 using System;
 using System.Collections.Generic;
-using DiceSiege.Ads;
 using DiceSiege.Core;
 using DiceSiege.Data;
 using DiceSiege.Data.Faces;
@@ -22,8 +21,6 @@ namespace DiceSiege.UI
     /// Mantık MetaSystem'de.
     /// <para>İki kullanım: ana ekranın Market sekmesi (<see cref="ShowIn"/>: gövde ana ekranın içeriğine taşınır, bu görünüm
     /// gizli kalır) ve koşu özetinden tam ekran (<see cref="Open"/>: kendi başlığı, kristali, BACK).</para>
-    /// <para>46 (Adım 5; geliştirici: "Markette olsun direkt"): katman şeridinin altında reklamla Flux satırı vardı. 75 (4.8):
-    /// Flux Hangar'da harcandığı için satır Hangar'ın YÜZLER sayfasına taşındı (<see cref="FluxAdRow"/>).</para>
     /// <para>75 (4.8, geliştirici: "market arayüzünü de düzenleyip daha anlaşılır hale getirebiliriz" · "O aşağıda mesela elinde
     /// 400 flux var falan yazmasına gerek yok"): alttaki ipucu satırı kalktı (uyarılar kısa bildirim, <c>market__toast</c>);
     /// katman şeridi ince tek satır; kartta etki tek satır "+6 → +9 çarpma hasarı" ve çizgilerin yanında "SV 2/5"; üçüncü
