@@ -4,11 +4,13 @@ Dice Bastion VR brings the published mobile game Dice Bastion to Meta Quest. Thi
 
 ## Goal
 
-A Meta Quest build that meets the Meta Horizon Store technical requirements (VRC) and is ready for the Alpha channel after 6 weeks (21 December 2026 – 29 January 2027).
+A Meta Quest build that meets the Meta Horizon Store technical requirements (VRC) and is ready for the Alpha channel by 19 February 2027.
+
+The first plan aimed for 29 January. On 26 December the project changed course: `main` starts clean and the game systems come back one by one, already split into layers (see D1 in the architecture). This takes longer than changing the mobile project in place, so the dates moved.
 
 ## MVP scope
 
-- [ ] VR project separated from the mobile project: ad, consent and notification code removed; no compile errors, no console warnings
+- [ ] VR project separated from the mobile project: `main` holds only layered code and the assets it uses; no compile errors, no console warnings
 - [ ] OpenXR + Meta XR SDK set up; signed 64-bit APK (under 1 GB) that starts on Meta Quest
 - [ ] Battlefield stands in front of the player as a tabletop scene at the right scale; playable seated and standing; view can be re-centered
 - [ ] Dice are grabbed and thrown with the controllers; the throw reaches the existing dice logic correctly
@@ -31,85 +33,52 @@ A Meta Quest build that meets the Meta Horizon Store technical requirements (VRC
 
 ## Starting point
 
-Measured on `main` at `7ad5edd`:
+The complete mobile game is kept in the `mobile-baseline` branch and is not changed. Measured there:
 
 | Metric | Value |
 |---|---|
-| C# scripts / lines | 198 / 47,257 |
-| Scripts over 1,000 lines | 7 |
-| Scripts over 500 lines | 28 |
-| Runtime assemblies | 1 (`DiceSiege.Runtime`) |
-| Automated tests | 0 |
+| Runtime scripts over 1,000 lines | 7 |
+| Runtime assemblies | 2 (`DiceSiege.Runtime` and the new `DiceBastion.Domain`) |
+| Runtime scripts | 184 |
+| Test cases | 33, all for the throw rules |
+
+`main` starts with the Unity and XR settings, the packages, the throw rules and their tests.
+
+## Milestones
+
+Each milestone is a GitHub milestone; its issues and pull requests are linked to it.
+
+| # | Milestone | Due | Done when |
+|---|---|---|---|
+| 1 | Clean project base | 31 December | `main` is clean, opens in Unity without errors, and the tests pass in the Test Runner |
+| 2 | First VR scene and dice throwing | 8 January | The battlefield stands on a table in VR and dice are thrown with the controllers; first Quest build |
+| 3 | One level from start to finish | 22 January | Enemies, castle, waves, card draft and result work together in one level |
+| 4 | VR menus | 5 February | Main menu, level select, HUD and result are usable with the controllers; progress is saved |
+| 5 | Performance and Alpha | 19 February | All planets and bosses are in, 72 FPS on Quest 3, VRC checklist complete |
 
 ## Schedule
 
-One task is one issue, one branch and one pull request. At most two pull requests per day. Days after week 1 are targets and are adjusted every Friday.
+One task is one issue, one branch and one pull request, with at most two pull requests per day. Dates are targets and are checked in the weekly review.
 
-### Week 1 (21–25 December): setup and first VR scene
-
-| Day | Work | State |
-|---|---|---|
-| 21 Dec | Repository setup, mobile baseline import (`v0.0.0-baseline`), Scrumban board | ✅ |
-| 22 Dec | OpenXR and Meta XR Core SDK, Quest build settings | ✅ |
-| 23 Dec | Implementation plan and architecture; removal of ad, consent and notification code | 🚧 |
-| 24 Dec | VR camera rig and tabletop battlefield, tested in the simulator | ⏳ |
-| 25 Dec | Weekly review; first APK if the simulator test passes | ⏳ |
-
-### Week 2 (28–31 December): throwing dice
-
-| Day | Work |
+| Week | Work |
 |---|---|
-| 28 Dec | Split throw input out of `DieThrower`; throw rules into `Domain` with the first unit tests |
-| 29 Dec | Controller grab and throw, mapped to the existing 0–1 power |
-| 30 Dec | Aim guide and haptics for controllers |
-| 31 Dec | Split the hand, freeze / swallow / steal states and return flight out of `DieThrower` |
+| 29–31 Dec | Clean `main`, new plan; throw request and damage rules in `Domain` with tests; project check in Unity |
+| 4–8 Jan | VR camera rig and tabletop battlefield, scale comparison; dice body, hand and return flight; controller grab and throw; first Quest build |
+| 11–15 Jan | Enemies: spawning, movement and damage; castle; first wave |
+| 18–22 Jan | Wave flow, card draft rules, win and lose; one full level |
+| 25–29 Jan | UI prototype and decision (D4 in the architecture), HUD, card draft screen |
+| 1–5 Feb | Main menu, level select, result and pause screens, saving |
+| 8–12 Feb | Remaining planets and bosses; first performance measurement on Quest |
+| 15–19 Feb | Performance fixes, pause on focus loss, VRC checklist, Alpha build |
 
 1 January is a public holiday.
 
-### Week 3 (4–8 January): playable level
-
-| Day | Work |
-|---|---|
-| 4 Jan | Re-centering, seated and standing height |
-| 5 Jan | World-space UI prototype and decision (see D4 in the architecture) |
-| 6 Jan | Controller ray for selection |
-| 7 Jan | Damage rules from `EnemyManager` into `Domain`, with tests |
-| 8 Jan | One full level from start to finish in VR; weekly review |
-
-### Week 4 (11–15 January): VR interface
-
-| Day | Work |
-|---|---|
-| 11 Jan | HUD |
-| 12 Jan | Draft and shop screens; draft rules split from the screen |
-| 13 Jan | Main menu and level select |
-| 14 Jan | Result, continue and pause screens |
-| 15 Jan | First-launch tutorial for controllers; weekly review |
-
-### Week 5 (18–22 January): performance and stability
-
-| Day | Work |
-|---|---|
-| 18 Jan | Baseline measurement on Quest |
-| 19 Jan | Rendering: draw calls, URP settings, foveated rendering |
-| 20 Jan | CPU: enemies, UI, garbage collection |
-| 21 Jan | Pause on focus loss; run flow split from `RunController`, with tests |
-| 22 Jan | Second measurement and report; weekly review |
-
-### Week 6 (25–29 January): store readiness
-
-| Day | Work |
-|---|---|
-| 25 Jan | All planets and bosses played on Quest; bug list |
-| 26 Jan | Bug fixes |
-| 27 Jan | VRC checklist |
-| 28 Jan | Alpha build, documentation |
-| 29 Jan | Gameplay video, final review |
+A Quest build is made only when there is something new to play: at the end of milestone 2 and of each later milestone. Between builds, work is checked in the Editor and the Meta XR Simulator.
 
 ## Definition of Done
 
 1. No compile errors in the Editor and in the Android player build.
-2. No new console warnings during a Boot → Main → level play test.
+2. No new console warnings during a play test of the systems that are in `main`.
 3. New `Domain` code has unit tests, and all tests pass.
 4. README, this plan and the architecture document match the code.
 5. The pull request states what was tested and what was not.
@@ -118,12 +87,14 @@ One task is one issue, one branch and one pull request. At most two pull request
 
 | Risk | Response |
 |---|---|
-| No headset on the developer side | Simulator every day; a build for the mentor whenever the feel of the game changes |
+| No headset on the developer side | Simulator during development; a build for the mentor at the end of each milestone |
+| `main` cannot be played from start to finish until milestone 3 | The complete mobile game stays in `mobile-baseline` as the reference; every step in between can be tried on its own |
+| Mobile scripts depend on each other, so moving one pulls in others | Interfaces cut the links; a system moves only with the parts the next milestone needs |
 | Dice look slow at tabletop scale (see D2 in the architecture) | Compare several scales in the first VR scene before other work depends on one |
-| 42 scripts use UI Toolkit | One screen as a prototype before moving the rest |
-| The prototype shows that the screens must be rebuilt in uGUI (D4) | Week 4 is limited to the screens needed to play: HUD, draft, main menu, level select and result. The other screens move after the MVP |
-| Refactoring breaks a published game's behaviour | Small pull requests, behaviour unchanged, play test after each split |
-| 72 FPS on Quest 3 | Measure from the first device build, not only in week 5 |
+| 38 mobile scripts use UI Toolkit | One screen as a prototype before moving the rest |
+| The prototype shows that the screens must be rebuilt in uGUI (D4) | Milestone 4 is limited to the screens needed to play: HUD, draft, main menu, level select and result. The other screens move after the MVP |
+| A moved system behaves differently from the published game | Rules are tested against the mobile formulas; play test side by side with `mobile-baseline` |
+| 72 FPS on Quest 3 | Measure from the first device build, not only in the last milestone |
 
 ## Out of scope
 

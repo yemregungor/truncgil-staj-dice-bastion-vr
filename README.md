@@ -8,13 +8,15 @@ This project is developed during an internship at Trunçgil Teknoloji.
 
 ## Status
 
-| Phase | State |
+| Milestone | State |
 |---|---|
-| Baseline: mobile project imported, ads / analytics / notifications removed | ✅ Done |
-| XR setup (OpenXR + Meta XR SDK), tabletop camera and scale | 🚧 In progress (packages installed) |
-| Controller input: dice grab and throw, ray selection | ⏳ Planned |
-| World-space UI | ⏳ Planned |
-| Performance (72 FPS on Meta Quest 3) and VRC checklist | ⏳ Planned |
+| Clean project base | 🚧 In progress |
+| First VR scene and dice throwing | ⏳ Planned |
+| One level from start to finish | ⏳ Planned |
+| VR menus | ⏳ Planned |
+| Performance (72 FPS on Meta Quest 3) and Alpha | ⏳ Planned |
+
+The complete mobile game is kept in the [`mobile-baseline`](../../tree/mobile-baseline) branch. `main` starts clean and takes the game systems from there one by one, already split into layers.
 
 See the [implementation plan](IMPLEMENTATION_PLAN.md) for the schedule and the [architecture](docs/architecture.md) for the technical decisions.
 
@@ -29,9 +31,9 @@ See the [implementation plan](IMPLEMENTATION_PLAN.md) for the schedule and the [
 | Build | Android, IL2CPP, ARM64 |
 | Performance target | 72 FPS sustained |
 
-## Architecture (planned)
+## Architecture
 
-The existing game logic lives in large MonoBehaviour classes. It will be split step by step into layers, so the rules can be tested without Unity and the VR layer stays thin:
+The mobile game keeps its logic in large MonoBehaviour classes. In this project every system is split into layers before it enters `main`, so the rules can be tested without Unity and the VR layer stays thin:
 
 | Layer | Contents |
 |---|---|
@@ -40,19 +42,20 @@ The existing game logic lives in large MonoBehaviour classes. It will be split s
 | `Presentation` | VR input and visuals: controllers, dice interaction, world-space UI. |
 | `Infrastructure` | Saving, settings, platform services. |
 
-Each split is a separate `refactor/…` pull request, so the history shows every step.
+Each system arrives in small pull requests, so the history shows every step.
 
 ## Repository layout
 
 ```
 IMPLEMENTATION_PLAN.md  Scope, schedule, success criteria
 docs/architecture.md    Layers and technical decisions
-Assets/_Project/        Game content (scripts, scenes, prefabs, UI, audio, VFX)
-  Scripts/              Runtime code (assembly: DiceSiege.Runtime, name kept from the mobile project)
-  Scenes/               Boot.unity → Main.unity
+Assets/_Project/        Game content; each system adds its own folders
+  Scripts/Domain/       Game rules without Unity (assembly: DiceBastion.Domain)
+  Tests/Domain/         Unit tests for the rules
+Assets/Settings/        URP settings
+Assets/XR/              OpenXR settings
 Packages/               Unity package manifest
 ProjectSettings/        Unity project settings
-Tools/                  Asset and localization pipelines
 ```
 
 Unity-generated folders (`Library/`, `Temp/`, `Logs/`, `Build/`), art source files and internal documents are not part of the repository (see `.gitignore`).
@@ -61,9 +64,9 @@ Unity-generated folders (`Library/`, `Temp/`, `Logs/`, `Build/`), art source fil
 
 1. Install **Unity 6000.3.18f1** with **Android Build Support** (OpenJDK, Android SDK & NDK).
 2. Clone the repository and open the folder with Unity Hub. The first import rebuilds the `Library/` folder and takes a while.
-3. Open `Assets/_Project/Scenes/Boot.unity` and press Play. The Game view is set to a 1080×1920 portrait resolution until the VR camera is added.
+3. Open **Window → General → Test Runner → EditMode** and run the tests. There is no scene yet; the first VR scene comes with milestone 2.
 
-Meta XR SDK setup and Meta Quest build steps will be added with the XR setup phase.
+Meta Quest build steps will be added with the first build.
 
 ## Workflow
 
@@ -72,4 +75,5 @@ Meta XR SDK setup and Meta Quest build steps will be added with the XR setup pha
 - Commit messages follow [Conventional Commits](https://www.conventionalcommits.org/), e.g. `feat(input): add controller ray selection`
 - Every pull request uses the template in `.github/` and closes its issue with `Closes #<number>`.
 - Before every commit, the changes are checked for secrets (API keys, ad unit IDs, keystore data, personal e-mail).
+- Issues and pull requests belong to a milestone.
 - Tasks are tracked on a GitHub Projects board (Backlog → Ready → In Progress → Review → Done).
